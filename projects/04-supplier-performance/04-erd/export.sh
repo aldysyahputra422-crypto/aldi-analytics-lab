@@ -5,7 +5,7 @@
 # (DRAWIO=/path/to/drawio; headless runs also need xvfb-run); otherwise Graphviz renders are kept.
 set -eu
 cd "$(dirname "$0")"
-PYTHON=${PYTHON:-../../.venv/bin/python}
+PYTHON=${PYTHON:-../../../.venv/bin/python}
 if [ ! -x "$PYTHON" ]; then
   PYTHON=python3
 fi
