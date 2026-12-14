@@ -23,6 +23,7 @@
 |Model|[06-analytics/model/](../06-analytics/model/)|Ekspor 12 tabel 3NF dari PostgreSQL.|
 |Mart|[reporting_mart.csv](../06-analytics/reporting_mart.csv)|Satu baris per aduan dari star schema. Sumber tab `02_CLEAN_DATA` dan Looker Studio.|
 |Agregat|[06-analytics/analysis/](../06-analytics/analysis/)|Hasil kueri analitik untuk laporan.|
+|Referensi|[reference/state.csv](../02-data/reference/state.csv)|57 kode USPS negara bagian, DC, teritori dan pos militer, dengan wilayah sensus US Census Bureau. Domain publik pemerintah federal AS.|
 
 ## Tautan publik (diuji tanpa login, 14 Desember 2026)
 

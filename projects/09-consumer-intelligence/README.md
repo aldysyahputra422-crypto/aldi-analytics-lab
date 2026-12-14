@@ -18,7 +18,7 @@ Studi independen atas **23.074 aduan pembayaran di Amerika Serikat tahun 2024** 
 |Kamus|[DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md)|
 |Normalisasi dan ERD|[NORMALIZATION_NOTES.md](docs/NORMALIZATION_NOTES.md) · [logis](04-erd/logical.png) · [fisik](04-erd/physical.png) · [star](04-erd/star.png) · [lineage](04-erd/lineage.png) · [draw.io](04-erd/model.drawio)|
 |PostgreSQL|[05-sql/](05-sql/): skema, 12 tabel 3NF, constraint, star schema, mart, kueri analitik, validasi dan uji negatif|
-|Workbook|[CFPB-2024.xlsx](03-spreadsheet/CFPB-2024.xlsx), 7 tab: README, RAW, CLEAN, 3NF, FACT, PIVOT, QA|
+|Workbook|[CFPB-2024.xlsx](03-spreadsheet/CFPB-2024.xlsx), 7 tab: `00_README`, `01_RAW_DATA`, `02_CLEAN_DATA`, `03_3NF_MODEL`, `04_FACT_COMPLAINT`, `05_PIVOT_ANALYSIS`, `06_QA_DICTIONARY`|
 |Dashboard|[Rekonsiliasi Looker](07-looker-studio/RECONCILIATION.md), 4 halaman|
 |KPI|[KPI_CATALOG.md](docs/KPI_CATALOG.md)|
 |Temuan|[BUSINESS_INSIGHTS.md](docs/BUSINESS_INSIGHTS.md)|

@@ -100,14 +100,14 @@ def edge_attrs(fk, cols, pk_cols, logical):
 
 
 def dot_source(title, nodes, edges, rankdir="LR", graph_extra=""):
-    lines = [f'digraph G {{ graph [rankdir={rankdir}, splines=polyline, nodesep=0.45, ranksep=1.0, pad=0.4, '
+    lines = [f'digraph G {{ graph [rankdir={rankdir}, splines=polyline, nodesep=0.6, ranksep=1.4, pad=0.4, '
              f'fontname="{FONT}", fontsize=16, labelloc=t, label=<<B>{title}</B>>, bgcolor=white {graph_extra}];',
              f'node [shape=plain, fontname="{FONT}", fontsize=10, color=black];',
              f'edge [fontname="{FONT}", fontsize=9, color=black];']
     for n, lab in nodes:
         lines.append(f'"{n}" [label={lab}];')
     for a, b, attrs in edges:
-        attr = ", ".join(f'{"xlabel" if k == "label" else k}="{v}"' for k, v in attrs.items())
+        attr = ", ".join(f'{k}="{v}"' for k, v in attrs.items())
         lines.append(f'"{a}" -> "{b}" [{attr}];')
     lines.append("}")
     return "\n".join(lines)
@@ -206,7 +206,7 @@ def main():
     pages.append(drawio_page("2 Physical ERD", lay, {t: [row_text(c, True) for c in cols[t]] for t in TABLES_3NF}, edges))
 
     star_rel = [f for f in fks if f["table"] == "fact_complaint"]
-    measures = "GRAIN: one published complaint (complaint_id)|MEASURES: complaint_count, late_flag,|monetary_relief_flag, any_relief_flag, days_to_company|23,074 rows"
+    measures = "GRAIN: one published complaint (complaint_id)|MEASURES: complaint_count, late_flag,|monetary_relief_flag, any_relief_flag, days_to_company|TAG FLAGS: older_american_flag, servicemember_flag|23,074 rows"
     nodes = [(t, label(t, cols[t], True, note=(measures if t == "fact_complaint" else None)
                        or f"{counts[t]:,} rows")) for t in STAR]
     edges = [(f["ref"], f["table"], edge_attrs(f, cols, pk_cols, False)) for f in star_rel]
@@ -222,8 +222,8 @@ def main():
              ("nf", "3NF model (12 tables)", "PK · FK · UK · CHECK · lossless"),
              ("star", "Star schema", "fact_complaint + 7 dimensions"),
              ("mart", "reporting_mart view", "1 row per complaint · 20 columns"),
-             ("sheet", "Google Sheets", "7 tabs · formulas · 15 QA checks"),
-             ("looker", "Looker Studio", "4 pages · default all / 2024"),
+             ("sheet", "Google Sheets", "02_CLEAN_DATA = mart · 7 tabs · 15 QA checks"),
+             ("looker", "Looker Studio", "reads 02_CLEAN_DATA · 4 pages"),
              ("ins", "Management insights", "late-response concentration")]
     lanes = {"Source": ["src", "raw"], "Python (run.py)": ["pub", "clean"],
              "PostgreSQL 14 · schema p09": ["stage", "nf", "star", "mart"],

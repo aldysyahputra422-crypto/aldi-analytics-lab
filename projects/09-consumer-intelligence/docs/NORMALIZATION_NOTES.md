@@ -31,6 +31,8 @@ Atribut yang bergantung pada atribut non-kunci dipindah ke tabelnya sendiri:
 - Flag ganti rugi bergantung pada status respons → `company_response`.
 - Sub-isu dikunci gabungan `(sub_issue_id, issue_id)`, sehingga FK gabungan di `complaint` menolak sub-isu dari isu lain.
 
+**Pengecualian yang disengaja:** `complaint` menyimpan `issue_id` dan `sub_issue_id` sekaligus. Pada 5.703 aduan bersub-isu ada dependensi transitif `sub_issue_id → issue_id`, tetapi 17.371 aduan tidak punya sub-isu, sehingga `issue_id` tetap harus ada di `complaint`. Konsistensinya dijaga FK gabungan. Keunikan nama sub-isu dibatasi per isu, `UNIQUE (issue_id, sub_issue_name)`, mengikuti taksonomi CFPB yang bisa memakai nama sub-isu sama di isu berbeda.
+
 ## Hasil: 12 tabel
 
 `product`, `sub_product`, `issue`, `sub_issue`, `company`, `state`, `channel`, `company_response`, `public_response`, `tag`, `complaint`, `complaint_tag`.

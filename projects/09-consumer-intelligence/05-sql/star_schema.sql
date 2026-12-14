@@ -68,7 +68,8 @@ CREATE TABLE fact_complaint (
     any_relief_flag      smallint NOT NULL CHECK (any_relief_flag IN (0, 1)),
     older_american_flag  smallint NOT NULL CHECK (older_american_flag IN (0, 1)),
     servicemember_flag   smallint NOT NULL CHECK (servicemember_flag IN (0, 1)),
-    days_to_company      smallint NOT NULL CHECK (days_to_company >= 0)
+    days_to_company      smallint NOT NULL CHECK (days_to_company >= 0),
+    CHECK (monetary_relief_flag <= any_relief_flag)
 );
 INSERT INTO fact_complaint
 SELECT c.complaint_id, to_char(c.date_received, 'YYYYMMDD')::int, c.sub_product_id, di.issue_key,

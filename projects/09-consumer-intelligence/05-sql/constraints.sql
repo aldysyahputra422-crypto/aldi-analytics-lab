@@ -11,3 +11,7 @@ ALTER TABLE issue ADD CHECK (length(trim(issue_name)) > 0);
 ALTER TABLE sub_issue ADD CHECK (length(trim(sub_issue_name)) > 0);
 ALTER TABLE company ADD CHECK (length(trim(company_name)) > 0);
 ALTER TABLE tag ADD CHECK (length(trim(tag_name)) > 0);
+ALTER TABLE state ADD CHECK (length(trim(state_name)) > 0);
+ALTER TABLE channel ADD CHECK (length(trim(channel_name)) > 0);
+ALTER TABLE company_response ADD CHECK (length(trim(response_name)) > 0);
+ALTER TABLE public_response ADD CHECK (length(trim(public_response_text)) > 0);

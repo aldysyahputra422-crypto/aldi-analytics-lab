@@ -1,6 +1,6 @@
 # Laporan kualitas data
 
-Profil lengkap per kolom: [profile.csv](../02-data/profile.csv). Log aturan pembersihan: [cleaning_log.csv](../02-data/cleaning_log.csv). Semua pemeriksaan dijalankan sebagai `assert` di [run.py](../run.py) dan `RAISE EXCEPTION` di [validation_queries.sql](../05-sql/validation_queries.sql); kegagalan menghentikan pipeline.
+Profil lengkap per kolom: [profile.csv](../02-data/profile.csv). Log aturan pembersihan: [cleaning_log.csv](../02-data/cleaning_log.csv). Pemeriksaan profil (bentuk ekstrak, duplikat, sub-isu → isu, spasi di tepi teks) dijalankan sebagai `assert` di [run.py](../run.py) saat pembersihan, yaitu dengan `--acquire` atau bila `complaints_clean.csv` belum ada. Pemeriksaan model berjalan setiap `python run.py` sebagai constraint dan `RAISE EXCEPTION` di [validation_queries.sql](../05-sql/validation_queries.sql). Kegagalan apa pun menghentikan pipeline.
 
 ## Pemeriksaan
 
@@ -36,7 +36,7 @@ Tidak ada baris yang dihapus, diduplikasi atau disintesis. Tidak ada imputasi.
 |---|---|
 |Staging → 3NF → star → mart → kembali ke staging|Selisih dua arah (`EXCEPT ALL`) kosong|
 |Total mart|23.074 aduan, 823 terlambat, 3.103 ganti rugi uang, 4.152 ganti rugi apa pun, 2.354 Older American, 1.957 Servicemember|
-|Kardinalitas entitas|2 produk, 12 sub-produk, 21 isu, 19 sub-isu, 436 perusahaan, 57 negara bagian, 4 kanal, 4 respons, 9 pernyataan publik, 2 tag, 4.311 tautan tag|
+|Kardinalitas entitas|2 produk, 12 sub-produk, 21 isu, 19 sub-isu, 436 perusahaan, 57 kode negara bagian/wilayah (50 negara bagian, DC, 4 teritori, 2 pos militer), 4 kanal, 4 respons, 9 pernyataan publik, 2 tag, 4.311 tautan tag|
 |Google Sheet `02_CLEAN_DATA` → mart PostgreSQL|23.074 baris, 0 sel berbeda ([verify_sheet.py](../03-spreadsheet/verify_sheet.py) pada ekspor XLSX dari Google)|
 |Looker Studio → SQL|Lihat [rekonsiliasi Looker](../07-looker-studio/RECONCILIATION.md)|
 
@@ -52,3 +52,5 @@ Setiap sisipan berikut harus ditolak constraint yang dideklarasikan; bila diteri
 |Complaint ID ganda|PK `complaint`|
 |Tautan tag ganda|PK `complaint_tag`|
 |`late_flag = 2`|CHECK `late_flag IN (0, 1)`|
+|Ganti rugi uang tanpa ganti rugi apa pun di `fact_complaint`|CHECK `monetary_relief_flag <= any_relief_flag`|
+|Nama kanal hanya spasi|CHECK `length(trim(channel_name)) > 0`|

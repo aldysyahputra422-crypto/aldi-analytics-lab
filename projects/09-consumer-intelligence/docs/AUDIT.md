@@ -4,7 +4,7 @@ Pilot pertama (commit `0a0eef3`) ditolak pemilik karena dangkal. Audit ini menca
 
 |Temuan|Akar masalah|Perbaikan|
 |---|---|---|
-|23.074 aduan diringkas menjadi 260 baris bulan × produk × isu|Agregasi dilakukan sebelum pemodelan. Perusahaan, negara bagian, sub-produk, sub-isu, kanal, respons dan tag ikut terbuang.|Grain dikembalikan ke satu baris per aduan. Semua 14 kolom terstruktur dipertahankan, kecuali ZIP code.|
+|23.074 aduan diringkas menjadi 260 baris bulan × produk × isu|Agregasi dilakukan sebelum pemodelan. Perusahaan, negara bagian, sub-produk, sub-isu, kanal, respons dan tag ikut terbuang.|Grain dikembalikan ke satu baris per aduan. 14 dari 15 kolom terstruktur dipertahankan (tanpa ZIP code).|
 |Model hanya dua dimensi (produk, isu)|Normalisasi dilakukan pada data agregat, sehingga dependensi asli tidak terlihat.|12 tabel 3NF dari data asli, termasuk tabel penghubung `complaint_tag`.|
 |Dashboard Looker tersimpan dengan filter default "Kartu prabayar"|Filter tersimpan saat menyunting.|Default seluruh 2024 dan semua produk. Diuji ulang setelah Reset.|
 |Label "Kompensasi" pada kartu KPI|Hitungan aduan berstatus `Closed with monetary relief` diberi nama yang terdengar seperti nilai uang.|Label diganti menjadi "Aduan ganti rugi uang", tanpa simbol mata uang.|

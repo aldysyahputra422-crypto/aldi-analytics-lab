@@ -71,3 +71,39 @@ ORDER BY submitted_via NULLS LAST, company_response;
 SELECT product, extract(quarter FROM month_start)::int AS quarter, count(*) AS complaints,
        sum(late_flag) AS late, round(100.0 * sum(late_flag) / count(*), 2) AS late_pct
 FROM reporting_mart GROUP BY 1, 2 ORDER BY 1, 2;
+
+-- name: company_month_alerts
+-- Backtest of the proposed alert: late rate above 20% on at least 30 complaints in one company-month.
+SELECT company, month_start, count(*) AS complaints, sum(late_flag) AS late,
+       round(100.0 * sum(late_flag) / count(*), 2) AS late_pct
+FROM reporting_mart GROUP BY company, month_start
+HAVING count(*) >= 30 AND sum(late_flag) > 0.2 * count(*)
+ORDER BY company COLLATE "C", month_start;
+
+-- name: incomm_monthly
+SELECT month_start, count(*) AS complaints, sum(late_flag) AS late,
+       round(100.0 * sum(late_flag) / count(*), 2) AS late_pct,
+       sum(monetary_relief_flag) AS monetary_relief
+FROM reporting_mart WHERE company = 'Incomm Holdings Inc.' GROUP BY 1 ORDER BY 1;
+
+-- name: excluding_incomm
+-- Sensitivity check: the same slices with and without Incomm Holdings Inc.
+WITH m AS (
+    SELECT *, company = 'Incomm Holdings Inc.' AS incomm,
+           'Q' || extract(quarter FROM month_start)::int AS quarter
+    FROM reporting_mart),
+d AS (
+    SELECT 'product' AS dimension, product AS value, m.* FROM m
+    UNION ALL SELECT 'prepaid_quarter', quarter, m.* FROM m WHERE product = 'Prepaid card'
+    UNION ALL SELECT 'prepaid_sub_product', sub_product, m.* FROM m WHERE product = 'Prepaid card'
+    UNION ALL SELECT 'issue', issue, m.* FROM m)
+SELECT dimension, value, count(*) AS complaints, sum(late_flag) AS late,
+       round(100.0 * sum(late_flag) / count(*), 2) AS late_pct,
+       round(100.0 * sum(monetary_relief_flag) / count(*), 2) AS monetary_relief_pct,
+       count(*) FILTER (WHERE NOT incomm) AS ex_complaints,
+       sum(late_flag) FILTER (WHERE NOT incomm) AS ex_late,
+       round(100.0 * sum(late_flag) FILTER (WHERE NOT incomm)
+             / nullif(count(*) FILTER (WHERE NOT incomm), 0), 2) AS ex_late_pct,
+       round(100.0 * sum(monetary_relief_flag) FILTER (WHERE NOT incomm)
+             / nullif(count(*) FILTER (WHERE NOT incomm), 0), 2) AS ex_monetary_relief_pct
+FROM d GROUP BY dimension, value ORDER BY dimension, complaints DESC, value COLLATE "C";

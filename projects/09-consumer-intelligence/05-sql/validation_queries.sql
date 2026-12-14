@@ -71,4 +71,14 @@ BEGIN
         FROM fact_complaint LIMIT 1;
         RAISE EXCEPTION 'invalid late flag accepted';
     EXCEPTION WHEN check_violation THEN NULL; END;
+    BEGIN
+        INSERT INTO fact_complaint SELECT complaint_id + 900000000, date_key, product_key, issue_key,
+               company_key, geography_key, channel_key, response_key, 1, 0, 1, 0, 0, 0, 0
+        FROM fact_complaint LIMIT 1;
+        RAISE EXCEPTION 'monetary relief without any relief accepted';
+    EXCEPTION WHEN check_violation THEN NULL; END;
+    BEGIN
+        INSERT INTO channel (channel_id, channel_name) VALUES (99, '   ');
+        RAISE EXCEPTION 'blank channel name accepted';
+    EXCEPTION WHEN check_violation THEN NULL; END;
 END $$;

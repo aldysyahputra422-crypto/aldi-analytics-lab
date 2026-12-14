@@ -1,8 +1,8 @@
 # Masalah bisnis
 
-**Pengguna:** kepala layanan pengaduan, atau regulator yang memantau penyedia jasa pembayaran.
+**Pengguna:** analis pengawasan di regulator pembayaran yang memantau ratusan penyedia jasa sekaligus.
 
-**Keputusan:** produk, isu dan perusahaan mana yang perlu diaudit lebih dulu agar respons aduan tidak terlambat?
+**Keputusan:** perusahaan, produk dan isu mana yang perlu diaudit lebih dulu agar respons aduan tidak terlambat?
 
 **Mengapa volume saja menyesatkan:** antrean biasanya diurutkan dari jumlah aduan terbanyak. Pada data ini, kategori transfer uang memiliki aduan terbanyak (16.751) tetapi proporsi terlambatnya 2,30%. Kartu prabayar hanya 6.323 aduan, tetapi proporsi terlambatnya 6,91% dan menyumbang 437 dari 823 keterlambatan.
 
@@ -13,6 +13,7 @@
 3. Apakah keterlambatan tersebar merata antarperusahaan, atau terkonsentrasi?
 4. Seberapa sering aduan berakhir dengan ganti rugi, dan bagaimana kaitannya dengan isu?
 5. Apakah kanal pengajuan atau wilayah berhubungan dengan keterlambatan?
+6. Apakah pola kategori tetap bertahan bila perusahaan pencilan dikeluarkan?
 
 ## Kriteria keberhasilan
 

@@ -18,7 +18,7 @@
 |---|---|---|
 |ZIP code|Dihapus dari semua lapisan publik|Mempersempit lokasi pengadu|
 |Narasi aduan|Tidak diambil|Teks bebas berisiko memuat data pribadi|
-|Complaint ID|Dipertahankan|Kunci grain dan rekonsiliasi. Sudah diterbitkan CFPB dan dapat dicari di situsnya, tetapi tidak memuat identitas pengadu.|
+|Complaint ID|Dipertahankan|Kunci grain dan rekonsiliasi. Sudah diterbitkan CFPB dan dapat dicari di situsnya, tetapi tidak memuat identitas pengadu. Rekomendasi awal riset (D09-01) untuk menggantinya dengan kunci surogat dibatalkan agar rekonsiliasi lintas lapisan tetap bisa ditelusuri ke CFPB.|
 |Nama perusahaan|Dipertahankan|Diterbitkan CFPB; badan usaha, bukan orang.|
 |Negara bagian|Dipertahankan|Tingkat agregasi kasar.|
 
