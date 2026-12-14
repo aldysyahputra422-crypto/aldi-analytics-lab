@@ -1,0 +1,437 @@
+company,complaints,late,late_pct,monetary_relief,monetary_relief_pct,share_pct
+"Paypal Holdings, Inc",3152,1,0.03,334,10.60,13.66
+"Block, Inc.",2196,4,0.18,6,0.27,9.52
+AMERICAN EXPRESS COMPANY,2015,0,0.00,1246,61.84,8.73
+"BANK OF AMERICA, NATIONAL ASSOCIATION",1439,6,0.42,358,24.88,6.24
+JPMORGAN CHASE & CO.,1406,0,0.00,46,3.27,6.09
+WELLS FARGO & COMPANY,1101,0,0.00,83,7.54,4.77
+"Coinbase, Inc.",1026,1,0.10,185,18.03,4.45
+Incomm Holdings Inc.,970,324,33.40,0,0.00,4.20
+Chime Financial Inc,517,0,0.00,29,5.61,2.24
+Comerica,487,0,0.00,164,33.68,2.11
+"Early Warning Services, LLC",486,0,0.00,0,0.00,2.11
+ROBINHOOD MARKETS INC.,476,57,11.97,0,0.00,2.06
+U.S. BANCORP,476,0,0.00,70,14.71,2.06
+"CITIBANK, N.A.",371,0,0.00,54,14.56,1.61
+Netspend Corporation,362,47,12.98,0,0.00,1.57
+TransferWise Ltd,341,22,6.45,52,15.25,1.48
+FISERV FINXACT CORE,326,0,0.00,0,0.00,1.41
+"WESTERN UNION COMPANY, THE",271,0,0.00,8,2.95,1.17
+"Foris DAX, Inc.",246,0,0.00,0,0.00,1.07
+Sigue Corp.,215,95,44.19,0,0.00,0.93
+CAPITAL ONE FINANCIAL CORPORATION,214,0,0.00,14,6.54,0.93
+NAVY FEDERAL CREDIT UNION,197,0,0.00,25,12.69,0.85
+PNC Bank N.A.,196,0,0.00,16,8.16,0.85
+MONEYGRAM PAYMENT SYSTEMS WORLDWIDE INC,178,0,0.00,67,37.64,0.77
+TRUIST FINANCIAL CORPORATION,165,1,0.61,5,3.03,0.72
+"Remitly, Inc.",161,5,3.11,0,0.00,0.70
+Blackhawk Network Holdings Inc.,146,18,12.33,0,0.00,0.63
+Winklevoss Exchange LLC,144,3,2.08,0,0.00,0.62
+TD BANK US HOLDING COMPANY,133,0,0.00,20,15.04,0.58
+Conduent Incorporated,120,29,24.17,1,0.83,0.52
+Google Compare Credit Cards Inc.,117,39,33.33,0,0.00,0.51
+UNITED SERVICES AUTOMOBILE ASSOCIATION,115,0,0.00,5,4.35,0.50
+Newport Intermediate Inc.,102,8,7.84,25,24.51,0.44
+Payward Ventures Inc. dba Kraken,100,1,1.00,0,0.00,0.43
+"Skrill USA, Inc.",99,1,1.01,0,0.00,0.43
+"Blockchain.com, Inc.",98,0,0.00,0,0.00,0.42
+ALLY FINANCIAL INC.,93,0,0.00,32,34.41,0.40
+Chime Inc.,92,4,4.35,34,36.96,0.40
+ADP Inc.,91,0,0.00,0,0.00,0.39
+DISCOVER BANK,91,0,0.00,25,27.47,0.39
+"CITIZENS FINANCIAL GROUP, INC.",86,0,0.00,15,17.44,0.37
+"Credit Karma, LLC",81,3,3.70,24,29.63,0.35
+SYNCHRONY FINANCIAL,77,0,0.00,18,23.38,0.33
+FIFTH THIRD FINANCIAL CORPORATION,72,0,0.00,3,4.17,0.31
+GOLDMAN SACHS BANK USA,65,0,0.00,5,7.69,0.28
+REGIONS FINANCIAL CORPORATION,65,0,0.00,15,23.08,0.28
+Payfare International Inc.,64,0,0.00,1,1.56,0.28
+"SOFI TECHNOLOGIES, INC.",63,0,0.00,1,1.59,0.27
+BMO BANK NATIONAL ASSOCIATION,57,0,0.00,4,7.02,0.25
+"Ria Envia, LLC",57,8,14.04,0,0.00,0.25
+"BANK OF NEW YORK MELLON CORPORATION, THE",48,2,4.17,0,0.00,0.21
+HSBC NORTH AMERICA HOLDINGS INC.,46,0,0.00,3,6.52,0.20
+"HUNTINGTON NATIONAL BANK, THE",45,0,0.00,10,22.22,0.20
+WorldRemit Corp.,44,4,9.09,16,36.36,0.19
+Revolut Technologies Inc.,39,0,0.00,5,12.82,0.17
+"EQUIFAX, INC.",33,0,0.00,0,0.00,0.14
+"SANTANDER HOLDINGS USA, INC.",33,0,0.00,1,3.03,0.14
+"DApps Platform, Inc.",32,24,75.00,0,0.00,0.14
+"Affirm Holdings, Inc",30,0,0.00,0,0.00,0.13
+KEYCORP,30,0,0.00,8,26.67,0.13
+MoneyLion Inc.,28,0,0.00,7,25.00,0.12
+NEW YORK COMMUNITY BANCORP INC,27,0,0.00,0,0.00,0.12
+BAM Management US Holdings Inc.,23,6,26.09,0,0.00,0.10
+"CHARLES SCHWAB CORPORATION, THE",23,0,0.00,0,0.00,0.10
+Experian Information Solutions Inc.,23,0,0.00,0,0.00,0.10
+M&T BANK CORPORATION,23,0,0.00,2,8.70,0.10
+"OPTUM BANK, INC.",23,0,0.00,0,0.00,0.10
+TapTap Send Inc.,23,0,0.00,7,30.43,0.10
+Albert Corporation,21,0,0.00,0,0.00,0.09
+Meta Payments Inc.,21,4,19.05,3,14.29,0.09
+"TRANSUNION INTERMEDIATE HOLDINGS, INC.",20,0,0.00,0,0.00,0.09
+"DailyPay, Inc",19,0,0.00,0,0.00,0.08
+FinCo Services Inc DBA Current,19,4,21.05,1,5.26,0.08
+HoldCo LLC,19,0,0.00,0,0.00,0.08
+Klarna AB,19,0,0.00,0,0.00,0.08
+"Mercari, Inc.",19,0,0.00,0,0.00,0.08
+Abra,18,3,16.67,0,0.00,0.08
+BARCLAYS BANK DELAWARE,18,0,0.00,1,5.56,0.08
+"PLS GROUP, INC",17,0,0.00,4,23.53,0.07
+"WEBSTER BANK, NATIONAL ASSOCIATION",17,0,0.00,2,11.76,0.07
+CARD Corporation,16,0,0.00,0,0.00,0.07
+PENTAGON FEDERAL CREDIT UNION,16,0,0.00,5,31.25,0.07
+"Securus J Holdings, LLC",14,0,0.00,0,0.00,0.06
+XOOM CORPORATION,14,0,0.00,0,0.00,0.06
+"BILL.COM, LLC",13,0,0.00,0,0.00,0.06
+"FIRST CITIZENS BANCSHARES, INC.",13,0,0.00,1,7.69,0.06
+SoLo Funds Inc.,13,3,23.08,0,0.00,0.06
+eToro USA LLC,13,0,0.00,0,0.00,0.06
+EAST WEST BANK,12,0,0.00,0,0.00,0.05
+"Populus Financial Group, Inc. (F/K/A Ace Cash Express)",12,0,0.00,0,0.00,0.05
+"Bitstamp USA, Inc.",11,11,100.00,0,0.00,0.05
+"ENOVA INTERNATIONAL, INC.",11,0,0.00,0,0.00,0.05
+"Ingo Money, Inc.",11,0,0.00,0,0.00,0.05
+"Mercury Technologies, Inc.",11,0,0.00,0,0.00,0.05
+STATE EMPLOYEES’ CREDIT UNION,11,0,0.00,0,0.00,0.05
+"Branch Messenger, Inc.",10,0,0.00,0,0.00,0.04
+COINFLIP LLC,10,3,30.00,0,0.00,0.04
+"Carvana Group, LLC",10,0,0.00,0,0.00,0.04
+"Coinme Holdings, Inc.",10,0,0.00,1,10.00,0.04
+FIRST TECHNOLOGY FEDERAL CREDIT UNION,10,0,0.00,0,0.00,0.04
+Veem  Inc.,10,0,0.00,0,0.00,0.04
+"BMANSOL Intermediate Holdings, Inc.",9,0,0.00,0,0.00,0.04
+BOEING EMPLOYEES' CREDIT UNION,9,0,0.00,0,0.00,0.04
+COMMERCE BANK,9,0,0.00,2,22.22,0.04
+"Dave Operating, LLC",9,0,0.00,0,0.00,0.04
+"Payactiv, Inc.",9,0,0.00,0,0.00,0.04
+"Propel, Inc.",9,0,0.00,0,0.00,0.04
+"AMALGAMATED TOKEN SERVICES, INC.",8,8,100.00,0,0.00,0.03
+AMERICA FIRST FEDERAL CREDIT UNION,8,0,0.00,0,0.00,0.03
+Airtm Inc.,8,2,25.00,0,0.00,0.03
+CIBC BANCORP USA INC.,8,0,0.00,0,0.00,0.03
+"Certegy Holdings, LLC",8,0,0.00,0,0.00,0.03
+Synovus Bank,8,0,0.00,0,0.00,0.03
+Athena Bitcoin Inc,7,1,14.29,0,0.00,0.03
+BOK FINANCIAL CORP,7,0,0.00,0,0.00,0.03
+CCF Intermediate Holdings LLC,7,0,0.00,0,0.00,0.03
+Deutsche Bank,7,0,0.00,0,0.00,0.03
+FIRST HORIZON BANK,7,0,0.00,0,0.00,0.03
+Global Tel*Link Corporation,7,0,0.00,0,0.00,0.03
+Next Financial Inc. dba Copper,7,0,0.00,0,0.00,0.03
+Sezzle Inc.,7,0,0.00,0,0.00,0.03
+"Shellpoint Partners, LLC",7,0,0.00,0,0.00,0.03
+VYSTAR CREDIT UNION,7,0,0.00,1,14.29,0.03
+Amscot Corporation,6,0,0.00,0,0.00,0.03
+Indie Technology DBA Found,6,0,0.00,0,0.00,0.03
+"John C. Heath, Attorney at Law, PLLC",6,0,0.00,0,0.00,0.03
+Mr. Cooper Group Inc.,6,0,0.00,0,0.00,0.03
+OneMain Finance Corporation,6,0,0.00,0,0.00,0.03
+SUNCOAST CREDIT UNION,6,0,0.00,0,0.00,0.03
+TOYOTA MOTOR CREDIT CORPORATION,6,0,0.00,1,16.67,0.03
+"Tesla, Inc.",6,2,33.33,0,0.00,0.03
+WESTERN ALLIANCE BANCORPORATION,6,0,0.00,2,33.33,0.03
+ZIONS BANCORPORATION,6,0,0.00,1,16.67,0.03
+Zip Co US Inc.,6,1,16.67,1,16.67,0.03
+ASSOCIATED BANC-CORP,5,0,0.00,0,0.00,0.02
+BANCO POPULAR DE PUERTO RICO,5,0,0.00,0,0.00,0.02
+Bright Capital Inc,5,0,0.00,0,0.00,0.02
+CEX.IO CORP.,5,0,0.00,0,0.00,0.02
+"CUSTOMERS BANCORP, INC",5,0,0.00,0,0.00,0.02
+FIRST NATIONAL BANK OF OMAHA,5,0,0.00,0,0.00,0.02
+"GOLDEN 1 CREDIT UNION, THE",5,0,0.00,0,0.00,0.02
+"General Motors Financial Company, Inc.",5,0,0.00,0,0.00,0.02
+HEARTLAND PAYMENT SYSTEMS INC,5,0,0.00,0,0.00,0.02
+MOUNTAIN AMERICA FEDERAL CREDIT UNION,5,0,0.00,0,0.00,0.02
+McKenzie Management LLC,5,5,100.00,0,0.00,0.02
+NORTHWEST BANCSHARES INC,5,0,0.00,1,20.00,0.02
+OKX INC.,5,0,0.00,0,0.00,0.02
+OPORTUN FINANCIAL CORPORATION,5,0,0.00,0,0.00,0.02
+Paysend US LLC,5,2,40.00,0,0.00,0.02
+Plastiq Inc.,5,0,0.00,2,40.00,0.02
+SAN DIEGO COUNTY CREDIT UNION,5,0,0.00,0,0.00,0.02
+SOUTHSTATE BANK CORPORATION,5,0,0.00,0,0.00,0.02
+Self Financial Inc.,5,0,0.00,0,0.00,0.02
+VIAMERICAS CORPORATION,5,0,0.00,0,0.00,0.02
+WEBULL PAY HOLDINGS (US) INC,5,0,0.00,0,0.00,0.02
+ALLIANT CREDIT UNION,4,0,0.00,1,25.00,0.02
+"ARVEST BANK GROUP, INC.",4,0,0.00,0,0.00,0.02
+"B9, Inc.",4,0,0.00,0,0.00,0.02
+BANK OZK,4,0,0.00,0,0.00,0.02
+"Bread Financial Holdings, Inc.",4,0,0.00,2,50.00,0.02
+"Bridge IT, Inc.",4,0,0.00,0,0.00,0.02
+CADENCE BANK,4,0,0.00,0,0.00,0.02
+CATHAY BANK,4,0,0.00,0,0.00,0.02
+"CULLEN/FROST BANKERS, INC.",4,0,0.00,0,0.00,0.02
+CapitalJ Inc. dba Juno,4,0,0.00,0,0.00,0.02
+Circle Internet Financial,4,0,0.00,0,0.00,0.02
+"Exodus Movement, Inc.",4,0,0.00,0,0.00,0.02
+FIRSTBANK,4,0,0.00,0,0.00,0.02
+FIRSTBANK PUERTO RICO,4,0,0.00,0,0.00,0.02
+"Flexible Finance, Inc.",4,0,0.00,0,0.00,0.02
+"Greenlight Financial Technology, Inc",4,0,0.00,0,0.00,0.02
+"IDT Telecom, Inc",4,0,0.00,0,0.00,0.02
+"Kabompo Holdings, Ltd.",4,0,0.00,0,0.00,0.02
+MIDFIRST BANK,4,0,0.00,1,25.00,0.02
+Moneytree Inc,4,0,0.00,0,0.00,0.02
+OLD NATIONAL BANCORP,4,0,0.00,1,25.00,0.02
+"Paxful Holdings, Inc.",4,3,75.00,2,50.00,0.02
+"SELECT PORTFOLIO SERVICING, INC.",4,0,0.00,0,0.00,0.02
+UMB FINANCIAL CORPORATION,4,0,0.00,0,0.00,0.02
+USForex Inc.,4,2,50.00,1,25.00,0.02
+AMERIS BANCORP,3,0,0.00,0,0.00,0.01
+"AXOS FINANCIAL, INC.",3,0,0.00,0,0.00,0.01
+Activehours,3,0,0.00,2,66.67,0.01
+"AppFolio, Inc.",3,0,0.00,0,0.00,0.01
+BIYING Inc,3,0,0.00,0,0.00,0.01
+"BREMER BANK, NATIONAL ASSOCIATION",3,0,0.00,0,0.00,0.01
+"Bilt Technologies, Inc.",3,0,0.00,0,0.00,0.01
+"BitGo Holdings, Inc.",3,0,0.00,0,0.00,0.01
+Celsius US Holding LLC,3,3,100.00,0,0.00,0.01
+FLORIDA HOME TRUST MORTGAGE,3,0,0.00,0,0.00,0.01
+FULTON FINANCIAL CORPORATION,3,0,0.00,0,0.00,0.01
+"GVA Holdings, LLC",3,0,0.00,0,0.00,0.01
+ICUL Service Corporation,3,0,0.00,3,100.00,0.01
+Instarem PTE Limited,3,1,33.33,0,0.00,0.01
+Lincoln Financial Services,3,3,100.00,0,0.00,0.01
+"Majority USA, LLC",3,0,0.00,0,0.00,0.01
+Mercedes Benz Financial Services,3,0,0.00,0,0.00,0.01
+"Metallicus, Inc.",3,0,0.00,0,0.00,0.01
+Novo Platform Inc.,3,2,66.67,0,0.00,0.01
+PAY-O-MATIC,3,0,0.00,0,0.00,0.01
+"Relay Financial (US), Corp.",3,0,0.00,0,0.00,0.01
+Resurgent Capital Services L.P.,3,0,0.00,0,0.00,0.01
+"TRANSCARD, LLC",3,0,0.00,1,33.33,0.01
+"True Link Financial, Inc.",3,0,0.00,0,0.00,0.01
+VALLEY NATIONAL BANCORP,3,2,66.67,0,0.00,0.01
+"Westlake Services, LLC",3,0,0.00,0,0.00,0.01
+"ACI Worldwide, Corp.",2,0,0.00,0,0.00,0.01
+AMERICAN HONDA FINANCE CORP,2,0,0.00,0,0.00,0.01
+ATM OPS INC,2,2,100.00,0,0.00,0.01
+American Coradius International LLC,2,0,0.00,0,0.00,0.01
+"Avant Holding Company, Inc.",2,0,0.00,0,0.00,0.01
+"BANKUNITED, NATIONAL ASSOCIATION",2,0,0.00,0,0.00,0.01
+BANNER CORPORATION,2,0,0.00,0,0.00,0.01
+Bella Sloan Enterprises,2,0,0.00,0,0.00,0.01
+Bridgecrest Acceptance Corporation,2,0,0.00,0,0.00,0.01
+CNG HOLDINGS INC,2,1,50.00,0,0.00,0.01
+"COLUMBIA BANKING SYSTEM, INC.",2,0,0.00,0,0.00,0.01
+"Choice Money Transfer, Inc.",2,0,0.00,2,100.00,0.01
+"CoinZoom, Inc.",2,0,0.00,0,0.00,0.01
+"Conn's, Inc.",2,0,0.00,0,0.00,0.01
+Currencies Direct Inc.,2,0,0.00,0,0.00,0.01
+"DIME COMMUNITY BANCSHARES, INC.",2,0,0.00,0,0.00,0.01
+Divergent Consumer Services,2,2,100.00,0,0.00,0.01
+"EVERBANK, NATIONAL ASSOCIATION",2,0,0.00,0,0.00,0.01
+FIRST NATIONAL BANK OF PENNSYLVANIA,2,0,0.00,0,0.00,0.01
+FIRST PORTFOLIO SERVICING INC,2,0,0.00,0,0.00,0.01
+"Fidelity National Financial, Inc",2,0,0.00,0,0.00,0.01
+"Fidelity National Information Services, Inc. (FNIS)",2,0,0.00,0,0.00,0.01
+Freedom Mortgage Company,2,0,0.00,0,0.00,0.01
+GETM INCORPORATED,2,2,100.00,0,0.00,0.01
+"HEARTLAND FINANCIAL USA, INC.",2,0,0.00,0,0.00,0.01
+"HOPE BANCORP, INC.",2,0,0.00,0,0.00,0.01
+Hanwha QCells USA Corp,2,0,0.00,0,0.00,0.01
+Healthcare Finance Direct LLC.,2,0,0.00,0,0.00,0.01
+"Home Loan Center, Inc.",2,0,0.00,0,0.00,0.01
+"Intermex Wire Transfer, LLC",2,0,0.00,0,0.00,0.01
+M1 Holdings Inc.,2,0,0.00,0,0.00,0.01
+MECHANICS BANK,2,0,0.00,0,0.00,0.01
+MORGAN STANLEY & CO. LLC,2,0,0.00,0,0.00,0.01
+"Magnus Title Agency, LLC",2,0,0.00,1,50.00,0.01
+"National Credit Adjusters, LLC",2,0,0.00,0,0.00,0.01
+"Nelnet, Inc.",2,0,0.00,0,0.00,0.01
+"Omnex Group, Inc.",2,0,0.00,0,0.00,0.01
+PLACID NK CORPORATION,2,0,0.00,0,0.00,0.01
+PLAID INC.,2,0,0.00,0,0.00,0.01
+"Perpay, Inc.",2,0,0.00,1,50.00,0.01
+"Pomelo International, Inc",2,0,0.00,0,0.00,0.01
+"RAM America, Inc",2,0,0.00,0,0.00,0.01
+RANDOLPH-BROOKS FEDERAL CREDIT UNION,2,0,0.00,0,0.00,0.01
+"Rapid Investments Holdings, Inc",2,0,0.00,1,50.00,0.01
+SBG Financial,2,2,100.00,0,0.00,0.01
+SCHOOLSFIRST FEDERAL CREDIT UNION,2,0,0.00,0,0.00,0.01
+STATE STREET BANK AND TRUST COMPANY,2,2,100.00,0,0.00,0.01
+Sunlight Financial LLC,2,0,0.00,0,0.00,0.01
+"TEXAS CAPITAL BANCSHARES, INC.",2,0,0.00,0,0.00,0.01
+TomoCredit Inc.,2,0,0.00,0,0.00,0.01
+"TradeStation Group, Inc.",2,0,0.00,0,0.00,0.01
+UBS BANK USA,2,0,0.00,0,0.00,0.01
+"UPGRADE, INC.",2,0,0.00,0,0.00,0.01
+WAFD BANK,2,0,0.00,0,0.00,0.01
+1st Franklin Financial Corporation,1,0,0.00,0,0.00,0.00
+"A.C.S. Companies, Inc. I",1,1,100.00,0,0.00,0.00
+"APPLE FINANCIAL HOLDINGS, INC.",1,0,0.00,0,0.00,0.00
+AURORA FINANCIAL GROUP INC,1,0,0.00,0,0.00,0.00
+"Access Capital Services, Inc.",1,1,100.00,0,0.00,0.00
+Access Loan Services Inc.,1,1,100.00,0,0.00,0.00
+"Advance America, Cash Advance Centers, Inc.",1,0,0.00,0,0.00,0.00
+"Allied International Credit Corp., (US)",1,0,0.00,0,0.00,0.00
+"American Credit Acceptance, LLC",1,1,100.00,0,0.00,0.00
+"Amsher Collection Services, Inc.",1,0,0.00,0,0.00,0.00
+"Anchor Financial, Inc.",1,0,0.00,0,0.00,0.00
+"Aqua Finance, Inc.",1,0,0.00,0,0.00,0.00
+Arative Technologies LLC  (Bancoli),1,0,0.00,0,0.00,0.00
+"Atlanta Check Cashers, Inc",1,0,0.00,0,0.00,0.00
+"Atlantic Union Bankshares, Inc.",1,0,0.00,0,0.00,0.00
+BANCFIRST CORPORATION,1,0,0.00,0,0.00,0.00
+BANCO PICHINCHA MIAMI AGENCY,1,0,0.00,0,0.00,0.00
+BANK OF HAWAII CORPORATION,1,0,0.00,0,0.00,0.00
+BANKERS HEALTHCARE GROUP LLC,1,0,0.00,0,0.00,0.00
+"BANKMOBILE TECHNOLOGIES, INC",1,0,0.00,0,0.00,0.00
+BEACON FINANCIAL CORPORATION,1,0,0.00,0,0.00,0.00
+BID SOLUTIONS LLC,1,1,100.00,0,0.00,0.00
+BUSEY BANK,1,0,0.00,0,0.00,0.00
+"Bakkt Opco Holdings, LLC",1,0,0.00,0,0.00,0.00
+Betterment LLC,1,0,0.00,0,0.00,0.00
+"Bizcorp, LLC",1,1,100.00,0,0.00,0.00
+"Bursey & Associates, P.C.",1,0,0.00,0,0.00,0.00
+"CARRINGTON MORTGAGE SERVICES, LLC",1,0,0.00,0,0.00,0.00
+"CHECK CASHIERS, INC.",1,0,0.00,0,0.00,0.00
+CIG FINANCIAL LLC,1,0,0.00,0,0.00,0.00
+CL Holdings LLC,1,0,0.00,0,0.00,0.00
+"CLGF Holdco 1, LLC",1,0,0.00,0,0.00,0.00
+"CMG Financial Services, Inc.",1,0,0.00,0,0.00,0.00
+CNG FINANCIAL CORPORATION,1,0,0.00,0,0.00,0.00
+"COMMUNITY FINANCIAL SYSTEM, INC.",1,0,0.00,0,0.00,0.00
+CORELOGIC INC,1,0,0.00,0,0.00,0.00
+CREDIT ACCEPTANCE CORPORATION,1,0,0.00,0,0.00,0.00
+CURO Intermediate Holdings,1,0,0.00,0,0.00,0.00
+"Capital Accounts, LLC",1,1,100.00,0,0.00,0.00
+"Carter-Young, Inc.",1,0,0.00,0,0.00,0.00
+"Castle Rock Mortgage, LLC",1,1,100.00,1,100.00,0.00
+Checkbook Inc,1,0,0.00,0,0.00,0.00
+"ClearOne Advantage, LLC",1,0,0.00,0,0.00,0.00
+"Cliff's Finance Co., Inc.",1,1,100.00,0,0.00,0.00
+"Coastal Capital Processing, LLC",1,1,100.00,0,0.00,0.00
+"Colony Brands, Inc.",1,0,0.00,1,100.00,0.00
+Cottonwood Financial Ltd.,1,0,0.00,0,0.00,0.00
+CrediautoUSA Financial Company LLC,1,1,100.00,0,0.00,0.00
+Credit Bureau Services Association,1,0,0.00,0,0.00,0.00
+"Credit Central Holdings, LLC",1,0,0.00,0,0.00,0.00
+Credit Fresh Holdings Inc,1,0,0.00,0,0.00,0.00
+"CreditNinja Lending, LLC",1,0,0.00,0,0.00,0.00
+Credova Holdings Inc,1,0,0.00,0,0.00,0.00
+"Cronheim & Larsson, LLC",1,1,100.00,0,0.00,0.00
+CrossCountry Mortgage LLC,1,0,0.00,1,100.00,0.00
+DFC Global Corp.,1,0,0.00,0,0.00,0.00
+"Digital Access, LLC",1,0,0.00,0,0.00,0.00
+Digital Currency Group Inc,1,1,100.00,0,0.00,0.00
+"Doxo, Inc.",1,0,0.00,0,0.00,0.00
+Driveway Finance Corporation,1,0,0.00,0,0.00,0.00
+EASTERN BANKSHARES INC,1,0,0.00,1,100.00,0.00
+EVERCOMMERCE SOLUTIONS INC.,1,0,0.00,0,0.00,0.00
+EarnUp Inc.,1,1,100.00,0,0.00,0.00
+EdFinancial Services,1,0,0.00,0,0.00,0.00
+Escrow Inc,1,1,100.00,0,0.00,0.00
+Everi Payments Inc.,1,0,0.00,0,0.00,0.00
+"Exeter Finance, LLC.",1,0,0.00,0,0.00,0.00
+"Expanse Financial Technologies, Inc. f/k/a Prepaid Ventures, LTD",1,0,0.00,0,0.00,0.00
+FB FINANCIAL CORPORATION,1,0,0.00,0,0.00,0.00
+"FIDELITY CAPITAL HOLDINGS, INC",1,1,100.00,0,0.00,0.00
+FIRST ADVANTAGE CORPORATION,1,0,0.00,0,0.00,0.00
+"FIRST HAWAIIAN, INC.",1,0,0.00,0,0.00,0.00
+"FIRST INTERSTATE BANCSYSTEM, INC.",1,0,0.00,0,0.00,0.00
+FNZ WMS HOLDCO LLC,1,1,100.00,0,0.00,0.00
+FORD MOTOR CREDIT CO.,1,0,0.00,0,0.00,0.00
+"Fay Servicing, LLC",1,0,0.00,0,0.00,0.00
+First Advantage LNS Inc.,1,0,0.00,0,0.00,0.00
+"First Title & Escrow, Inc",1,1,100.00,0,0.00,0.00
+"Fold, Inc.",1,0,0.00,0,0.00,0.00
+FourLeaf Federal Credit Union,1,0,0.00,0,0.00,0.00
+"GREENSKY OPERATIONS, LLC",1,0,0.00,0,0.00,0.00
+Glacier Bancorp Inc.,1,0,0.00,0,0.00,0.00
+Global Lending Services LLC,1,0,0.00,0,0.00,0.00
+"Grain Technology, Inc.",1,0,0.00,0,0.00,0.00
+Greyhound Capital Group LLC,1,1,100.00,0,0.00,0.00
+"Halsted Financial Services, LLC.",1,0,0.00,0,0.00,0.00
+"Hatfield, Inc.",1,0,0.00,0,0.00,0.00
+IDAHO CENTRAL CREDIT UNION,1,0,0.00,0,0.00,0.00
+"IMC Capital, LLC",1,1,100.00,0,0.00,0.00
+"INDEPENDENT BANK GROUP, INC.",1,0,0.00,0,0.00,0.00
+INSPERITY INC,1,0,0.00,0,0.00,0.00
+"INTER & CO PAYMENTS, INC.",1,0,0.00,0,0.00,0.00
+"INTERCONTINENTAL EXCHANGE, INC.",1,0,0.00,0,0.00,0.00
+"Insikt, Inc.",1,1,100.00,0,0.00,0.00
+"JH Portfolio Debt Equities, LLC",1,1,100.00,0,0.00,0.00
+"JHL, LLC",1,0,0.00,0,0.00,0.00
+"JMD,LLC",1,1,100.00,0,0.00,0.00
+"January Technologies, Inc",1,0,0.00,0,0.00,0.00
+"Jim Bottin Enterprises, Inc",1,0,0.00,0,0.00,0.00
+"King of Credit Financial, Inc",1,0,0.00,0,0.00,0.00
+Kiva Microfunds,1,0,0.00,0,0.00,0.00
+"Kriya Capital, LLC",1,0,0.00,0,0.00,0.00
+LEXISNEXIS,1,0,0.00,0,0.00,0.00
+Layer2 Financial Inc.,1,0,0.00,0,0.00,0.00
+LendingPoint Holdings LLC,1,0,0.00,0,0.00,0.00
+LendingUSA,1,0,0.00,0,0.00,0.00
+"Lennar Financial Services, LLC",1,0,0.00,0,0.00,0.00
+Linebarger Goggan Blair & Sampson LLP,1,0,0.00,0,0.00,0.00
+"Luno US, Inc.",1,0,0.00,0,0.00,0.00
+"MARINER FINANCE, LLC",1,0,0.00,0,0.00,0.00
+MILLS LTD. dba Credit Bureau of Klamath County,1,1,100.00,0,0.00,0.00
+"Maximus Federal Services, Inc.",1,0,0.00,0,0.00,0.00
+Maxitransfers LLC,1,0,0.00,0,0.00,0.00
+"Medical Data Systems, Inc.",1,0,0.00,0,0.00,0.00
+"Mexico Transfers, Inc.",1,1,100.00,0,0.00,0.00
+"Mezu, Inc",1,0,0.00,0,0.00,0.00
+"Mobiloans, LLC",1,1,100.00,0,0.00,0.00
+"Money Transfer Acquisition, Inc.",1,0,0.00,0,0.00,0.00
+Monterey Financial Services LLC,1,0,0.00,0,0.00,0.00
+Moon Inc.,1,0,0.00,0,0.00,0.00
+"Mountain Run Solutions, LLC",1,0,0.00,0,0.00,0.00
+"NY Community Financial, LLC",1,1,100.00,0,0.00,0.00
+"National Settlement Services, Inc",1,1,100.00,0,0.00,0.00
+"Navient Solutions, LLC.",1,0,0.00,0,0.00,0.00
+"NerdWallet, Inc.",1,0,0.00,0,0.00,0.00
+"Northern Trust Company, The",1,0,0.00,0,0.00,0.00
+NowackHoward LLC,1,0,0.00,0,0.00,0.00
+OCEANFIRST FINANCIAL CORP.,1,0,0.00,0,0.00,0.00
+"Oasis Legal Finance Holding Company, LLC",1,0,0.00,0,0.00,0.00
+Ocean Lending Home Loans,1,1,100.00,0,0.00,0.00
+Ocwen Financial Corporation,1,0,0.00,0,0.00,0.00
+OpenRoad Financial Services Inc,1,0,0.00,0,0.00,0.00
+"PACIFIC PREMIER BANCORP, INC.",1,0,0.00,0,0.00,0.00
+"PENNYMAC LOAN SERVICES, LLC.",1,0,0.00,0,0.00,0.00
+"PROSPERITY BANCSHARES, INC.",1,0,0.00,0,0.00,0.00
+Paradigm Capital Group,1,1,100.00,0,0.00,0.00
+"Paramount GR Holdings, LLC",1,0,0.00,0,0.00,0.00
+"PayNearMe MT, Inc.",1,0,0.00,0,0.00,0.00
+"Pintor Partners, LP",1,0,0.00,0,0.00,0.00
+"Plastyc, Inc.",1,1,100.00,0,0.00,0.00
+Possible Financial Inc,1,0,0.00,0,0.00,0.00
+"Quick Bridge Funding, LLC",1,0,0.00,0,0.00,0.00
+Regional Management Corporation,1,0,0.00,0,0.00,0.00
+"Risecredit, LLC",1,0,0.00,0,0.00,0.00
+"River City Finance Co., Inc.",1,1,100.00,0,0.00,0.00
+"Roadrunner Account Services, LLC",1,0,0.00,0,0.00,0.00
+"Rocket Mortgage, LLC",1,0,0.00,0,0.00,0.00
+S.B.S. Trust Deed Network,1,1,100.00,0,0.00,0.00
+SAMUEL I WHITE PC,1,0,0.00,0,0.00,0.00
+"SANDY SPRING BANCORP, INC.",1,0,0.00,0,0.00,0.00
+SIMMONS FIRST NATIONAL CORPORATION,1,0,0.00,0,0.00,0.00
+SLM CORPORATION,1,0,0.00,0,0.00,0.00
+STAR ONE CREDIT UNION,1,0,0.00,0,0.00,0.00
+"STATE BANKSHARES, INC.",1,0,0.00,0,0.00,0.00
+STELLAR BANCORP INC.,1,0,0.00,0,0.00,0.00
+Solar Mosaic LLC,1,0,0.00,0,0.00,0.00
+Southern Auto Finance Co,1,0,0.00,0,0.00,0.00
+"TJC Mortgage, Inc.",1,0,0.00,0,0.00,0.00
+TRANSWORLD SYSTEMS INC,1,0,0.00,0,0.00,0.00
+"TRUEBILL, INC",1,1,100.00,1,100.00,0.00
+The Aligned Company DBA Extra,1,0,0.00,0,0.00,0.00
+"The CBE Group, Inc.",1,0,0.00,0,0.00,0.00
+"Tilt Finance, Inc.",1,0,0.00,1,100.00,0.00
+"Total Card, Inc.",1,0,0.00,0,0.00,0.00
+UNITED COMMUNITY BANK,1,0,0.00,0,0.00,0.00
+"United Check Recovery Bureau, Inc.",1,0,0.00,0,0.00,0.00
+"Upstart Holdings, Inc.",1,0,0.00,0,0.00,0.00
+VW Credit,1,0,0.00,0,0.00,0.00
+"Valon Technologies, Inc.",1,0,0.00,0,0.00,0.00
+WEALTHFRONT CORPORATION,1,0,0.00,0,0.00,0.00
+"WESBANCO BANK, INC.",1,0,0.00,0,0.00,0.00
+WLCC,1,0,0.00,0,0.00,0.00
+Wave Financial USA Inc.,1,0,0.00,0,0.00,0.00
+ZWICKER & ASSOCIATES,1,0,0.00,0,0.00,0.00
+"Zap Solutions, Inc.",1,0,0.00,0,0.00,0.00
+"bitFlyer USA, Inc.",1,0,0.00,0,0.00,0.00

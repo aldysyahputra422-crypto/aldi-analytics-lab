@@ -1,0 +1,437 @@
+company_id,company_name
+1,1st Franklin Financial Corporation
+2,"A.C.S. Companies, Inc. I"
+3,"ACI Worldwide, Corp."
+4,ADP Inc.
+5,ALLIANT CREDIT UNION
+6,ALLY FINANCIAL INC.
+7,"AMALGAMATED TOKEN SERVICES, INC."
+8,AMERICA FIRST FEDERAL CREDIT UNION
+9,AMERICAN EXPRESS COMPANY
+10,AMERICAN HONDA FINANCE CORP
+11,AMERIS BANCORP
+12,"APPLE FINANCIAL HOLDINGS, INC."
+13,"ARVEST BANK GROUP, INC."
+14,ASSOCIATED BANC-CORP
+15,ATM OPS INC
+16,AURORA FINANCIAL GROUP INC
+17,"AXOS FINANCIAL, INC."
+18,Abra
+19,"Access Capital Services, Inc."
+20,Access Loan Services Inc.
+21,Activehours
+22,"Advance America, Cash Advance Centers, Inc."
+23,"Affirm Holdings, Inc"
+24,Airtm Inc.
+25,Albert Corporation
+26,"Allied International Credit Corp., (US)"
+27,American Coradius International LLC
+28,"American Credit Acceptance, LLC"
+29,Amscot Corporation
+30,"Amsher Collection Services, Inc."
+31,"Anchor Financial, Inc."
+32,"AppFolio, Inc."
+33,"Aqua Finance, Inc."
+34,Arative Technologies LLC  (Bancoli)
+35,Athena Bitcoin Inc
+36,"Atlanta Check Cashers, Inc"
+37,"Atlantic Union Bankshares, Inc."
+38,"Avant Holding Company, Inc."
+39,"B9, Inc."
+40,BAM Management US Holdings Inc.
+41,BANCFIRST CORPORATION
+42,BANCO PICHINCHA MIAMI AGENCY
+43,BANCO POPULAR DE PUERTO RICO
+44,"BANK OF AMERICA, NATIONAL ASSOCIATION"
+45,BANK OF HAWAII CORPORATION
+46,"BANK OF NEW YORK MELLON CORPORATION, THE"
+47,BANK OZK
+48,BANKERS HEALTHCARE GROUP LLC
+49,"BANKMOBILE TECHNOLOGIES, INC"
+50,"BANKUNITED, NATIONAL ASSOCIATION"
+51,BANNER CORPORATION
+52,BARCLAYS BANK DELAWARE
+53,BEACON FINANCIAL CORPORATION
+54,BID SOLUTIONS LLC
+55,"BILL.COM, LLC"
+56,BIYING Inc
+57,"BMANSOL Intermediate Holdings, Inc."
+58,BMO BANK NATIONAL ASSOCIATION
+59,BOEING EMPLOYEES' CREDIT UNION
+60,BOK FINANCIAL CORP
+61,"BREMER BANK, NATIONAL ASSOCIATION"
+62,BUSEY BANK
+63,"Bakkt Opco Holdings, LLC"
+64,Bella Sloan Enterprises
+65,Betterment LLC
+66,"Bilt Technologies, Inc."
+67,"BitGo Holdings, Inc."
+68,"Bitstamp USA, Inc."
+69,"Bizcorp, LLC"
+70,Blackhawk Network Holdings Inc.
+71,"Block, Inc."
+72,"Blockchain.com, Inc."
+73,"Branch Messenger, Inc."
+74,"Bread Financial Holdings, Inc."
+75,"Bridge IT, Inc."
+76,Bridgecrest Acceptance Corporation
+77,Bright Capital Inc
+78,"Bursey & Associates, P.C."
+79,CADENCE BANK
+80,CAPITAL ONE FINANCIAL CORPORATION
+81,CARD Corporation
+82,"CARRINGTON MORTGAGE SERVICES, LLC"
+83,CATHAY BANK
+84,CCF Intermediate Holdings LLC
+85,CEX.IO CORP.
+86,"CHARLES SCHWAB CORPORATION, THE"
+87,"CHECK CASHIERS, INC."
+88,CIBC BANCORP USA INC.
+89,CIG FINANCIAL LLC
+90,"CITIBANK, N.A."
+91,"CITIZENS FINANCIAL GROUP, INC."
+92,CL Holdings LLC
+93,"CLGF Holdco 1, LLC"
+94,"CMG Financial Services, Inc."
+95,CNG FINANCIAL CORPORATION
+96,CNG HOLDINGS INC
+97,COINFLIP LLC
+98,"COLUMBIA BANKING SYSTEM, INC."
+99,COMMERCE BANK
+100,"COMMUNITY FINANCIAL SYSTEM, INC."
+101,CORELOGIC INC
+102,CREDIT ACCEPTANCE CORPORATION
+103,"CULLEN/FROST BANKERS, INC."
+104,CURO Intermediate Holdings
+105,"CUSTOMERS BANCORP, INC"
+106,"Capital Accounts, LLC"
+107,CapitalJ Inc. dba Juno
+108,"Carter-Young, Inc."
+109,"Carvana Group, LLC"
+110,"Castle Rock Mortgage, LLC"
+111,Celsius US Holding LLC
+112,"Certegy Holdings, LLC"
+113,Checkbook Inc
+114,Chime Financial Inc
+115,Chime Inc.
+116,"Choice Money Transfer, Inc."
+117,Circle Internet Financial
+118,"ClearOne Advantage, LLC"
+119,"Cliff's Finance Co., Inc."
+120,"Coastal Capital Processing, LLC"
+121,"CoinZoom, Inc."
+122,"Coinbase, Inc."
+123,"Coinme Holdings, Inc."
+124,"Colony Brands, Inc."
+125,Comerica
+126,Conduent Incorporated
+127,"Conn's, Inc."
+128,Cottonwood Financial Ltd.
+129,CrediautoUSA Financial Company LLC
+130,Credit Bureau Services Association
+131,"Credit Central Holdings, LLC"
+132,Credit Fresh Holdings Inc
+133,"Credit Karma, LLC"
+134,"CreditNinja Lending, LLC"
+135,Credova Holdings Inc
+136,"Cronheim & Larsson, LLC"
+137,CrossCountry Mortgage LLC
+138,Currencies Direct Inc.
+139,"DApps Platform, Inc."
+140,DFC Global Corp.
+141,"DIME COMMUNITY BANCSHARES, INC."
+142,DISCOVER BANK
+143,"DailyPay, Inc"
+144,"Dave Operating, LLC"
+145,Deutsche Bank
+146,"Digital Access, LLC"
+147,Digital Currency Group Inc
+148,Divergent Consumer Services
+149,"Doxo, Inc."
+150,Driveway Finance Corporation
+151,EAST WEST BANK
+152,EASTERN BANKSHARES INC
+153,"ENOVA INTERNATIONAL, INC."
+154,"EQUIFAX, INC."
+155,"EVERBANK, NATIONAL ASSOCIATION"
+156,EVERCOMMERCE SOLUTIONS INC.
+157,"Early Warning Services, LLC"
+158,EarnUp Inc.
+159,EdFinancial Services
+160,Escrow Inc
+161,Everi Payments Inc.
+162,"Exeter Finance, LLC."
+163,"Exodus Movement, Inc."
+164,"Expanse Financial Technologies, Inc. f/k/a Prepaid Ventures, LTD"
+165,Experian Information Solutions Inc.
+166,FB FINANCIAL CORPORATION
+167,"FIDELITY CAPITAL HOLDINGS, INC"
+168,FIFTH THIRD FINANCIAL CORPORATION
+169,FIRST ADVANTAGE CORPORATION
+170,"FIRST CITIZENS BANCSHARES, INC."
+171,"FIRST HAWAIIAN, INC."
+172,FIRST HORIZON BANK
+173,"FIRST INTERSTATE BANCSYSTEM, INC."
+174,FIRST NATIONAL BANK OF OMAHA
+175,FIRST NATIONAL BANK OF PENNSYLVANIA
+176,FIRST PORTFOLIO SERVICING INC
+177,FIRST TECHNOLOGY FEDERAL CREDIT UNION
+178,FIRSTBANK
+179,FIRSTBANK PUERTO RICO
+180,FISERV FINXACT CORE
+181,FLORIDA HOME TRUST MORTGAGE
+182,FNZ WMS HOLDCO LLC
+183,FORD MOTOR CREDIT CO.
+184,FULTON FINANCIAL CORPORATION
+185,"Fay Servicing, LLC"
+186,"Fidelity National Financial, Inc"
+187,"Fidelity National Information Services, Inc. (FNIS)"
+188,FinCo Services Inc DBA Current
+189,First Advantage LNS Inc.
+190,"First Title & Escrow, Inc"
+191,"Flexible Finance, Inc."
+192,"Fold, Inc."
+193,"Foris DAX, Inc."
+194,FourLeaf Federal Credit Union
+195,Freedom Mortgage Company
+196,GETM INCORPORATED
+197,"GOLDEN 1 CREDIT UNION, THE"
+198,GOLDMAN SACHS BANK USA
+199,"GREENSKY OPERATIONS, LLC"
+200,"GVA Holdings, LLC"
+201,"General Motors Financial Company, Inc."
+202,Glacier Bancorp Inc.
+203,Global Lending Services LLC
+204,Global Tel*Link Corporation
+205,Google Compare Credit Cards Inc.
+206,"Grain Technology, Inc."
+207,"Greenlight Financial Technology, Inc"
+208,Greyhound Capital Group LLC
+209,"HEARTLAND FINANCIAL USA, INC."
+210,HEARTLAND PAYMENT SYSTEMS INC
+211,"HOPE BANCORP, INC."
+212,HSBC NORTH AMERICA HOLDINGS INC.
+213,"HUNTINGTON NATIONAL BANK, THE"
+214,"Halsted Financial Services, LLC."
+215,Hanwha QCells USA Corp
+216,"Hatfield, Inc."
+217,Healthcare Finance Direct LLC.
+218,HoldCo LLC
+219,"Home Loan Center, Inc."
+220,ICUL Service Corporation
+221,IDAHO CENTRAL CREDIT UNION
+222,"IDT Telecom, Inc"
+223,"IMC Capital, LLC"
+224,"INDEPENDENT BANK GROUP, INC."
+225,INSPERITY INC
+226,"INTER & CO PAYMENTS, INC."
+227,"INTERCONTINENTAL EXCHANGE, INC."
+228,Incomm Holdings Inc.
+229,Indie Technology DBA Found
+230,"Ingo Money, Inc."
+231,"Insikt, Inc."
+232,Instarem PTE Limited
+233,"Intermex Wire Transfer, LLC"
+234,"JH Portfolio Debt Equities, LLC"
+235,"JHL, LLC"
+236,"JMD,LLC"
+237,JPMORGAN CHASE & CO.
+238,"January Technologies, Inc"
+239,"Jim Bottin Enterprises, Inc"
+240,"John C. Heath, Attorney at Law, PLLC"
+241,KEYCORP
+242,"Kabompo Holdings, Ltd."
+243,"King of Credit Financial, Inc"
+244,Kiva Microfunds
+245,Klarna AB
+246,"Kriya Capital, LLC"
+247,LEXISNEXIS
+248,Layer2 Financial Inc.
+249,LendingPoint Holdings LLC
+250,LendingUSA
+251,"Lennar Financial Services, LLC"
+252,Lincoln Financial Services
+253,Linebarger Goggan Blair & Sampson LLP
+254,"Luno US, Inc."
+255,M&T BANK CORPORATION
+256,M1 Holdings Inc.
+257,"MARINER FINANCE, LLC"
+258,MECHANICS BANK
+259,MIDFIRST BANK
+260,MILLS LTD. dba Credit Bureau of Klamath County
+261,MONEYGRAM PAYMENT SYSTEMS WORLDWIDE INC
+262,MORGAN STANLEY & CO. LLC
+263,MOUNTAIN AMERICA FEDERAL CREDIT UNION
+264,"Magnus Title Agency, LLC"
+265,"Majority USA, LLC"
+266,"Maximus Federal Services, Inc."
+267,Maxitransfers LLC
+268,McKenzie Management LLC
+269,"Medical Data Systems, Inc."
+270,"Mercari, Inc."
+271,Mercedes Benz Financial Services
+272,"Mercury Technologies, Inc."
+273,Meta Payments Inc.
+274,"Metallicus, Inc."
+275,"Mexico Transfers, Inc."
+276,"Mezu, Inc"
+277,"Mobiloans, LLC"
+278,"Money Transfer Acquisition, Inc."
+279,MoneyLion Inc.
+280,Moneytree Inc
+281,Monterey Financial Services LLC
+282,Moon Inc.
+283,"Mountain Run Solutions, LLC"
+284,Mr. Cooper Group Inc.
+285,NAVY FEDERAL CREDIT UNION
+286,NEW YORK COMMUNITY BANCORP INC
+287,NORTHWEST BANCSHARES INC
+288,"NY Community Financial, LLC"
+289,"National Credit Adjusters, LLC"
+290,"National Settlement Services, Inc"
+291,"Navient Solutions, LLC."
+292,"Nelnet, Inc."
+293,"NerdWallet, Inc."
+294,Netspend Corporation
+295,Newport Intermediate Inc.
+296,Next Financial Inc. dba Copper
+297,"Northern Trust Company, The"
+298,Novo Platform Inc.
+299,NowackHoward LLC
+300,OCEANFIRST FINANCIAL CORP.
+301,OKX INC.
+302,OLD NATIONAL BANCORP
+303,OPORTUN FINANCIAL CORPORATION
+304,"OPTUM BANK, INC."
+305,"Oasis Legal Finance Holding Company, LLC"
+306,Ocean Lending Home Loans
+307,Ocwen Financial Corporation
+308,"Omnex Group, Inc."
+309,OneMain Finance Corporation
+310,OpenRoad Financial Services Inc
+311,"PACIFIC PREMIER BANCORP, INC."
+312,PAY-O-MATIC
+313,"PENNYMAC LOAN SERVICES, LLC."
+314,PENTAGON FEDERAL CREDIT UNION
+315,PLACID NK CORPORATION
+316,PLAID INC.
+317,"PLS GROUP, INC"
+318,PNC Bank N.A.
+319,"PROSPERITY BANCSHARES, INC."
+320,Paradigm Capital Group
+321,"Paramount GR Holdings, LLC"
+322,"Paxful Holdings, Inc."
+323,"PayNearMe MT, Inc."
+324,"Payactiv, Inc."
+325,Payfare International Inc.
+326,"Paypal Holdings, Inc"
+327,Paysend US LLC
+328,Payward Ventures Inc. dba Kraken
+329,"Perpay, Inc."
+330,"Pintor Partners, LP"
+331,Plastiq Inc.
+332,"Plastyc, Inc."
+333,"Pomelo International, Inc"
+334,"Populus Financial Group, Inc. (F/K/A Ace Cash Express)"
+335,Possible Financial Inc
+336,"Propel, Inc."
+337,"Quick Bridge Funding, LLC"
+338,"RAM America, Inc"
+339,RANDOLPH-BROOKS FEDERAL CREDIT UNION
+340,REGIONS FINANCIAL CORPORATION
+341,ROBINHOOD MARKETS INC.
+342,"Rapid Investments Holdings, Inc"
+343,Regional Management Corporation
+344,"Relay Financial (US), Corp."
+345,"Remitly, Inc."
+346,Resurgent Capital Services L.P.
+347,Revolut Technologies Inc.
+348,"Ria Envia, LLC"
+349,"Risecredit, LLC"
+350,"River City Finance Co., Inc."
+351,"Roadrunner Account Services, LLC"
+352,"Rocket Mortgage, LLC"
+353,S.B.S. Trust Deed Network
+354,SAMUEL I WHITE PC
+355,SAN DIEGO COUNTY CREDIT UNION
+356,"SANDY SPRING BANCORP, INC."
+357,"SANTANDER HOLDINGS USA, INC."
+358,SBG Financial
+359,SCHOOLSFIRST FEDERAL CREDIT UNION
+360,"SELECT PORTFOLIO SERVICING, INC."
+361,SIMMONS FIRST NATIONAL CORPORATION
+362,SLM CORPORATION
+363,"SOFI TECHNOLOGIES, INC."
+364,SOUTHSTATE BANK CORPORATION
+365,STAR ONE CREDIT UNION
+366,"STATE BANKSHARES, INC."
+367,STATE EMPLOYEES’ CREDIT UNION
+368,STATE STREET BANK AND TRUST COMPANY
+369,STELLAR BANCORP INC.
+370,SUNCOAST CREDIT UNION
+371,SYNCHRONY FINANCIAL
+372,"Securus J Holdings, LLC"
+373,Self Financial Inc.
+374,Sezzle Inc.
+375,"Shellpoint Partners, LLC"
+376,Sigue Corp.
+377,"Skrill USA, Inc."
+378,SoLo Funds Inc.
+379,Solar Mosaic LLC
+380,Southern Auto Finance Co
+381,Sunlight Financial LLC
+382,Synovus Bank
+383,TD BANK US HOLDING COMPANY
+384,"TEXAS CAPITAL BANCSHARES, INC."
+385,"TJC Mortgage, Inc."
+386,TOYOTA MOTOR CREDIT CORPORATION
+387,"TRANSCARD, LLC"
+388,"TRANSUNION INTERMEDIATE HOLDINGS, INC."
+389,TRANSWORLD SYSTEMS INC
+390,"TRUEBILL, INC"
+391,TRUIST FINANCIAL CORPORATION
+392,TapTap Send Inc.
+393,"Tesla, Inc."
+394,The Aligned Company DBA Extra
+395,"The CBE Group, Inc."
+396,"Tilt Finance, Inc."
+397,TomoCredit Inc.
+398,"Total Card, Inc."
+399,"TradeStation Group, Inc."
+400,TransferWise Ltd
+401,"True Link Financial, Inc."
+402,U.S. BANCORP
+403,UBS BANK USA
+404,UMB FINANCIAL CORPORATION
+405,UNITED COMMUNITY BANK
+406,UNITED SERVICES AUTOMOBILE ASSOCIATION
+407,"UPGRADE, INC."
+408,USForex Inc.
+409,"United Check Recovery Bureau, Inc."
+410,"Upstart Holdings, Inc."
+411,VALLEY NATIONAL BANCORP
+412,VIAMERICAS CORPORATION
+413,VW Credit
+414,VYSTAR CREDIT UNION
+415,"Valon Technologies, Inc."
+416,Veem  Inc.
+417,WAFD BANK
+418,WEALTHFRONT CORPORATION
+419,"WEBSTER BANK, NATIONAL ASSOCIATION"
+420,WEBULL PAY HOLDINGS (US) INC
+421,WELLS FARGO & COMPANY
+422,"WESBANCO BANK, INC."
+423,WESTERN ALLIANCE BANCORPORATION
+424,"WESTERN UNION COMPANY, THE"
+425,WLCC
+426,Wave Financial USA Inc.
+427,"Westlake Services, LLC"
+428,Winklevoss Exchange LLC
+429,WorldRemit Corp.
+430,XOOM CORPORATION
+431,ZIONS BANCORPORATION
+432,ZWICKER & ASSOCIATES
+433,"Zap Solutions, Inc."
+434,Zip Co US Inc.
+435,"bitFlyer USA, Inc."
+436,eToro USA LLC
