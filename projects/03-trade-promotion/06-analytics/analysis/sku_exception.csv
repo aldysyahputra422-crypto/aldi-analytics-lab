@@ -1,0 +1,21 @@
+sku_code,sku_name,brand_name,category_name,margin_tier,list_price,cost,base_unit_margin,base_margin_pct,promo_days,promo_units,promo_baseline_units,promo_gross_margin,promo_baseline_margin,promo_margin_gap,negative_margin_days,zero_volume_days,breakeven_met_days,breakeven_met_rate,margin_erosion_days
+SKU-19,SegarBody Sabun Cair 450ml,SegarBody,Perawatan Diri,Margin rendah (<20%),45000,36400,8600,0.1911,28,1568,923.6,740800,7942616,-7201816,21,1,0,0.0000,28
+SKU-14,WangiFresh Pewangi 800ml,WangiFresh,Perawatan Rumah,Margin rendah (<20%),32000,27200,4800,0.1500,28,1503,967.6,-1336000,4644480,-5980480,21,3,0,0.0000,28
+SKU-12,KilauClean Cuci Piring 750ml,KilauClean,Perawatan Rumah,Margin rendah (<20%),25000,20500,4500,0.1800,28,2189,1320.6,-7000,5942520,-5949520,21,0,0,0.0000,28
+SKU-20,SegarBody Losion 250ml,SegarBody,Perawatan Diri,Margin sedang (20-32%),52000,40000,12000,0.2308,28,1144,696.6,3062800,8359200,-5296400,0,2,1,0.0357,27
+SKU-07,KriukJaya Singkong 150g,KriukJaya,Makanan Ringan,Margin rendah (<20%),16000,13400,2600,0.1625,28,2445,1412.0,-652600,3671304,-4323904,21,2,0,0.0000,28
+SKU-02,SegerTea Lemon 1L,SegerTea,Minuman,Margin rendah (<20%),18000,14900,3100,0.1722,35,2616,1488.7,312000,4614815,-4302815,21,3,0,0.0000,35
+SKU-10,BiskuitSari Keju 200g,BiskuitSari,Makanan Ringan,Margin sedang (20-32%),30000,22800,7200,0.2400,21,1188,698.0,2466600,5025456,-2558856,0,2,1,0.0476,20
+SKU-17,HalusCare Kondisioner 340ml,HalusCare,Perawatan Diri,Margin sedang (20-32%),64000,45400,18600,0.2906,21,779,446.0,5855800,8295786,-2439986,0,3,3,0.1429,18
+SKU-08,KriukJaya Jagung 120g,KriukJaya,Makanan Ringan,Margin sedang (20-32%),19000,14100,4900,0.2579,21,1376,859.7,2121600,4212285,-2090685,0,5,0,0.0000,21
+SKU-11,KilauClean Deterjen 800g,KilauClean,Perawatan Rumah,Margin sedang (20-32%),42000,30700,11300,0.2690,21,913,630.3,5234900,7122729,-1887829,0,4,4,0.1905,17
+SKU-03,SegerTea Oolong 500ml,SegerTea,Minuman,Margin sedang (20-32%),15000,10800,4200,0.2800,28,1835,1179.6,3331500,4954152,-1622652,0,2,3,0.1071,25
+SKU-05,KopiNusa Black 250ml,KopiNusa,Minuman,Margin sedang (20-32%),20000,15000,5000,0.2500,21,1142,754.3,2578000,3771600,-1193600,0,2,3,0.1429,18
+SKU-13,KilauClean Lantai 900ml,KilauClean,Perawatan Rumah,Margin tinggi (>=32%),36000,23000,13000,0.3611,21,869,608.3,6883400,7908420,-1025020,0,2,7,0.3333,14
+SKU-09,BiskuitSari Cokelat 200g,BiskuitSari,Makanan Ringan,Margin tinggi (>=32%),28000,18200,9800,0.3500,28,1500,1045.6,9321200,10246488,-925288,0,1,10,0.3571,18
+SKU-18,HalusCare Serum 50ml,HalusCare,Perawatan Diri,Margin tinggi (>=32%),88000,48400,39600,0.4500,21,553,394.7,15052400,15629328,-576928,0,1,8,0.3810,13
+SKU-01,SegerTea Melati 500ml,SegerTea,Minuman,Margin tinggi (>=32%),12000,7000,5000,0.4167,28,2218,1556.1,7655600,7780600,-125000,0,0,12,0.4286,16
+SKU-04,KopiNusa Latte 250ml,KopiNusa,Minuman,Margin tinggi (>=32%),22000,13600,8400,0.3818,21,1259,806.7,6699200,6776280,-77080,0,2,11,0.5238,10
+SKU-06,KriukJaya Kentang 120g,KriukJaya,Makanan Ringan,Margin tinggi (>=32%),24000,14400,9600,0.4000,28,1945,1303.6,12511200,12514176,-2976,0,2,13,0.4643,15
+SKU-15,WangiFresh Semprot 250ml,WangiFresh,Perawatan Rumah,Margin tinggi (>=32%),48000,26900,21100,0.4396,28,867,608.6,12980100,12841460,138640,0,4,12,0.4286,16
+SKU-16,HalusCare Sampo 340ml,HalusCare,Perawatan Diri,Margin tinggi (>=32%),58000,34200,23800,0.4103,21,854,536.0,13255000,12757038,497962,0,1,12,0.5714,9

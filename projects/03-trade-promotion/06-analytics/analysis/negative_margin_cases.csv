@@ -1,0 +1,16 @@
+sku_code,sku_name,category_name,promo_id,mechanic_name,list_price,cost,net_price,unit_margin,days,units,gross_margin,baseline_margin,margin_gap_vs_baseline
+SKU-14,WangiFresh Pewangi 800ml,Perawatan Rumah,PRM-04,Deep Cut 20%,32000,27200,25600,-1600,7,433,-692800,1161120,-1853920
+SKU-14,WangiFresh Pewangi 800ml,Perawatan Rumah,PRM-02,Deep Cut 20%,32000,27200,25600,-1600,7,370,-592000,1161120,-1753120
+SKU-14,WangiFresh Pewangi 800ml,Perawatan Rumah,PRM-06,Deep Cut 20%,32000,27200,25600,-1600,7,366,-585600,1161120,-1746720
+SKU-07,KriukJaya Singkong 150g,Makanan Ringan,PRM-06,Deep Cut 20%,16000,13400,12800,-600,7,693,-415800,917826,-1333626
+SKU-07,KriukJaya Singkong 150g,Makanan Ringan,PRM-04,Deep Cut 20%,16000,13400,12800,-600,7,661,-396600,917826,-1314426
+SKU-07,KriukJaya Singkong 150g,Makanan Ringan,PRM-02,Deep Cut 20%,16000,13400,12800,-600,7,582,-349200,917826,-1267026
+SKU-12,KilauClean Cuci Piring 750ml,Perawatan Rumah,PRM-04,Deep Cut 20%,25000,20500,20000,-500,7,614,-307000,1485630,-1792630
+SKU-02,SegerTea Lemon 1L,Minuman,PRM-06,Deep Cut 20%,18000,14900,14400,-500,7,584,-292000,922963,-1214963
+SKU-12,KilauClean Cuci Piring 750ml,Perawatan Rumah,PRM-02,Deep Cut 20%,25000,20500,20000,-500,7,578,-289000,1485630,-1774630
+SKU-02,SegerTea Lemon 1L,Minuman,PRM-02,Deep Cut 20%,18000,14900,14400,-500,7,572,-286000,922963,-1208963
+SKU-12,KilauClean Cuci Piring 750ml,Perawatan Rumah,PRM-06,Deep Cut 20%,25000,20500,20000,-500,7,562,-281000,1485630,-1766630
+SKU-02,SegerTea Lemon 1L,Minuman,PRM-04,Deep Cut 20%,18000,14900,14400,-500,7,560,-280000,922963,-1202963
+SKU-19,SegarBody Sabun Cair 450ml,Perawatan Diri,PRM-04,Deep Cut 20%,45000,36400,36000,-400,7,434,-173600,1985654,-2159254
+SKU-19,SegarBody Sabun Cair 450ml,Perawatan Diri,PRM-02,Deep Cut 20%,45000,36400,36000,-400,7,432,-172800,1985654,-2158454
+SKU-19,SegarBody Sabun Cair 450ml,Perawatan Diri,PRM-06,Deep Cut 20%,45000,36400,36000,-400,7,398,-159200,1985654,-2144854

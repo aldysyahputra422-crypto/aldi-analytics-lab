@@ -1,0 +1,10 @@
+rule,column,before,after,example_sale_id,rows_affected,action
+C1,promo_id,None,NULL,1,1176,Literal 'None' converted to NULL; not imputed
+C1,promo_name,None,NULL,1,1176,Literal 'None' converted to NULL; not imputed
+C1,promo_start,None,NULL,1,1176,Literal 'None' converted to NULL; not imputed
+C1,promo_end,None,NULL,1,1176,Literal 'None' converted to NULL; not imputed
+C1,promo_tags,None,NULL,1,1212,Literal 'None' converted to NULL; not imputed
+C2,discount_rate,10%,0.10,283,37,Percentage text ('10%'/'20%') standardized to decimal proportion
+C2,sku_code, sku-11 ,SKU-11,351,12,Trimmed whitespace and uppercased SKU code
+C3,sale_date,2026-01-05T00:00:00Z,2026-01-05,1,1680,ISO timestamp (UTC) reduced to calendar date
+C4,all text,,,,0,Checked remaining text columns for edge whitespace; none found

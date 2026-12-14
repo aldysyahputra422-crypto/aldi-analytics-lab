@@ -1,0 +1,5 @@
+category_name,skus,sku_days,promo_rows,units,net_revenue,discount_value,gross_margin,gross_margin_pct,promo_margin_gap,negative_margin_rows,margin_erosion_rows,breakeven_met_rate
+Perawatan Diri,5,420,119,12268,670779600,45959400,180610600,0.2693,-15017168,21,95,0.2017
+Perawatan Rumah,5,420,126,15850,512332900,33217100,115699900,0.2258,-14704209,42,103,0.1825
+Makanan Ringan,5,420,126,20649,438448000,29257000,106343300,0.2425,-9901709,21,102,0.1905
+Minuman,5,420,133,21308,337892100,22615900,84147500,0.2490,-7321147,21,104,0.2180
