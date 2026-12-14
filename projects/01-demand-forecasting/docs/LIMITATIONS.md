@@ -1,0 +1,8 @@
+# Batasan Analisis — Project 01
+
+1. **Satuan penjualan adalah indeks, bukan unit atau rupiah**: `sale_amount` pada FreshRetailNet-50K merupakan indeks terstandardisasi dari penerbit. Dampak finansial (margin, biaya simpan, kerugian rupiah akibat stockout) tidak dapat dihitung dan sengaja tidak dikarang.
+2. **Tidak ada data penyebab operasional**: Dataset tidak memuat stok awal harian, jumlah pesanan ke pemasok, *lead time* pengiriman, kapasitas rak, atau harga beli/jual. Seluruh temuan menunjukkan **di mana** galat dan kekosongan stok terkonsentrasi, **bukan** klaim kausal mengenai penyebabnya.
+3. **Bukan data ritel Indonesia**: FreshRetailNet-50K berasal dari jaringan ritel bahan segar Dingdong-Inc (Tiongkok). Pola jam puncak dan akhir pekan tidak boleh langsung diasumsikan identik dengan toko di Indonesia tanpa uji data lokal.
+4. **Lingkup Kota 3 & jendela evaluasi 7 hari**: Workbook dan mart difokuskan pada Kota 3 (`18.536` baris, 101 toko, 173 SKU) pada jendela evaluasi 7 hari (`2024-06-26` s.d. `2024-07-02`) agar tetap di tingkat baris tanpa agregasi dangkal dalam batas Google Sheets. Kota lain pada dataset penuh (total 350.000 baris evaluasi) belum dievaluasi dalam lingkup workbook ini, meskipun `run.py` dapat diulang untuk kota lain dengan mengubah `SCOPE_CITY`.
+5. **Baseline sederhana sebagai tolok ukur**: Lag-7 dan MA4 adalah baseline deterministik tanpa fitur cuaca atau promosi; keduanya berfungsi sebagai patokan transparan dan alat audit sensor permintaan, bukan model produksi akhir.
+6. **Penjualan nol di luar hari stockout**: Sebanyak `354` baris memiliki `sale_amount = 0` meskipun `stockout_hours = 0`; data tidak membedakan antara tidak ada pembeli vs barang tidak dipajang.
