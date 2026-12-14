@@ -44,8 +44,10 @@ def acquire():
             if not token:
                 raise RuntimeError("KAGGLE_API_TOKEN is required to download Olist from Kaggle.")
             subprocess.run(
-                ["curl", "-fSL", "-H", f"Authorization: Bearer {token}", "-o", str(zip_path),
+                ["curl", "-fSL", "-K", "-", "-o", str(zip_path),
                  "https://www.kaggle.com/api/v1/datasets/download/olistbr/brazilian-ecommerce"],
+                input=f'header = "Authorization: Bearer {token}"\n',
+                text=True,
                 check=True,
             )
         if sha256(zip_path) != EXPECTED_HASHES["olist.zip"]:
