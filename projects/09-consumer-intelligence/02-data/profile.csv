@@ -1,0 +1,15 @@
+field,non_null,null,distinct
+complaint_id,23074,0,23074
+date_received,23074,0,366
+product,23074,0,2
+sub_product,23074,0,12
+issue,23074,0,21
+sub_issue,5703,17371,19
+company_public_response,5294,17780,9
+company,23074,0,436
+state,22109,965,57
+tags,3873,19201,3
+submitted_via,23074,0,4
+date_sent_to_company,23074,0,388
+company_response,23074,0,4
+timely_response,23074,0,2

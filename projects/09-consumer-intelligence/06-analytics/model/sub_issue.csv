@@ -1,0 +1,20 @@
+sub_issue_id,issue_id,sub_issue_name
+1,1,Changes in terms from what was offered or advertised
+2,1,Confusing or misleading advertising about the card
+3,13,Don't want a card provided by your employer or the government
+4,13,Trouble closing card
+5,13,Trouble getting a working replacement card
+6,13,"Trouble getting, activating, or registering a card"
+7,14,Card company isn't resolving a dispute about a purchase or transfer
+8,14,Charged for a purchase or transfer you did not make with the card
+9,14,Overcharged for a purchase or transfer you did make with the card
+10,16,Overdraft charges
+11,16,"Was signed up for overdraft on card, but don't want to be"
+12,18,Problem adding money
+13,18,Problem using the card to withdraw money from an ATM
+14,18,Problem with a check written from your prepaid card account
+15,18,Problem with direct deposit
+16,18,Trouble getting information about the card
+17,18,Trouble using the card to pay a bill
+18,18,Trouble using the card to send money to another person
+19,18,Trouble using the card to spend money in a store or online
