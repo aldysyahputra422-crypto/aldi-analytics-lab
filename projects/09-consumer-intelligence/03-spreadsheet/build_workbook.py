@@ -2,6 +2,7 @@
 
 Formulas use relative references and named ranges only (no $, no sheet!refs)."""
 from datetime import date
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -32,7 +33,8 @@ names = {}
 
 
 def name(label, sheet, ref):
-    names[label] = f"'{sheet.title}'!{ref}"
+    absolute = re.sub(r"([A-Z]+)(\d+)", r"$\1$\2", ref)
+    names[label] = f"'{sheet.title}'!{absolute}"
 
 
 def header(ws, row, c0, labels):
@@ -176,7 +178,7 @@ for t, note, fields, clean_range, key_offset, range_name in blocks:
 # ---------------------------------------------------------- 04_FACT_COMPLAINT
 ws = wb.create_sheet("04_FACT_COMPLAINT")
 fact = load("complaint")
-fact["timely_response"] = fact["timely_response"].map({"t": "TRUE", "f": "FALSE"})
+fact["timely_response"] = fact["timely_response"].map({True: "TRUE", False: "FALSE"})
 ws.append(list(fact.columns) + [None, "complaint_id", "tag_id"])
 tags = load("complaint_tag")
 for i, values in enumerate(fact.itertuples(index=False)):

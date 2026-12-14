@@ -131,6 +131,9 @@ def build(database, persist):
 def dump(conn, query, target):
     cur = conn.execute(query)
     frame = pd.DataFrame(cur.fetchall(), columns=[f.name for f in cur.description])
+    if target.parent.name == "model":
+        for c in frame.select_dtypes("float"):
+            frame[c] = frame[c].astype("Int64")
     frame.to_csv(target, index=False)
     print(target.relative_to(root), len(frame))
 
