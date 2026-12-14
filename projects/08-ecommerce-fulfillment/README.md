@@ -14,7 +14,7 @@
 ## Struktur artefak
 
 - `run.py` — Pipeline ujung-ke-ujung (unduh Kaggle API → cek SHA-256 → profil → bersihkan → muat PostgreSQL `p08` → validasi → ekspor CSV).
-- `02-data/` — `clean.csv`, `cleaning_log.csv`, `profile.json`, `reference/brazil_state.csv` (`raw/` di `.gitignore`).
+- `02-data/` — `orders_clean.csv`, `cleaning_log.csv`, `profile.csv`, `reference/brazil_state.csv` (`raw/` di `.gitignore`).
 - `03-spreadsheet/` — `build_workbook.py` & `Olist-2017.xlsx` (10 tab, 1,85 juta sel, 13,70 MB, lulus `shared/quality-checks/workbook.py`).
 - `04-erd/` — `build.py`, `export.sh`, `model.drawio` (4 halaman: Logical ERD, Physical ERD, Star schema, Data lineage) + PNG/SVG.
 - `05-sql/` — `schema.sql`, `create_tables.sql`, `constraints.sql`, `transformations.sql`, `star_schema.sql`, `reporting_mart.sql`, `analytical_queries.sql`, `validation_queries.sql` (+ 8 uji constraint negatif).

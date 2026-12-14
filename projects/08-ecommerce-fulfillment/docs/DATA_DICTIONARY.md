@@ -1,6 +1,6 @@
 # Kamus Data · Project 08
 
-## 1. Tabel datar bersih (`02-data/clean.csv` & tab `02_CLEAN_DATA` & `p08.reporting_mart`)
+## 1. Tabel datar bersih (`02-data/orders_clean.csv` & tab `02_CLEAN_DATA` & `p08.reporting_mart`)
 
 Grain: **1 baris = 1 pesanan 2017** (45.101 baris).
 

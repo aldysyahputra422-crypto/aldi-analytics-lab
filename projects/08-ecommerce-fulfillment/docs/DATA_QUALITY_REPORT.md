@@ -1,6 +1,6 @@
 # Laporan Kualitas Data · Project 08
 
-Ringkasan temuan profil dan pembersihan dari `02-data/profile.json` dan `02-data/cleaning_log.csv`. Semua angka berasal langsung dari eksekusi `run.py`.
+Ringkasan temuan profil dan pembersihan dari `02-data/profile.csv` dan `02-data/cleaning_log.csv`. Semua angka berasal langsung dari eksekusi `run.py`.
 
 ## 1. Cakupan & integritas kunci
 
