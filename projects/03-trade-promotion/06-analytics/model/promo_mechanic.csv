@@ -1,0 +1,4 @@
+mechanic_id,mechanic_name,discount_rate
+1,Regular (0%),0.00
+2,TPR 10%,0.10
+3,Deep Cut 20%,0.20

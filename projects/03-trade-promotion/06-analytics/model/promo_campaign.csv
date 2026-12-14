@@ -1,0 +1,7 @@
+promo_id,mechanic_id,promo_name,start_date,end_date
+PRM-01,2,Promo Gajian Jan TPR 10%,2026-01-19,2026-01-25
+PRM-02,3,Cuci Gudang Jan Deep 20%,2026-01-26,2026-02-01
+PRM-03,2,Promo Imlek Feb TPR 10%,2026-02-09,2026-02-15
+PRM-04,3,Flash Promo Feb Deep 20%,2026-02-23,2026-03-01
+PRM-05,2,Promo Awal Maret TPR 10%,2026-03-09,2026-03-15
+PRM-06,3,Tutup Kuartal Deep 20%,2026-03-23,2026-03-29

@@ -1,0 +1,4 @@
+scenario,rows,units,net_revenue,gross_margin,gross_margin_pct,negative_margin_rows,margin_erosion_rows,breakeven_met_rows,promo_margin_gap
+Default (semua data),1680,70075,1959452600,486801300,0.2484,105,404,100,-46944233
+Filter 1: Deep Cut 20%,252,16393,381580800,26912900,0.0705,105,238,14,-41776319
+Filter 2: TPR 10% + Perawatan Diri,49,1567,86945400,24312200,0.2796,0,31,18,-1452760
