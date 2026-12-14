@@ -1,13 +1,11 @@
-company,month_start,complaints,late,late_pct
-Incomm Holdings Inc.,2024-02-01,79,20,25.32
-Incomm Holdings Inc.,2024-04-01,73,19,26.03
-Incomm Holdings Inc.,2024-09-01,62,13,20.97
-Incomm Holdings Inc.,2024-10-01,80,63,78.75
-Incomm Holdings Inc.,2024-11-01,82,79,96.34
-Incomm Holdings Inc.,2024-12-01,86,86,100.00
-Netspend Corporation,2024-07-01,34,15,44.12
-ROBINHOOD MARKETS INC.,2024-03-01,41,12,29.27
-Sigue Corp.,2024-03-01,33,28,84.85
-Sigue Corp.,2024-04-01,49,38,77.55
-Sigue Corp.,2024-09-01,34,11,32.35
-TransferWise Ltd,2024-01-01,30,10,33.33
+company,status_known_month,complaints,late,late_pct
+Incomm Holdings Inc.,2024-03-01,94,23,24.47
+Incomm Holdings Inc.,2024-04-01,70,15,21.43
+Incomm Holdings Inc.,2024-10-01,77,38,49.35
+Incomm Holdings Inc.,2024-11-01,81,76,93.83
+Incomm Holdings Inc.,2024-12-01,78,76,97.44
+Incomm Holdings Inc.,2025-01-01,46,46,100.00
+Netspend Corporation,2024-08-01,30,17,56.67
+ROBINHOOD MARKETS INC.,2024-03-01,33,10,30.30
+Sigue Corp.,2024-04-01,50,47,94.00
+Sigue Corp.,2024-05-01,33,17,51.52

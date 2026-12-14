@@ -74,11 +74,14 @@ FROM reporting_mart GROUP BY 1, 2 ORDER BY 1, 2;
 
 -- name: company_month_alerts
 -- Backtest of the proposed alert: late rate above 20% on at least 30 complaints in one company-month.
-SELECT company, month_start, count(*) AS complaints, sum(late_flag) AS late,
+-- Complaints are grouped by the month their timeliness becomes known (sent to company + 15 days),
+-- so an alert never uses a status that was not yet observable in that month.
+SELECT company, date_trunc('month', date_received + days_to_company + 15)::date AS status_known_month,
+       count(*) AS complaints, sum(late_flag) AS late,
        round(100.0 * sum(late_flag) / count(*), 2) AS late_pct
-FROM reporting_mart GROUP BY company, month_start
+FROM reporting_mart GROUP BY 1, 2
 HAVING count(*) >= 30 AND sum(late_flag) > 0.2 * count(*)
-ORDER BY company COLLATE "C", month_start;
+ORDER BY company COLLATE "C", status_known_month;
 
 -- name: incomm_monthly
 SELECT month_start, count(*) AS complaints, sum(late_flag) AS late,

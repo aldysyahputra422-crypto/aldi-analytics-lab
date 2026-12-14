@@ -53,7 +53,7 @@ Pos 7,86% terlambat, tetapi hanya 140 aduan. Antarwilayah sensus utama, selisihn
 |#|Pemilik|Tindakan|Ukuran dan tenggat|
 |---|---|---|---|
 |1|Analis pengawasan yang memegang Incomm|Minta data penugasan kasus, waktu respons pertama dan kapasitas tim Oktober–Desember 2024. Bandingkan dengan Juli (1,8%).|Tingkat terlambat bulanan Incomm turun dari 91,9% (Q4) ke ≤5% dalam 90 hari sejak permintaan data.|
-|2|Tim pemantauan data pengaduan|Pasang peringatan per perusahaan: tingkat terlambat bulanan >20% pada ≥30 aduan.|Uji mundur 2024 (`company_month_alerts`): 12 peringatan di 5 perusahaan (Incomm 6, Sigue 3, Netspend, Robinhood, TransferWise masing-masing 1), rata-rata satu per bulan. Incomm sudah tertandai pada Februari, April dan September, sebelum lonjakan Oktober.|
+|2|Tim pemantauan data pengaduan|Pasang peringatan per perusahaan: tingkat terlambat bulanan >20% pada ≥30 aduan.|Uji mundur 2024 (`company_month_alerts`, per bulan status terlambat sudah bisa diketahui = tanggal diteruskan + 15 hari): 10 peringatan di 4 perusahaan (Incomm 6, Sigue 2, Netspend 1, Robinhood 1). Incomm sudah tertandai pada Maret dan April 2024, tujuh bulan sebelum lonjakan Oktober.|
 |3|Kepala supervisi|Urutkan antrean pemeriksaan menurut jumlah dan tingkat terlambat per perusahaan, bukan volume aduan. Mulai dari Incomm, lalu Sigue.|Kartu prabayar kembali ke kisaran triwulanan Q1–Q3 (≤5%) pada triwulan berikutnya, tanpa kenaikan keterlambatan di kategori transfer.|
 
 **Bukan klaim:** data tidak menunjukkan penyebab keterlambatan. Dugaan seperti kekurangan staf, perubahan sistem atau perubahan kebijakan perlu dibuktikan dengan data internal. Batas lain di [LIMITATIONS.md](LIMITATIONS.md).
