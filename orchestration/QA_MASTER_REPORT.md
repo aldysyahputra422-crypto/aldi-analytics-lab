@@ -16,16 +16,18 @@
 
 Gerbang pilot sebelum replikasi: A–H serta distribusi Google dan demo tanpa login. Integrasi situs final lintas proyek tetap wajib untuk I. Catat pemilik, tanggal, bukti dan perbaikan per gerbang.
 
-## P09 · Kepala layanan · 14 Desember 2026
+## P09 · Kepala layanan · 14 Desember 2026 (bangun ulang per aduan)
+
+Versi agregat 260 baris ditolak pemilik; lihat [audit](../projects/09-consumer-intelligence/docs/AUDIT.md).
 
 |Gerbang|Status|Bukti dan tindak lanjut|
 |---|---|---|
-|A|PASS|[Keputusan dan batas geografis](../projects/09-consumer-intelligence/01-research/CONTRACT.md)|
-|B|PASS|[Audit dan kamus](../projects/09-consumer-intelligence/02-data/METHOD.md), hash privat cocok dengan catatan D09-01.|
-|C|PASS|[Normalisasi](../projects/09-consumer-intelligence/03-spreadsheet/prepare.py), 260 kombinasi sebelum dan sesudah join; selisih dua arah kosong.|
-|D|PASS|[Model](../projects/09-consumer-intelligence/04-erd/) dan DDL: dua FK wajib, PK gabungan, dua dimensi dengan label unik.|
-|E|PASS|[Validasi](../projects/09-consumer-intelligence/05-sql/validation_queries.sql) di PostgreSQL 14: skema uji baru, uji negatif dan rekonsiliasi lulus.|
-|F|BLOCKED|[Workbook](../projects/09-consumer-intelligence/03-spreadsheet/CFPB-2024.xlsx), pivot Google dan kontrol cocok. Tautan Google masih memerlukan akun.|
-|G|BLOCKED|[Lima skenario saat login](../projects/09-consumer-intelligence/07-looker-studio/RECONCILIATION.md) cocok. Ulangi tanpa akun setelah izin lihat tersimpan.|
-|H|PASS|[Laporan](../projects/09-consumer-intelligence/08-insights/REPORT.md): perbandingan per produk dan triwulan, hipotesis serta uji dengan pembanding.|
-|I|BLOCKED|[Manifes](../projects/09-consumer-intelligence/docs/publication.md). Periksa kembali izin folder, pemutaran video dan laporan tanpa akun sebelum replikasi. Rute Astro belum dibuat.|
+|A|PASS|[Masalah bisnis](../projects/09-consumer-intelligence/docs/BUSINESS_PROBLEM.md), [kontrak](../projects/09-consumer-intelligence/01-research/CONTRACT.md)|
+|B|PASS|[Sumber](../projects/09-consumer-intelligence/docs/DATA_SOURCES.md), [kamus](../projects/09-consumer-intelligence/docs/DATA_DICTIONARY.md), [kualitas](../projects/09-consumer-intelligence/docs/DATA_QUALITY_REPORT.md). 23.074 aduan, hash cocok dengan D09-01.|
+|C|PASS|[Normalisasi](../projects/09-consumer-intelligence/docs/NORMALIZATION_NOTES.md): 12 tabel 3NF, round trip ke staging tanpa selisih.|
+|D|PASS|[ERD](../projects/09-consumer-intelligence/04-erd/) logis, fisik, star, lineage dari metadata PostgreSQL.|
+|E|PASS|[Validasi](../projects/09-consumer-intelligence/05-sql/validation_queries.sql) PostgreSQL 14: total, kardinalitas dan enam uji negatif lulus.|
+|F|PASS|[Workbook](../projects/09-consumer-intelligence/03-spreadsheet/CFPB-2024.xlsx) 7 tab; ekspor Google Sheet cocok dengan mart (23.074 baris, 0 sel berbeda). Sheet terbuka tanpa login, hanya lihat.|
+|G|PASS|[Rekonsiliasi Looker](../projects/09-consumer-intelligence/07-looker-studio/RECONCILIATION.md): 4 halaman, filter, lintas-filter, Reset, tampilan kosong; diuji tanpa login.|
+|H|PASS|[Temuan](../projects/09-consumer-intelligence/docs/BUSINESS_INSIGHTS.md) dan [batas](../projects/09-consumer-intelligence/docs/LIMITATIONS.md).|
+|I|BLOCKED|[Manifes](../projects/09-consumer-intelligence/docs/publication.md): Google dan Drive terbuka tanpa login. Menunggu video baru, red-team review dan rute Astro.|

@@ -1,21 +1,15 @@
-## Manifes publikasi 09
+# Manifes publikasi 09
 
-Satu penerbit, folder `09 Consumer Intelligence`. Sumber: CFPB, CC0, AS, Januari–Desember 2024. Pengambilan 14 Desember 2026. Ekspor API disimpan lokal, tidak boleh diunggah. Publikasikan hanya tab yang dijelaskan dalam `03-spreadsheet/prepare.py`, diagram hasil ekspor dan model, insight agregat, tautan Looker dan demo yang telah diperiksa. Jangan unggah berkas sementara atau data baris individu.
+**Status per 14 Desember 2026: terbuka tanpa login.**
 
-Hubungkan tab `10_REPORTING_MART` saja. Tanggal bulan, dua kategori, empat hitungan aditif. Cocokkan 260 kunci dan total dengan SQL sebelum membagikan sebagai Viewer. Verifikasi tautan terpisah tanpa login sebelum memperbarui registri.
+|Aset|Tautan|Akses|
+|---|---|---|
+|Google Sheet, 7 tab|[Buka](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit)|Siapa saja dengan link · hanya lihat|
+|Looker Studio, 4 halaman|[Buka](https://lookerstudio.google.com/reporting/32cfe97b-1c37-4873-a54a-7952d6554b81)|Publik · lihat saja|
+|Folder Drive|[Buka](https://drive.google.com/drive/folders/19yVC-YR_vprjLM45443-3LZ1ZitARGTW)|Siapa saja dengan link · pelihat|
 
-### Bukti per 14 Desember 2026 · BLOCKED
+Isi folder Drive: workbook, empat diagram PNG, model draw.io, ringkasan PDF dan video demo. Video tidak disimpan di Git.
 
-Google Sheets berisi 13 tab. Pivot aktif menjumlahkan empat ukuran per produk; 6 kontrol menghasilkan `OK`. Tabel pelaporan hasil ekspor cocok dengan PostgreSQL untuk seluruh 260 baris. [Rekonsiliasi Looker](../07-looker-studio/RECONCILIATION.md) mencatat angka saat login.
+**Jangan unggah:** ekstrak raw privat, ZIP code, narasi, atau berkas sementara.
 
-Folder pilot memuat workbook, model draw.io, tiga diagram PNG, ringkasan PDF dan demo. Looker Studio memiliki pengaturan izin terpisah. Folder, video, Sheets dan laporan masih mengarah ke login dalam browser baru. Tautan Google tidak dimasukkan ke daftar publik sampai dapat dibuka tanpa akun. Jangan menambahkan file internal ke folder distribusi.
-
-Demo `09-CFPB.mp4` · 88 detik · 1920 × 1080, 30 fps, H.264/AAC. Tangkapan layar asli dari Google Sheets dan Looker Studio, ekspor diagram, anotasi dan musik instrumental. Dekode penuh berhasil. SHA-256: `807cd26e9bfbe430e5078067915c9b78e9e5731209f09e7b629b8cfd818a289e`.
-
-|Mulai|Isi|
-|---|---|
-|00:00|Volume aduan atau jumlah respons terlambat?|
-|00:16|Cakupan CFPB, pembersihan dan normalisasi|
-|00:31|Relasi, mart dan validasi di Sheets|
-|00:44|Dashboard, produk, bulan, lalu penyaringan lewat isu|
-|01:15|Audit penugasan dan batas kesimpulan|
+**Sebelum memperbarui:** jalankan `python run.py`, ekspor Sheet ke XLSX, jalankan `verify_sheet.py`, lalu ulangi skenario di [rekonsiliasi Looker](../07-looker-studio/RECONCILIATION.md) dari browser tanpa login.

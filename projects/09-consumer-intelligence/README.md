@@ -1,31 +1,44 @@
-# 09 · Di mana respons pengaduan paling sering terlambat?
+# 09 · Di mana respons aduan pembayaran paling sering terlambat?
 
-Studi independen atas pengaduan AS tahun 2024, bukan survei pelanggan atau data X. [Pertanyaan dan kontrak](01-research/CONTRACT.md) · [Laporan manajemen](08-insights/REPORT.md)
+Studi independen atas **23.074 aduan pembayaran di Amerika Serikat tahun 2024** dari CFPB (domain publik). Bukan data Indonesia, FMCG atau X.
 
-[Ringkasan satu halaman](08-insights/09-Ringkasan.pdf) · [Bukti lima skenario Looker Studio](07-looker-studio/RECONCILIATION.md) · [Status distribusi](docs/publication.md)
+**Temuan utama:** lonjakan keterlambatan kartu prabayar di triwulan IV (14,71%, dari 4,82% di Q3) hampir seluruhnya berasal dari satu perusahaan. Incomm Holdings menyumbang 228 dari 239 aduan terlambat; pada Desember semua 86 aduannya terlambat. [Temuan dan rekomendasi](docs/BUSINESS_INSIGHTS.md)
 
-![Tampilan tahunan laporan, saat login](07-looker-studio/all.png)
+[Looker Studio](https://lookerstudio.google.com/reporting/32cfe97b-1c37-4873-a54a-7952d6554b81) · [Google Sheet](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit) · [Folder Drive dan video](https://drive.google.com/drive/folders/19yVC-YR_vprjLM45443-3LZ1ZitARGTW) · [Ringkasan PDF](08-insights/09-Ringkasan.pdf)
 
-![Diagram logis](04-erd/logical.png)
+![Ringkasan eksekutif Looker Studio](07-looker-studio/01-ringkasan.png)
 
-[Model draw.io](04-erd/model.drawio) · [Bintang](04-erd/star.png) · [Aliran data](04-erd/lineage.png) · [Kamus dan kualitas](02-data/METHOD.md)
+## Alur
+
+|Tahap|Artefak|
+|---|---|
+|Masalah|[BUSINESS_PROBLEM.md](docs/BUSINESS_PROBLEM.md) · [kontrak](01-research/CONTRACT.md)|
+|Sumber|[DATA_SOURCES.md](docs/DATA_SOURCES.md)|
+|Pembersihan|[DATA_QUALITY_REPORT.md](docs/DATA_QUALITY_REPORT.md) · [log](02-data/cleaning_log.csv) · [profil](02-data/profile.csv)|
+|Kamus|[DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md)|
+|Normalisasi dan ERD|[NORMALIZATION_NOTES.md](docs/NORMALIZATION_NOTES.md) · [logis](04-erd/logical.png) · [fisik](04-erd/physical.png) · [star](04-erd/star.png) · [lineage](04-erd/lineage.png) · [draw.io](04-erd/model.drawio)|
+|PostgreSQL|[05-sql/](05-sql/): skema, 12 tabel 3NF, constraint, star schema, mart, kueri analitik, validasi dan uji negatif|
+|Workbook|[CFPB-2024.xlsx](03-spreadsheet/CFPB-2024.xlsx), 7 tab: README, RAW, CLEAN, 3NF, FACT, PIVOT, QA|
+|Dashboard|[Rekonsiliasi Looker](07-looker-studio/RECONCILIATION.md), 4 halaman|
+|KPI|[KPI_CATALOG.md](docs/KPI_CATALOG.md)|
+|Temuan|[BUSINESS_INSIGHTS.md](docs/BUSINESS_INSIGHTS.md)|
+|Batas|[LIMITATIONS.md](docs/LIMITATIONS.md)|
+|Audit versi lama|[AUDIT.md](docs/AUDIT.md)|
+|Publikasi|[publication.md](docs/publication.md)|
 
 ## Reproduksi
 
-Pasang [dependensi](../../requirements.txt) di lingkungan Python aktif. Gunakan PostgreSQL lokal melalui socket Linux, dengan izin membuat skema di basis data uji milik sendiri. Jangan gunakan database produksi. Jalankan dari direktori ini, tanpa opsi `python -O` yang menonaktifkan asersi.
+Python 3.10, PostgreSQL 14 lokal lewat socket Linux, database uji milik sendiri. Jangan gunakan database produksi.
 
 ```sh
-createdb analytics_lab  # sekali saja jika database belum ada
-python run.py
-python run.py --acquire   # opsional: ambil ekstrak privat, cek hash, ulangi profil
-python run.py --persist   # opsional: buat skema p09 sekali, gagal bila sudah ada
-python 03-spreadsheet/prepare.py | python 03-spreadsheet/snapshot.py
+../../.venv/bin/pip install -r ../../requirements.txt
+createdb analytics_lab                 # sekali saja
+../../.venv/bin/python run.py           # muat CSV bersih, bangun model, validasi, ekspor, rollback
+../../.venv/bin/python run.py --persist # opsional: buat skema p09 permanen (gagal bila sudah ada)
+../../.venv/bin/python run.py --acquire # opsional: unduh ulang ekstrak CFPB, cek hash, bersihkan ulang
+../../.venv/bin/python 03-spreadsheet/build_workbook.py
+../../.venv/bin/python 03-spreadsheet/verify_sheet.py <ekspor-xlsx-dari-google>
+bash 04-erd/export.sh                  # butuh Graphviz dan skema p09 dari --persist
 ```
 
-Tanpa `--acquire`, pipeline mulai dari [input agregat](02-data/aggregates.csv) tanpa meminta data individu. Tanpa `--persist`, DDL dijalankan dalam skema uji unik dan di-rollback setelah ekspor. Sumber dinamis: perubahan hash menghentikan pengolahan raw. Tinjau perubahan secara manual sebelum menerima versi baru.
-
-1. [SQL](05-sql/) memuat 260 grup ke staging. Kode dimensi diurutkan menggunakan kolasi `C` untuk snapshot ini; bangun ulang seluruh dimensi bersama fakta, bukan secara inkremental.
-2. [Uji](05-sql/validation_queries.sql) membandingkan multiset sebelum/sesudah join, memeriksa jumlah serta menolak FK yatim, PK ganda dan hitungan tidak sah.
-3. [Mart](06-analytics/reporting_mart.csv) hanya berisi dimensi publik dan hitungan. [Pembanding](06-analytics/benchmarks.csv) mempunyai beberapa tingkat agregasi; kolom kosong berarti subtotal. **Jangan menjumlahkan baris subtotal atau menghubungkan tabel pembanding ke dashboard.**
-4. [Workbook offline](03-spreadsheet/CFPB-2024.xlsx) menyimpan ringkasan pivot statis dan rumus kontrol. Google Sheets memiliki pivot aktif; ekspor langsung Google tidak menyertakan sel cache pivot yang terbaca di openpyxl. `prepare.py` menghasilkan definisi tab dan data, bukan akses Google.
-5. `bash 04-erd/export.sh` membangun ulang tiga halaman dan ekspor dengan CLI draw.io Desktop 26.2.2. Diagram alur menunjukkan rancangan distribusi, bukan bukti bahwa laporan daring sudah terbit.
+Tanpa `--persist`, DDL dijalankan di skema uji acak dan di-rollback setelah ekspor. Validasi gagal menghentikan proses.

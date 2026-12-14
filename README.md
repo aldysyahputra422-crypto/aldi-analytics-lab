@@ -4,9 +4,9 @@ Studi kasus analitik bisnis independen. Data publik dan simulasi dipisahkan. Per
 
 ## Pilot · Pengaduan pembayaran
 
-**Produk dengan aduan terbanyak ternyata bukan produk dengan respons terlambat terbanyak.** Pada dua kategori CFPB yang diperiksa, kartu prabayar mewakili 27,4% aduan tetapi 53,1% keterlambatan.
+**Produk dengan aduan terbanyak ternyata bukan produk dengan respons terlambat terbanyak.** Dari 23.074 aduan pembayaran AS tahun 2024 (CFPB), kartu prabayar mewakili 27,4% aduan tetapi 53,1% keterlambatan. Lonjakan triwulan IV hampir seluruhnya dari satu perusahaan.
 
-[Baca rekomendasi](projects/09-consumer-intelligence/08-insights/REPORT.md) · [Uji ulang analisis](projects/09-consumer-intelligence/) · [Workbook XLSX](projects/09-consumer-intelligence/03-spreadsheet/CFPB-2024.xlsx) · [Model data](projects/09-consumer-intelligence/04-erd/logical.png)
+[Baca rekomendasi](projects/09-consumer-intelligence/docs/BUSINESS_INSIGHTS.md) · [Looker Studio](https://lookerstudio.google.com/reporting/32cfe97b-1c37-4873-a54a-7952d6554b81) · [Google Sheet](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit) · [Uji ulang analisis](projects/09-consumer-intelligence/) · [Workbook XLSX](projects/09-consumer-intelligence/03-spreadsheet/CFPB-2024.xlsx) · [Model data](projects/09-consumer-intelligence/04-erd/logical.png)
 
 ## Dari riset ke studi kasus
 
