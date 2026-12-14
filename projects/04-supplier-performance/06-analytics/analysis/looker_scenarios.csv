@@ -1,0 +1,4 @@
+scenario,awards,eligible_awards,eligible_value_idr,buyers,suppliers,weighted_buyer_top5_pct,avg_ratio
+Default: Semua 2023,19594,19590,71590775978833.50,553,6652,41.16,0.9438
+Filter 1: Kategori = Barang (Goods),3627,3626,32849850939081.20,323,2207,26.36,0.9522
+Filter 2: Tipe = Kementerian & Q4 (Okt-Des 2023),526,526,2889963528005.34,24,424,50.10,0.9311

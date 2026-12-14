@@ -1,0 +1,4 @@
+subcategory_id,category_id,subcategory_code,subcategory_label
+1,2,consultancy_services,Jasa Konsultansi
+2,1,goods,Barang
+3,2,other_services,Jasa Lainnya
