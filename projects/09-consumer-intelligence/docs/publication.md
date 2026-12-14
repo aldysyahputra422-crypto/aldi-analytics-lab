@@ -12,7 +12,7 @@ Isi folder Drive, diunduh ulang dari browser tanpa login pada 14 Desember 2026. 
 
 |Berkas|Isi|
 |---|---|
-|[09-CFPB.mp4](https://drive.google.com/file/d/15_scmcUfAUnuBtkwvi4faxvpFmTtGim2/view)|Video demo 2 menit 9 detik, 1920×1080, VO bahasa Inggris (TTS gratis) dan subtitle Indonesia tertanam: masalah, solusi, demo di desktop Mac (Google Sheets → draw.io → Looker), aturan peringatan, uji mundur, batas|
+|[09-CFPB.mp4](https://drive.google.com/file/d/15_scmcUfAUnuBtkwvi4faxvpFmTtGim2/view)|Video demo 2 menit 10 detik, 1920×1080, VO bahasa Inggris (TTS gratis) dan subtitle Indonesia tertanam: masalah, solusi, demo di layar MacBook berbingkai dengan desktop penuh (Google Sheets → draw.io → Looker), aturan peringatan, uji mundur, batas|
 |[09-Ringkasan.pdf](https://drive.google.com/file/d/1Afi8BHDSK-onaDZpENOr4cJvXjVZaNij/view)|Ringkasan satu halaman|
 |[logical.png](https://drive.google.com/file/d/1GONCpnu0axel8xhsXq7E6OYiaSASRlxu/view), [physical.png](https://drive.google.com/file/d/1r7TvN6dLcs8EnRhpVaSvo9elOgc93IyM/view), [star.png](https://drive.google.com/file/d/1feRpgrwXovSH4L32_wF-7t1mePJJ6m-R/view), [lineage.png](https://drive.google.com/file/d/16OM8SZBjHoScALLvSi6k-vqLD7eoSCUL/view)|Empat ERD|
 |[model.drawio](https://drive.google.com/file/d/1OeLMw0ifL0fcBob-P6k-I6_4RGcjSkt0/view)|Model yang bisa diedit di draw.io|
