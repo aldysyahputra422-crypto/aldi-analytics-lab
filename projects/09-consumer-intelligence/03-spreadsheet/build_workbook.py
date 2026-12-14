@@ -223,9 +223,9 @@ ws["D3"].font = BOLD
 header(ws, 4, 4, ["complaint_id", "tag"])
 i = 5
 for cid, t in sample.items():
-    for part in (t.split(", ") if t else [None]):
+    for part in (t.split(", ") if t else []):
         ws.cell(i, 4, int(cid))
-        ws.cell(i, 5, part).fill = GREY if part is None else PatternFill()
+        ws.cell(i, 5, part)
         i += 1
 body(ws, 5, i - 1, 4, 5)
 ws.cell(i + 1, 1, "Kunci 1NF: (complaint_id, tag). Aduan tanpa tag tidak membentuk baris tag.").font = NOTE
