@@ -1,0 +1,7 @@
+# Batasan Analisis — Project 06
+
+1. **Tidak ada stempel waktu eksekusi picking:** Dataset hanya memuat tanggal pembuatan pesanan pada `Customer_Order.csv`, bukan jam mulai/selesai pengambilan per baris. Oleh karena itu, durasi tempuh (menit/gelombang) dan produktivitas per jam tidak dapat dihitung; jumlah pasangan wave-lokasi unik dan intensitas (unit/lokasi) digunakan sebagai proksi struktural beban perjalanan.
+2. **Tidak ada variabel akurasi, biaya, atau pengiriman:** Dataset tidak mencatat kesalahan pengambilan, biaya tenaga kerja, biaya transportasi, maupun status pengiriman tepat waktu (OTIF). Analisis tidak membuat klaim kausal mengenai biaya atau SLA pengiriman.
+3. **Lingkup 2 bulan untuk Google Sheets:** Dari total 215.192 baris (Jan–Okt 2023), analisis memfokuskan jendela terbaru **1 Sep – 19 Okt 2023** (36.465 baris, 1.568 gelombang) agar grain per baris tetap utuh di bawah batas workbook (`≤60.000` baris dan `<2 juta` sel). Tren musiman penuh 10 bulan tidak tercermin dalam lingkup ini.
+4. **Penyebab selisih `picked < ordered` tidak tersedia:** Terdapat 208 gelombang (13,27%) dengan total unit diambil lebih kecil dari total unit dipesan (`-1.306` unit). Tanpa log *backorder*, pembatalan, atau *stockout*, analisis hanya menandai daftar gelombang berselisih untuk diaudit di sistem WMS.
+5. **Skala ukuran `size_us > 20`:** Sebanyak 1.909 baris memiliki angka ukuran hingga `280,0` (kemungkinan milimeter/Mondopoint). Tanpa tabel konversi resmi dari pemilik gudang, nilai asli dipertahankan dengan flag `size_nonstandard_flag = TRUE`.

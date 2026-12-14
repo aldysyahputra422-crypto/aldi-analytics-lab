@@ -1,0 +1,8 @@
+rule,column,before_sample,after_sample,example_pick_id,rows_affected,action
+C1,locations,'H-06-13     ',H-06-13,1,36465,Trimmed trailing spaces on location codes
+C2,location_code -> aisle_code,H-06-13,H,1,36465,Extracted aisle prefix before first hyphen
+C3,Size (US),280.0,280.0 (flagged),30310,1909,Flagged sizes >20 (possible Mondopoint/mm) without imputing or dropping
+C4,Product.Sector,'PF      ',PF,,208,Trimmed trailing spaces in Product.csv reference table
+C5,locations (unmapped),K-26-20,K-26-20 (Unmapped),354,1818,Retained picks without coordinates in Storage_Location.csv and flagged is_mapped=FALSE
+C6,Customer_Order.creationDate,19/10/2023 07:18,2023-10-19,1,36465,Aggregated Customer_Order to wave_number and mapped ISO wave_date (1 date per wave)
+C7,Picking_Wave scope,"215,192 rows (Jan-Oct 2023)","36,465 rows (Sep-Oct 2023)",,178727,Scoped to latest 2-month window (Sep-Oct 2023) to preserve row-level grain within Sheets limits

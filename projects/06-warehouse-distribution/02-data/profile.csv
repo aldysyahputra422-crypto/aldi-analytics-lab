@@ -1,0 +1,11 @@
+field,non_null,null,distinct
+pick_id,36465,0,36465
+wave_number,36465,0,1568
+wave_date,36465,0,28
+reference,36465,0,171
+size_us,36465,0,40
+size_nonstandard_flag,36465,0,2
+quantity_to_pick,36465,0,1
+location_code,36465,0,1081
+aisle_code,36465,0,14
+operator_name,36465,0,10
