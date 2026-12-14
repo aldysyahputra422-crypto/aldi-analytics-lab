@@ -1,0 +1,11 @@
+id,directory,status,research,owner
+01,projects/01-demand-forecasting,RESEARCHING,FMCG,
+02,projects/02-inventory-aging,RESEARCHING,Supply,
+03,projects/03-trade-promotion,RESEARCHING,FMCG,
+04,projects/04-supplier-performance,RESEARCHING,Supply,
+05,projects/05-manufacturing-efficiency,RESEARCHING,FMCG,
+06,projects/06-warehouse-distribution,RESEARCHING,Supply,
+07,projects/07-port-operations,RESEARCHING,Maritime,
+08,projects/08-ecommerce-fulfillment,RESEARCHING,Commerce,
+09,projects/09-consumer-intelligence,RESEARCHING,Consumer,
+10,projects/10-customer-retention,RESEARCHING,Commerce,
