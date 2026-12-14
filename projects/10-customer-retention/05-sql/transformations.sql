@@ -35,11 +35,12 @@ FROM stage s
 JOIN country co ON co.country_name = s.country
 GROUP BY s.invoice_no, s.customer_id, co.country_id, s.invoice_date;
 
-INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, quantity, unit_price, line_revenue)
+INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, line_ts, quantity, unit_price, line_revenue)
 SELECT line_id,
        invoice_no,
        stock_code,
        description,
+       invoice_ts,
        quantity,
        unit_price,
        round(quantity * unit_price, 4)

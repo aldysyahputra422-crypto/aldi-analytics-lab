@@ -22,6 +22,7 @@
 | `invoice_line` | `invoice_no` | `text` | FK → `invoice` | Referensi invoice induk |
 | `invoice_line` | `stock_code` | `text` | FK → `product` | Referensi SKU |
 | `invoice_line` | `line_description` | `text` | NN | Deskripsi asli pada baris transaksi |
+| `invoice_line` | `line_ts` | `timestamp` | NN | Stempel waktu asli baris transaksi (menjaga 3NF 100% lossless saat invoice melintasi pergantian menit) |
 | `invoice_line` | `quantity` | `integer` | NN, `> 0` | Jumlah unit dibeli |
 | `invoice_line` | `unit_price` | `numeric(12,4)` | NN, `> 0` | Harga satuan transaksi (£) |
 | `invoice_line` | `line_revenue` | `numeric(14,4)` | NN, `= quantity * unit_price` | Nilai baris item (£) |

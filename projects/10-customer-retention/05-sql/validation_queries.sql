@@ -12,6 +12,7 @@ BEGIN
                    il.stock_code,
                    il.line_description,
                    il.quantity,
+                   il.line_ts,
                    i.invoice_date,
                    il.unit_price,
                    i.customer_id,
@@ -24,7 +25,7 @@ BEGIN
         ),
         orig AS (
             SELECT line_id, invoice_no, stock_code, description, quantity,
-                   invoice_date, unit_price, customer_id, country
+                   invoice_ts, invoice_date, unit_price, customer_id, country
             FROM stage
         )
         (TABLE restored EXCEPT ALL TABLE orig)
@@ -77,14 +78,14 @@ BEGIN
     EXCEPTION WHEN check_violation THEN NULL; END;
 
     BEGIN
-        INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, quantity, unit_price, line_revenue)
-        SELECT 9999999, invoice_no, stock_code, line_description, 0, unit_price, 0 FROM invoice_line LIMIT 1;
+        INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, line_ts, quantity, unit_price, line_revenue)
+        SELECT 9999999, invoice_no, stock_code, line_description, line_ts, 0, unit_price, 0 FROM invoice_line LIMIT 1;
         RAISE EXCEPTION 'non-positive quantity accepted';
     EXCEPTION WHEN check_violation THEN NULL; END;
 
     BEGIN
-        INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, quantity, unit_price, line_revenue)
-        SELECT 9999999, invoice_no, stock_code, line_description, 2, -1.00, -2.00 FROM invoice_line LIMIT 1;
+        INSERT INTO invoice_line (line_id, invoice_no, stock_code, line_description, line_ts, quantity, unit_price, line_revenue)
+        SELECT 9999999, invoice_no, stock_code, line_description, line_ts, 2, -1.00, -2.00 FROM invoice_line LIMIT 1;
         RAISE EXCEPTION 'negative unit_price accepted';
     EXCEPTION WHEN check_violation THEN NULL; END;
 

@@ -44,6 +44,7 @@ CREATE TABLE invoice_line (
     invoice_no       text NOT NULL REFERENCES invoice,
     stock_code       text NOT NULL REFERENCES product,
     line_description text NOT NULL,
+    line_ts          timestamp NOT NULL,
     quantity         integer NOT NULL,
     unit_price       numeric(12, 4) NOT NULL,
     line_revenue     numeric(14, 4) NOT NULL
