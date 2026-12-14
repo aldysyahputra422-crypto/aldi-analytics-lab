@@ -1,0 +1,9 @@
+order_status,status_group,orders,share_pct
+delivered,delivered,43428,96.29
+shipped,in_progress,530,1.18
+unavailable,unavailable,457,1.01
+canceled,canceled,265,0.59
+processing,in_progress,240,0.53
+invoiced,in_progress,175,0.39
+created,in_progress,4,0.01
+approved,in_progress,2,0.00

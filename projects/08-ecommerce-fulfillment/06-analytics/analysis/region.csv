@@ -1,0 +1,6 @@
+ibge_region,orders,delivered_eval,on_time,late,late_pct,share_of_late_pct,canceled,cancel_pct,avg_lead_time_days
+Nordeste,4531,4346,3870,476,10.95,19.40,20,0.44,20.45
+Sudeste,30367,29223,27736,1487,5.09,60.62,202,0.67,11.10
+Norte,955,925,878,47,5.08,1.92,3,0.31,21.50
+Sul,6651,6435,6112,323,5.02,13.17,28,0.42,14.29
+Centro-Oeste,2597,2497,2377,120,4.81,4.89,12,0.46,15.40

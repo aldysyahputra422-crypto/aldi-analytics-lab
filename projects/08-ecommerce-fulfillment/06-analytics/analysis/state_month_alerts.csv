@@ -1,0 +1,16 @@
+month_start,customer_state,state_name,ibge_region,delivered_eval,late,late_pct
+2017-03-01,SC,Santa Catarina,Sul,104,19,18.27
+2017-09-01,BA,Bahia,Nordeste,167,28,16.77
+2017-10-01,BA,Bahia,Nordeste,158,16,10.13
+2017-11-01,CE,Ceara,Nordeste,103,27,26.21
+2017-11-01,RJ,Rio de Janeiro,Sudeste,1012,263,25.99
+2017-11-01,ES,Espirito Santo,Sudeste,168,34,20.24
+2017-11-01,SC,Santa Catarina,Sul,288,43,14.93
+2017-11-01,BA,Bahia,Nordeste,243,36,14.81
+2017-11-01,GO,Goias,Centro-Oeste,153,20,13.07
+2017-11-01,RS,Rio Grande do Sul,Sul,409,52,12.71
+2017-11-01,PE,Pernambuco,Nordeste,125,15,12.00
+2017-11-01,DF,Distrito Federal,Centro-Oeste,157,18,11.46
+2017-12-01,RJ,Rio de Janeiro,Sudeste,746,179,23.99
+2017-12-01,BA,Bahia,Nordeste,188,24,12.77
+2017-12-01,RS,Rio Grande do Sul,Sul,278,28,10.07
