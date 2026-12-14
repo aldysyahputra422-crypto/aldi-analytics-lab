@@ -1,0 +1,9 @@
+status_id,status_code,status_group,is_delivered,is_canceled
+1,approved,in_progress,False,False
+2,canceled,canceled,False,True
+3,created,in_progress,False,False
+4,delivered,delivered,True,False
+5,invoiced,in_progress,False,False
+6,processing,in_progress,False,False
+7,shipped,in_progress,False,False
+8,unavailable,unavailable,False,False

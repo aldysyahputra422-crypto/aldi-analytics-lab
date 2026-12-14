@@ -1,0 +1,6 @@
+anomaly,affected_orders
+approved_after_carrier_ts,84
+carrier_after_delivered_ts,19
+delivered_without_date,2
+approved_after_carrier_date,57
+carrier_after_delivered_date,16
