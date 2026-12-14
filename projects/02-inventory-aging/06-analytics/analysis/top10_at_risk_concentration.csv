@@ -1,0 +1,8 @@
+lot_id,sku,sku_name,category,storage_zone,days_to_expiry,qty,at_risk_value_idr,cumulative_at_risk_pct
+LOT-003-B,SKU-003,Yogurt Minum Stroberi 250ml (Sim),Produk Susu & Olahan,Zona Chiller,7,63,2457000,25.79
+LOT-008-C,SKU-008,Susu Pasteurisasi 950ml (Sim),Produk Susu & Olahan,Zona Chiller,22,50,2025000,47.05
+LOT-001-C,SKU-001,Susu UHT Full Cream 1L (Sim),Produk Susu & Olahan,Zona Chiller,23,52,1664000,64.51
+LOT-004-B,SKU-004,Yogurt Plain Cup 500g (Sim),Produk Susu & Olahan,Zona Chiller,4,24,1020000,75.22
+LOT-014-B,SKU-014,Teh Melati Botol 350ml (Sim),Minuman Siap Saji,Zona Kering A,30,34,1020000,85.92
+LOT-001-B,SKU-001,Susu UHT Full Cream 1L (Sim),Produk Susu & Olahan,Zona Chiller,0,18,684000,93.10
+LOT-002-A,SKU-002,Susu UHT Cokelat 1L (Sim),Produk Susu & Olahan,Zona Chiller,30,18,657000,100.00

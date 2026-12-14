@@ -1,0 +1,66 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:14mm 15mm}
+body{font-family:Arial,Helvetica,sans-serif;color:#1d2733;font-size:9.6pt;line-height:1.38;margin:0}
+.k{color:#096C69;font-weight:700;font-size:8pt;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:18.5pt;color:#172F46;margin:4px 0 2px}
+.sub{color:#5B6573;font-size:9pt;margin-bottom:10px}
+.kp{display:flex;gap:6px;margin:8px 0 10px}.kp div{flex:1;border:1px solid #C9CED6;border-radius:4px;padding:6px 8px}
+.kp b{display:block;font-size:14pt;color:#172F46}.kp span{font-size:7.6pt;color:#5B6573}
+h2{font-size:10.5pt;color:#172F46;margin:10px 0 4px;border-bottom:1px solid #C9CED6;padding-bottom:2px}
+table{border-collapse:collapse;width:100%;font-size:8.5pt}td,th{border:1px solid #C9CED6;padding:3px 6px;text-align:right}th{background:#172F46;color:#fff}td:first-child,th:first-child{text-align:left}
+.hl{color:#945307;font-weight:700}
+ol{margin:4px 0 0 16px;padding:0}li{margin-bottom:3px}
+.cols{display:flex;gap:14px}.cols>div{flex:1}
+.ft{font-size:7.6pt;color:#5B6573;margin-top:8px;border-top:1px solid #C9CED6;padding-top:5px}
+a{color:#096C69}
+</style></head><body>
+<div class="k">Aldy Analytics Lab · 02 · SIMULASI FEFO (seed 202602) · Potret 30 Juni 2026</div>
+<h1>SIMULASI: 89% nilai stok berisiko dan 99% kedaluwarsa menumpuk di Zona Chiller</h1>
+<div class="sub">1.409 baris saldo mingguan (40 SKU, 160 lot, 12 potret). Simulasi deterministik murni, bukan data perusahaan atau RS nyata.</div>
+<div class="kp"><div><b>Rp173,3 jt</b><span>nilai stok (126 lot aktif)</span></div><div><b>Rp9,53 jt</b><span>berisiko 0–30h (5,50%)</span></div><div><b>Rp28,94 jt</b><span>kedaluwarsa &lt;0h (16,71%)</span></div><div><b>7 / 19</b><span>lot berisiko / kedaluwarsa</span></div><div><b>64,5 hari</b><span>rata-rata umur aktif</span></div></div>
+<div class="cols"><div>
+<h2>Temuan (potret 2026-06-30)</h2>
+<p>Dari Rp9,53 juta nilai berisiko 0–30 hari, <span class="hl">Rp8,51 juta (89,29%) berada di Zona Chiller</span>. Nilai kedaluwarsa mencapai Rp28,94 juta, dan <b>Rp28,69 juta (99,12%)</b> juga di Zona Chiller. Tanpa Zona Chiller, porsi berisiko hanya 1,09% dan kedaluwarsa 0,27%.</p>
+<svg width="330" height="152" viewBox="0 0 330 152" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+  <line x1="28" y1="118" x2="322" y2="118" stroke="#C9CED6"/>
+  <!-- Zona Chiller: berisiko 10.62% (h=26.5), kedaluwarsa 35.83% (h=89.6) -->
+  <rect x="40" y="91.5" width="24" height="26.5" fill="#B94E46"/>
+  <text x="52" y="88.5" font-size="8" text-anchor="middle" fill="#1d2733">10,6%</text>
+  <rect x="68" y="28.4" width="24" height="89.6" fill="#172F46"/>
+  <text x="80" y="25.4" font-size="8" text-anchor="middle" fill="#1d2733">35,8%</text>
+  <text x="66" y="130" font-size="8.2" text-anchor="middle" fill="#5B6573">Zona Chiller</text>
+  <!-- Zona Kering A: berisiko 2.34% (h=5.9), kedaluwarsa 0.58% (h=1.5) -->
+  <rect x="142" y="112.1" width="24" height="5.9" fill="#B94E46"/>
+  <text x="154" y="109.1" font-size="8" text-anchor="middle" fill="#1d2733">2,3%</text>
+  <rect x="170" y="116.5" width="24" height="1.5" fill="#172F46"/>
+  <text x="182" y="113.5" font-size="8" text-anchor="middle" fill="#1d2733">0,6%</text>
+  <text x="168" y="130" font-size="8.2" text-anchor="middle" fill="#5B6573">Zona Kering A</text>
+  <!-- Zona Kering B: 0.0%, 0.0% -->
+  <rect x="244" y="117.5" width="24" height="0.5" fill="#B94E46"/>
+  <text x="256" y="114.5" font-size="8" text-anchor="middle" fill="#1d2733">0,0%</text>
+  <rect x="272" y="117.5" width="24" height="0.5" fill="#172F46"/>
+  <text x="284" y="114.5" font-size="8" text-anchor="middle" fill="#1d2733">0,0%</text>
+  <text x="270" y="130" font-size="8.2" text-anchor="middle" fill="#5B6573">Zona Kering B</text>
+  <rect x="40" y="138" width="9" height="9" fill="#B94E46"/><text x="53" y="146" font-size="8.2">Porsi berisiko 0–30h</text>
+  <rect x="166" y="138" width="9" height="9" fill="#172F46"/><text x="179" y="146" font-size="8.2">Porsi kedaluwarsa &lt;0h</text>
+</svg>
+<table><tr><th>Prioritas FEFO (0–30h)</th><th>Sisa</th><th>Unit</th><th>Nilai (Rp)</th></tr>
+<tr><td>LOT-003-B · Yogurt Stroberi</td><td>7 h</td><td>63</td><td class="hl">2.457.000</td></tr>
+<tr><td>LOT-008-C · Susu Pasteurisasi</td><td>22 h</td><td>50</td><td>2.025.000</td></tr>
+<tr><td>LOT-001-C · Susu UHT FC</td><td>23 h</td><td>52</td><td>1.664.000</td></tr>
+<tr><td>LOT-004-B · Yogurt Plain</td><td>4 h</td><td>24</td><td>1.020.000</td></tr>
+<tr><td>3 lot lain (termasuk 0h &amp; 30h)</td><td>0–30 h</td><td>70</td><td>2.361.000</td></tr></table>
+<p>Empat lot Chiller teratas menyumbang <b>75,22%</b> nilai berisiko. Dalam 12 minggu, kedaluwarsa naik dari Rp1,76 jt (14 Apr) ke Rp28,94 jt (30 Jun) karena lot melewati 0 hari tanpa pengeluaran.</p>
+</div><div>
+<h2>Rekomendasi</h2>
+<ol><li><b>Kepala gudang Zona Chiller:</b> kunci antrean pengeluaran FEFO untuk 7 lot aktif 0–30 hari, mulai LOT-001-B (0 hari), LOT-004-B (4 hari), dan LOT-003-B (7 hari, Rp2,46 jt). <i>Target: 0 lot 0–30 hari jatuh ke kedaluwarsa dalam 30 hari.</i></li>
+<li><b>Tim QA &amp; inventori:</b> karantina fisik 19 lot kedaluwarsa (Rp28,94 jt; 827 unit) agar terpisah dari stok jual dan catat penghapusan terpisah. <i>Target: 100% lot &lt;0 hari terkarantina dalam 7 hari.</i></li>
+<li><b>Perencana pengadaan Produk Susu:</b> wajibkan pemindaian lot FEFO di Zona Chiller dan tinjau ukuran pesanan pemasok Alpha &amp; Beta (pemegang Rp8,87 jt dari Rp9,53 jt nilai berisiko). <i>Target: porsi berisiko Chiller turun dari 10,62% ke ≤3% dalam 60 hari.</i></li></ol>
+<h2>Batas</h2>
+<p>Data adalah simulasi deterministik (seed 202602), bukan observasi perusahaan nyata. Model tidak memuat biaya diskon, biaya pemusnahan, atau elastisitas permintaan. Saldo bersifat semi-aditif dan tidak dijumlah lintas tanggal.</p>
+<h2>Bukti</h2>
+<p>Spesifikasi Looker 1 halaman (3 skenario rekonsiliasi), workbook 10 tab (0 selisih pada 20 kontrol QA), 8 tabel 3NF PostgreSQL 14, star schema, uji kasus batas −1/0/30/31 hari &amp; saldo nol, 9 uji negatif constraint, 4 halaman ERD draw.io.</p>
+</div></div>
+<div class="ft">Sumber: Generator simulasi FEFO lokal (run.py, seed 202602). Pembanding publik RSUD Surabaya (D02-01) ditolak karena lisensi tidak jelas dan tanpa saldo lot. Pembaca: Kepala gudang.<br>
+<a href="LOOKER_URL">Looker Studio</a> · <a href="SHEET_URL">Google Sheet</a> · <a href="https://github.com/aldysyahputra422-crypto/aldi-analytics-lab">Repositori</a></div>
+</body></html>
