@@ -1,0 +1,29 @@
+economy_code,economy_name,market_code,market_name,avg_gt_2018s1,avg_gt_2023s2,avg_dwt_2023s2,avg_teu_2023s2,max_teu_2023s2,avg_age_2023s2
+156,China,00,All ships,32056.0,34200,47122.0,4648.0,24116.0,13.0
+702,Singapore,00,All ships,,26358,16887.0,5382.0,24116.0,12.0
+410,"Korea, Republic of",00,All ships,19565.0,20044,22011.0,3038.0,24000.0,15.0
+0000,World,00,All ships,15222.0,14520,25699.0,3618.0,24116.0,18.0
+392,Japan,00,All ships,11379.0,10519,14925.0,1649.0,15500.0,14.0
+360,Indonesia,00,All ships,8175.0,7868,16732.0,1278.0,9365.0,20.0
+608,Philippines,00,All ships,6745.0,6909,10532.0,1808.0,7092.0,17.0
+156,China,02,Liquid bulk carriers,19404.0,22063,38888.0,,,13.0
+0000,World,02,Liquid bulk carriers,15470.0,16126,28404.0,,,15.0
+410,"Korea, Republic of",02,Liquid bulk carriers,13072.0,13847,23871.0,,,13.0
+702,Singapore,02,Liquid bulk carriers,,10178,16866.0,,,11.0
+360,Indonesia,02,Liquid bulk carriers,8503.0,8536,13391.0,,,16.0
+392,Japan,02,Liquid bulk carriers,7483.0,8180,13807.0,,,12.0
+608,Philippines,02,Liquid bulk carriers,7834.0,5839,9304.0,,,12.0
+702,Singapore,03,Container ships,,58224,,5382.0,24116.0,14.0
+156,China,03,Container ships,50187.0,49932,,4648.0,24116.0,12.0
+0000,World,03,Container ships,38405.0,39295,,3618.0,24116.0,14.0
+410,"Korea, Republic of",03,Container ships,30389.0,32824,,3038.0,24000.0,14.0
+608,Philippines,03,Container ships,17685.0,19266,,1808.0,7092.0,15.0
+392,Japan,03,Container ships,17127.0,16887,,1649.0,15500.0,12.0
+360,Indonesia,03,Container ships,15437.0,14204,,1278.0,9365.0,16.0
+156,China,05,Dry bulk carriers,41091.0,43046,78633.0,,,14.0
+410,"Korea, Republic of",05,Dry bulk carriers,29027.0,33933,61335.0,,,13.0
+0000,World,05,Dry bulk carriers,32136.0,32566,58288.0,,,15.0
+608,Philippines,05,Dry bulk carriers,23190.0,27301,48087.0,,,14.0
+360,Indonesia,05,Dry bulk carriers,26115.0,25426,44761.0,,,18.0
+392,Japan,05,Dry bulk carriers,17878.0,16946,29218.0,,,14.0
+702,Singapore,05,Dry bulk carriers,,12771,21093.0,,,15.0

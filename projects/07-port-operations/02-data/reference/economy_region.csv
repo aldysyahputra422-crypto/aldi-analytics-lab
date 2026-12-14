@@ -1,0 +1,24 @@
+economy_code,region_code,region_name,benchmark_group
+0000,GLB,Global Aggregate,Benchmark Global
+036,OCN,Oceania,Asia-Pasifik
+124,NAM,North America,Amerika Utara
+156,EAS,East Asia,Asia-Pasifik
+191,EUR,Europe,Eropa
+208,EUR,Europe,Eropa
+251,EUR,Europe,Eropa
+276,EUR,Europe,Eropa
+300,EUR,Europe,Eropa
+360,SEA,Southeast Asia (ASEAN),ASEAN
+380,EUR,Europe,Eropa
+392,EAS,East Asia,Asia-Pasifik
+410,EAS,East Asia,Asia-Pasifik
+528,EUR,Europe,Eropa
+579,EUR,Europe,Eropa
+608,SEA,Southeast Asia (ASEAN),ASEAN
+643,EUR,Europe,Eropa
+702,SEA,Southeast Asia (ASEAN),ASEAN
+724,EUR,Europe,Eropa
+752,EUR,Europe,Eropa
+792,EUR,Europe,Eropa
+842,NAM,North America,Amerika Utara
+926,EUR,Europe,Eropa

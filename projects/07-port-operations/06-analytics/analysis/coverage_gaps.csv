@@ -1,0 +1,24 @@
+economy_code,economy_name,total_rows,missing_calls_rows,missing_median_days_rows,calls_not_publishable,days_not_publishable,days_not_reported
+702,Singapore,108,72,80,72,56,24
+0000,World,108,0,24,0,0,24
+036,Australia,108,0,24,0,0,24
+124,Canada,93,0,24,0,0,24
+156,China,108,0,24,0,0,24
+208,Denmark,96,0,24,0,0,24
+251,France,108,0,24,0,0,24
+276,Germany,98,0,24,0,0,24
+300,Greece,107,0,24,0,0,24
+360,Indonesia,108,0,24,0,0,24
+380,Italy,100,0,24,0,0,24
+392,Japan,108,0,24,0,0,24
+410,"Korea, Republic of",108,0,24,0,0,24
+528,Netherlands (Kingdom of the),108,0,24,0,0,24
+579,Norway,108,0,24,0,0,24
+608,Philippines,96,0,24,0,0,24
+643,Russian Federation,108,0,24,0,0,24
+724,Spain,108,0,24,0,0,24
+752,Sweden,101,0,24,0,0,24
+792,Türkiye,108,0,24,0,0,24
+842,United States of America,108,0,24,0,0,24
+926,United Kingdom,108,0,24,0,0,24
+191,Croatia,77,0,12,0,0,12

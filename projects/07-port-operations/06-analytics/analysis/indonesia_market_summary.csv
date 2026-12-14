@@ -1,0 +1,10 @@
+market_code,market_name,segment_name,is_all_ships_flag,calls_2018_2023,share_of_total_calls,calls_2018s1,calls_2022s2,calls_2023s2,calls_chg_18s1_23s2,calls_yoy_2023s2,median_days_2018s1,median_days_2023s2,median_hours_2023s2,median_days_min,median_days_max,avg_size_gt_2023s2,avg_dwt_2023s2,avg_teu_2023s2
+00,All ships,All Ships Aggregate,1,1070979,1.0000,73549,102203,101886,0.3853,-0.0031,1.3300,1.2660,30.38,1.2174,1.3500,7868,16732.0,1278.0
+01,Passenger ships,Passenger & Ro-Ro,0,641540,0.5990,44067,61429,58698,0.3320,-0.0445,,,,,,5011,,
+02,Liquid bulk carriers,Liquid & Gas Tankers,0,125491,0.1172,7124,13025,13444,0.8871,0.0322,1.3200,1.3354,32.05,1.1493,1.3642,8536,13391.0,
+04,Dry breakbulk carriers,Dry Bulk & Breakbulk,0,98759,0.0922,6925,9561,10373,0.4979,0.0849,1.2100,1.1351,27.24,1.0896,1.3472,5134,6941.0,
+03,Container ships,Container,0,91456,0.0854,6608,8286,8419,0.2741,0.0161,1.0600,0.9573,22.98,0.9573,1.1100,14204,,1278.0
+05,Dry bulk carriers,Dry Bulk & Breakbulk,0,64363,0.0601,4904,5915,6339,0.2926,0.0717,3.6700,2.5833,62.00,2.5524,3.9201,25426,44761.0,
+06,Roll-on/roll-off ships,Passenger & Ro-Ro,0,25975,0.0243,2495,1658,2286,-0.0838,0.3788,,,,,,9757,4680.0,
+07,Liquefied petroleum gas carriers,Liquid & Gas Tankers,0,21418,0.0200,1339,2132,2131,0.5915,-0.0005,1.1200,1.0757,25.82,1.0625,1.1510,8398,9250.0,
+08,Liquefied natural gas carriers,Liquid & Gas Tankers,0,1977,0.0018,87,197,196,1.2529,-0.0051,1.2400,1.4212,34.11,1.2400,1.4396,94351,72714.0,
