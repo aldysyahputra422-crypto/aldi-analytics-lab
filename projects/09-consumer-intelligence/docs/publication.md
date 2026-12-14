@@ -4,7 +4,7 @@
 
 |Aset|Tautan|Akses|
 |---|---|---|
-|Google Sheet, 7 tab|[Buka](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit)|Siapa saja dengan link · hanya lihat|
+|Google Sheet, 10 tab|[Buka](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit)|Siapa saja dengan link · hanya lihat|
 |Looker Studio, 4 halaman|[Buka](https://lookerstudio.google.com/reporting/32cfe97b-1c37-4873-a54a-7952d6554b81)|Publik · lihat saja|
 |Folder Drive|[Buka](https://drive.google.com/drive/folders/19yVC-YR_vprjLM45443-3LZ1ZitARGTW)|Siapa saja dengan link · pelihat|
 

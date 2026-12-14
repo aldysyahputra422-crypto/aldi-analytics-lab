@@ -1,4 +1,4 @@
-"""Build the 7-tab Project 09 workbook from the clean CSV and PostgreSQL exports.
+"""Build the 10-tab Project 09 workbook from the clean CSV and PostgreSQL exports.
 
 Formulas use relative references and named ranges only (no $, no sheet!refs)."""
 from datetime import date
@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 from openpyxl import Workbook
+from openpyxl.formatting.rule import FormulaRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter as col
 from openpyxl.workbook.defined_name import DefinedName
@@ -27,6 +28,8 @@ thin = Side(style="thin", color=GRID)
 BOX = Border(left=thin, right=thin, top=thin, bottom=thin)
 WRAP = Alignment(wrap_text=True, vertical="top")
 INT, PCT, DAY = "#,##0", "0.0%", "yyyy-mm-dd"
+YELLOW, ORANGE, BLUE, GREY, GREEN = (PatternFill("solid", fgColor=c) for c in
+                                     ("FFF2CC", "F8CBAD", "BDD7EE", "E7E6E6", "C6EFCE"))
 
 wb = Workbook()
 names = {}
@@ -55,6 +58,21 @@ def widths(ws, spec):
         ws.column_dimensions[letter].width = w
 
 
+def mark(ws, ref, formula, fill):
+    ws.conditional_formatting.add(ref, FormulaRule(formula=[formula], fill=fill, stopIfTrue=False))
+
+
+def legend(ws, r, c, rows):
+    header(ws, r, c, ["Tanda", "Arti"])
+    for i, (fill, sample, text) in enumerate(rows, start=r + 1):
+        cell = ws.cell(i, c, sample)
+        cell.fill, cell.font, cell.border = fill, BODY, BOX
+        note = ws.cell(i, c + 1, text)
+        note.font, note.border = BODY, BOX
+    ws.column_dimensions[col(c)].width = 16
+    ws.column_dimensions[col(c + 1)].width = 44
+
+
 def table(ws, r, c, title, frame, note=None, formula_cols=None):
     """Write a titled table; returns (first_data_row, last_data_row)."""
     ws.cell(r, c, title).font = BOLD
@@ -80,6 +98,16 @@ for values in raw.itertuples(index=False):
 header(ws_raw, 1, 1, list(raw.columns))
 ws_raw.auto_filter.ref = f"A1:{col(raw.shape[1])}{len(raw) + 1}"
 widths(ws_raw, {col(i + 1): w for i, w in enumerate([22, 26, 30, 30, 34, 30, 30, 9, 18, 12, 22, 30, 10, 12])})
+nr = len(raw) + 1
+mark(ws_raw, f"A2:N{nr}", 'A2="None"', YELLOW)
+mark(ws_raw, f"H2:H{nr}", 'AND(LEN(H2)>2,H2<>"None")', ORANGE)
+mark(ws_raw, f"I2:I{nr}", 'ISNUMBER(SEARCH(",",I2))', BLUE)
+legend(ws_raw, 1, 16, [(YELLOW, "None", "Kosong di sumber → NULL di 02_CLEAN_DATA"),
+                      (ORANGE, "UNITED STATES…", "Nilai tidak standar → kode USPS"),
+                      (BLUE, "A, B", "Dua nilai dalam satu sel → dipecah di 04_1NF")])
+for label, letter in {"RawReceived": "A", "RawSubIssue": "E", "RawPublicResponse": "F", "RawState": "H",
+                      "RawTags": "I", "RawSent": "K", "RawComplaintId": "N"}.items():
+    name(label, ws_raw, f"{letter}2:{letter}{nr}")
 
 # -------------------------------------------------------------- 02_CLEAN_DATA
 clean = pd.read_csv(root / "02-data/complaints_clean.csv", dtype=str, keep_default_na=False)
@@ -106,6 +134,14 @@ for letter in "BCP":
     for (cell,) in ws.iter_rows(min_row=2, max_row=n, min_col=ord(letter) - 64, max_col=ord(letter) - 64):
         cell.number_format = DAY
 ws.auto_filter.ref = f"A1:V{n}"
+for letter in "GIO":
+    mark(ws, f"{letter}2:{letter}{n}", f'{letter}2=""', GREY)
+standardised = set(raw.loc[raw["State"] == "UNITED STATES MINOR OUTLYING ISLANDS", "Complaint ID"])
+for i, cid in enumerate(clean.complaint_id, start=2):
+    if cid in standardised:
+        ws.cell(i, 9).fill = GREEN
+legend(ws, 1, 24, [(GREY, "", "NULL (sumber berisi None); tidak diisi"),
+                  (GREEN, "UM", "Diseragamkan dari nama panjang")])
 widths(ws, {col(i + 1): w for i, w in enumerate(
     [12, 12, 12, 30, 30, 34, 30, 30, 7, 20, 13, 12, 28, 10, 26, 12, 9, 11, 9, 11, 11, 9])})
 for label, letter in {"CleanComplaintId": "A", "CleanMonth": "C", "CleanProduct": "D",
@@ -116,17 +152,149 @@ for label, letter in {"CleanComplaintId": "A", "CleanMonth": "C", "CleanProduct"
                       "CleanService": "U", "CleanDays": "V"}.items():
     name(label, ws, f"{letter}2:{letter}{n}")
 
-# --------------------------------------------------------------- 03_3NF_MODEL
-ws = wb.create_sheet("03_3NF_MODEL")
-ws["A1"] = "Entitas 3NF hasil dekomposisi 02_CLEAN_DATA (ekspor PostgreSQL skema p09)"
+# ------------------------------------------------------------ 03_CLEANING_LOG
+ws = wb.create_sheet("03_CLEANING_LOG")
+ws["A1"] = "Log pembersihan · before → after"
 ws["A1"].font = TITLE
-ws["A2"] = ("Kolom 'complaints' dihitung ulang dengan COUNTIF dari 02_CLEAN_DATA. Nilai 0 berarti "
-            "baris referensi yatim. Kunci primer selalu kolom pertama.")
-ws["A2"].font = NOTE
+
+
+def first_id(mask):
+    return int(raw.loc[mask, "Complaint ID"].iloc[0])
+
+
+none = lambda c: raw[c] == "None"  # noqa: E731
+um = raw["State"] == "UNITED STATES MINOR OUTLYING ISLANDS"
+stamp = raw["Date received"].iloc[0]
+changes = [
+    ("C1", "Sub-issue", "None", "NULL", first_id(none("Sub-issue")), '=COUNTIF(RawSubIssue,"None")', int(none("Sub-issue").sum())),
+    ("C1", "Company public response", "None", "NULL", first_id(none("Company public response")),
+     '=COUNTIF(RawPublicResponse,"None")', int(none("Company public response").sum())),
+    ("C1", "State", "None", "NULL", first_id(none("State")), '=COUNTIF(RawState,"None")', int(none("State").sum())),
+    ("C1", "Tags", "None", "NULL", first_id(none("Tags")), '=COUNTIF(RawTags,"None")', int(none("Tags").sum())),
+    ("C2", "State", "UNITED STATES MINOR OUTLYING ISLANDS", "UM", first_id(um),
+     '=COUNTIF(RawState,"UNITED STATES MINOR OUTLYING ISLANDS")', int(um.sum())),
+    ("C3", "Date received", stamp, stamp[:10], int(raw["Complaint ID"].iloc[0]), '=COUNTIF(RawReceived,"*T*")', len(raw)),
+    ("C3", "Date sent to company", raw["Date sent to company"].iloc[0], raw["Date sent to company"].iloc[0][:10],
+     int(raw["Complaint ID"].iloc[0]), '=COUNTIF(RawSent,"*T*")', len(raw)),
+    ("C4", "Nama kolom", "Date received", "date_received", None, None, 14),
+    ("C5", "ZIP code", "kolom ZIP code", "dihapus (privasi)", None, None, len(raw)),
+]
+header(ws, 3, 1, ["Aturan", "Kolom", "Before", "After", "Contoh Complaint ID", "Baris (hitung di RAW)",
+                  "Baris (log)", "Status"])
+for i, (rule, column, before, after, example, formula, rows) in enumerate(changes, start=4):
+    for j, v in enumerate([rule, column, before, after, example], start=1):
+        ws.cell(i, j, v)
+    ws.cell(i, 3).fill = YELLOW if before == "None" else ORANGE if rule == "C2" else PatternFill()
+    ws.cell(i, 4).fill = GREY if after == "NULL" else GREEN if rule == "C2" else PatternFill()
+    ws.cell(i, 6, formula).number_format = INT
+    ws.cell(i, 7, rows).number_format = INT
+    ws.cell(i, 8, f'=IF(F{i}="","-",IF(F{i}=G{i},"OK","CEK"))')
+last = 3 + len(changes)
+body(ws, 4, last, 1, 8)
+body(ws, 4, last, 6, 8, OUT)
+ws.cell(last + 2, 1, "Baris dihapus: 0 · baris ditambah: 0 · imputasi: 0").font = NOTE
+widths(ws, {"A": 8, "B": 26, "C": 38, "D": 22, "E": 18, "F": 20, "G": 12, "H": 9})
 
 
 def load(t):
     return pd.read_csv(model / f"{t}.csv", keep_default_na=False)
+
+
+# --------------------------------------------------------------------- 04_1NF
+ws = wb.create_sheet("04_1NF")
+ws["A1"] = "1NF · satu sel satu nilai"
+ws["A1"].font = TITLE
+tag_names = load("tag").set_index("tag_id").tag_name
+links = load("complaint_tag")
+links["tag_name"] = links.tag_id.map(tag_names)
+multi = clean[clean.tags.str.contains(",")].complaint_id.head(3).tolist()
+single = clean[(clean.tags != "") & ~clean.tags.str.contains(",")].complaint_id.head(1).tolist()
+empty = clean[clean.tags == ""].complaint_id.head(1).tolist()
+sample = clean.set_index("complaint_id").loc[multi + single + empty, "tags"]
+ws["A3"] = "Before"
+ws["A3"].font = BOLD
+header(ws, 4, 1, ["complaint_id", "tags"])
+for i, (cid, t) in enumerate(sample.items(), start=5):
+    ws.cell(i, 1, int(cid))
+    ws.cell(i, 2, t or None).fill = BLUE if "," in t else GREY if not t else PatternFill()
+body(ws, 5, 4 + len(sample), 1, 2)
+ws["D3"] = "After"
+ws["D3"].font = BOLD
+header(ws, 4, 4, ["complaint_id", "tag"])
+i = 5
+for cid, t in sample.items():
+    for part in (t.split(", ") if t else [None]):
+        ws.cell(i, 4, int(cid))
+        ws.cell(i, 5, part).fill = GREY if part is None else PatternFill()
+        i += 1
+body(ws, 5, i - 1, 4, 5)
+ws.cell(i + 1, 1, "Kunci 1NF: (complaint_id, tag). Aduan tanpa tag tidak membentuk baris tag.").font = NOTE
+ws["H3"] = f"Semua pasangan aduan–tag ({len(links):,} baris)".replace(",", ".")
+ws["H3"].font = BOLD
+header(ws, 4, 8, ["complaint_id", "tag"])
+for i, (cid, t) in enumerate(zip(links.complaint_id, links.tag_name), start=5):
+    ws.cell(i, 8, int(cid))
+    ws.cell(i, 9, t)
+body(ws, 5, 4 + len(links), 8, 9)
+name("TagPairTag", ws, f"I5:I{4 + len(links)}")
+widths(ws, {"A": 14, "B": 32, "C": 3, "D": 14, "E": 18, "F": 3, "G": 3, "H": 14, "I": 18})
+
+# --------------------------------------------------------------------- 05_2NF
+ws = wb.create_sheet("05_2NF")
+ws["A1"] = "2NF · atribut bergantung pada seluruh kunci"
+ws["A1"].font = TITLE
+header(ws, 3, 1, ["Determinan", "Atribut", "Jenis dependensi", "Hasil"])
+deps2 = [("complaint_id", "tanggal, produk, isu, perusahaan, state, kanal, respons, timely",
+          "Parsial: hanya sebagian kunci (complaint_id, tag)", "complaint"),
+         ("tag", "tag_name", "Parsial: hanya sebagian kunci", "tag"),
+         ("(complaint_id, tag_id)", "-", "Kunci penuh, tanpa atribut lain", "complaint_tag")]
+for i, values in enumerate(deps2, start=4):
+    for j, v in enumerate(values, start=1):
+        ws.cell(i, j, v).alignment = WRAP
+body(ws, 4, 6, 1, 4)
+header(ws, 8, 1, ["Tabel 2NF", "Kunci", "Baris"])
+for i, (t, k, f) in enumerate([("complaint", "complaint_id", "=COUNTA(CleanComplaintId)"),
+                               ("tag", "tag_id", "=COUNTA(TagName)"),
+                               ("complaint_tag", "complaint_id + tag_id", "=COUNTA(TagLinkId)")], start=9):
+    ws.cell(i, 1, t)
+    ws.cell(i, 2, k)
+    ws.cell(i, 3, f).number_format = INT
+body(ws, 9, 11, 1, 3)
+body(ws, 9, 11, 3, 3, OUT)
+tag_frame = load("tag")
+r0, r1 = table(ws, 13, 1, "tag", tag_frame, "PK tag_id")
+name("TagName", ws, f"B{r0}:B{r1}")
+ws["F3"] = "complaint_tag"
+ws["F3"].font = BOLD
+ws["F4"] = "PK (complaint_id, tag_id) · FK ke complaint dan tag"
+ws["F4"].font = NOTE
+header(ws, 5, 6, ["complaint_id", "tag_id"])
+for i, (cid, tid) in enumerate(zip(links.complaint_id, links.tag_id), start=6):
+    ws.cell(i, 6, int(cid))
+    ws.cell(i, 7, int(tid))
+body(ws, 6, 5 + len(links), 6, 7)
+name("TagLinkId", ws, f"G6:G{5 + len(links)}")
+widths(ws, {"A": 24, "B": 40, "C": 34, "D": 16, "E": 3, "F": 14, "G": 10})
+
+# --------------------------------------------------------------------- 06_3NF
+ws = wb.create_sheet("06_3NF")
+ws["A1"] = "3NF · tanpa dependensi transitif"
+ws["A1"].font = TITLE
+deps3 = [("sub_product → product", "12 sub-produk, masing-masing tepat 1 produk", "sub_product"),
+         ("sub_issue → issue", "19 sub-isu, masing-masing tepat 1 isu", "sub_issue"),
+         ("state → state_name, census_region", "57 kode USPS", "state"),
+         ("company_response → is_monetary_relief, is_any_relief", "4 jenis respons", "company_response"),
+         ("company (teks berulang)", "436 perusahaan", "company"),
+         ("submitted_via (teks berulang)", "4 kanal", "channel"),
+         ("company_public_response (teks berulang)", "9 pernyataan", "public_response"),
+         ("issue ↛ product", "'Unexpected or other fees' ada di 2 produk", "tidak dibuat relasi")]
+header(ws, 3, 1, ["Dependensi transitif di complaint", "Bukti dari data", "Tabel baru"])
+for i, values in enumerate(deps3, start=4):
+    for j, v in enumerate(values, start=1):
+        ws.cell(i, j, v).alignment = WRAP
+body(ws, 4, 3 + len(deps3), 1, 3)
+widths(ws, {"A": 34, "B": 40, "C": 18, "D": 3})
+TOP = 3
 
 
 blocks = [
@@ -138,19 +306,18 @@ blocks = [
     ("channel", "PK channel_id", ["channel_id", "channel_name"], "CleanChannel", 2, "ChannelName"),
     ("company_response", "PK response_id · UK response_name",
      ["response_id", "response_name", "is_monetary_relief", "is_any_relief"], "CleanResponse", 2, None),
-    ("tag", "PK tag_id", ["tag_id", "tag_name"], None, 2, None),
     ("public_response", "PK public_response_id", ["public_response_id", "public_response_text"], None, 2, None),
     ("state", "PK state_code", ["state_code", "state_name", "census_region"], "CleanState", 1, None),
     ("company", "PK company_id", ["company_id", "company_name"], "CleanCompany", 2, "CompanyName"),
 ]
-c = 1
+c = 5
 model_counts = {}
 for t, note, fields, clean_range, key_offset, range_name in blocks:
     frame = load(t)[fields].copy()
     for f in ("is_monetary_relief", "is_any_relief"):
         if f in frame:
             frame[f] = frame[f].map({"t": 1, "f": 0, True: 1, False: 0, "True": 1, "False": 0})
-    r0, r1 = table(ws, 4, c, t, frame, note)
+    r0, r1 = table(ws, TOP, c, t, frame, note)
     if clean_range:
         hc = c + len(fields)
         header(ws, r0 - 1, hc, ["complaints"])
@@ -175,34 +342,25 @@ for t, note, fields, clean_range, key_offset, range_name in blocks:
     c += len(fields) + width_extra + 1
     ws.column_dimensions[col(c - 1)].width = 3
 
-# ---------------------------------------------------------- 04_FACT_COMPLAINT
-ws = wb.create_sheet("04_FACT_COMPLAINT")
+# ---------------------------------------------------------- 07_FACT_COMPLAINT
+ws = wb.create_sheet("07_FACT_COMPLAINT")
 fact = load("complaint")
 fact["timely_response"] = fact["timely_response"].map({True: "TRUE", False: "FALSE"})
-ws.append(list(fact.columns) + [None, "complaint_id", "tag_id"])
-tags = load("complaint_tag")
-for i, values in enumerate(fact.itertuples(index=False)):
-    row = [int(values[0]), iso(values[1]), iso(values[2])] + [
-        None if v == "" else int(v) if str(v).lstrip("-").isdigit() else v for v in values[3:]]
-    if i < len(tags):
-        row += [None, int(tags.complaint_id[i]), int(tags.tag_id[i])]
-    ws.append(row)
+ws.append(list(fact.columns))
+for values in fact.itertuples(index=False):
+    ws.append([int(values[0]), iso(values[1]), iso(values[2])] + [
+        None if v == "" else int(v) if str(v).lstrip("-").isdigit() else v for v in values[3:]])
 header(ws, 1, 1, list(fact.columns))
-header(ws, 1, 14, ["complaint_id", "tag_id"])
 for (b, cc) in ws.iter_rows(min_row=2, max_row=len(fact) + 1, min_col=2, max_col=3):
     b.number_format = cc.number_format = DAY
 ws.auto_filter.ref = f"A1:L{len(fact) + 1}"
-widths(ws, {col(i + 1): w for i, w in enumerate([13, 13, 13, 11, 13, 9, 12, 9, 10, 11, 13, 11, 3, 13, 8])})
+widths(ws, {col(i + 1): w for i, w in enumerate([13, 13, 13, 11, 13, 9, 12, 9, 10, 11, 13, 11])})
 name("FactComplaintId", ws, f"A2:A{len(fact) + 1}")
-name("TagLinkId", ws, f"O2:O{len(tags) + 1}")
 
-# ---------------------------------------------------------- 05_PIVOT_ANALYSIS
-ws = wb.create_sheet("05_PIVOT_ANALYSIS")
+# ---------------------------------------------------------- 08_PIVOT_ANALYSIS
+ws = wb.create_sheet("08_PIVOT_ANALYSIS")
 ws["A1"] = "Analisis respons aduan pembayaran AS, CFPB 2024"
 ws["A1"].font = TITLE
-ws["A2"] = ("Semua angka dihitung dengan COUNTIFS/SUMIFS dari 02_CLEAN_DATA. Tingkat = komponen dijumlah "
-            "lalu dibagi, bukan rata-rata persentase. Bandingkan dengan 06-analytics/analysis/*.csv.")
-ws["A2"].font = NOTE
 
 
 def kpi_block(r):
@@ -232,7 +390,8 @@ def kpi_block(r):
 def grouped(r, title, question, labels, crit_range, extra=None, label_header="Kategori"):
     """Rows of label → complaints, share, late, late rate, monetary relief, monetary rate."""
     ws.cell(r, 1, title).font = BOLD
-    ws.cell(r + 1, 1, question).font = NOTE
+    if question:
+        ws.cell(r + 1, 1, question).font = NOTE
     heads = [label_header, "Aduan", "Porsi aduan", "Terlambat", "Tingkat terlambat",
              "Aduan ganti rugi uang", "Tingkat ganti rugi uang"]
     header(ws, r + 2, 1, heads)
@@ -253,7 +412,6 @@ def grouped(r, title, question, labels, crit_range, extra=None, label_header="Ka
 r = kpi_block(4)
 months = pd.read_csv(analysis / "monthly.csv").month_start
 ws.cell(r, 1, "B. Tren bulanan").font = BOLD
-ws.cell(r + 1, 1, "Apakah keterlambatan naik di bulan tertentu, terlepas dari volume aduan?").font = NOTE
 header(ws, r + 2, 1, ["Bulan", "Aduan", "Porsi aduan", "Terlambat", "Tingkat terlambat",
                       "Aduan ganti rugi uang", "Tingkat ganti rugi uang"])
 for i, m in enumerate(months, start=r + 3):
@@ -269,15 +427,14 @@ body(ws, r + 3, r + 14, 2, 7, OUT)
 r += 16
 
 prod = pd.read_csv(analysis / "product.csv", keep_default_na=False)
-r = grouped(r, "C. Produk", "Produk mana yang paling sering terlambat dan paling sering berujung ganti rugi uang?",
+r = grouped(r, "C. Produk", None,
             list(prod[prod.sub_product == ""]["product"]), "CleanProduct", label_header="Produk")
-r = grouped(r, "D. Sub-produk", "Di dalam produk, sub-produk mana yang menyumbang keterlambatan?",
+r = grouped(r, "D. Sub-produk", None,
             list(prod[prod.sub_product != ""].sort_values("complaints", ascending=False).sub_product),
             "CleanSubProduct", label_header="Sub-produk")
 
 pareto = pd.read_csv(analysis / "issue_pareto.csv")
 ws.cell(r, 1, "E. Pareto isu").font = BOLD
-ws.cell(r + 1, 1, "Berapa isu yang menjelaskan 80% aduan, dan apakah isu terbanyak juga paling sering terlambat?").font = NOTE
 header(ws, r + 2, 1, ["Isu", "Aduan", "Porsi aduan", "Porsi kumulatif", "Terlambat", "Tingkat terlambat",
                       "Aduan ganti rugi uang", "Tingkat ganti rugi uang"])
 for k, label in enumerate(pareto.issue):
@@ -297,12 +454,11 @@ r = last + 2
 
 company = pd.read_csv(analysis / "company.csv")
 r = grouped(r, "F. 15 perusahaan dengan aduan terbanyak",
-            "Volume aduan bukan ukuran kinerja tanpa jumlah nasabah. Bandingkan tingkat, bukan jumlah.",
+            None,
             list(company.company.head(15)), "CleanCompany", label_header="Perusahaan")
 
 late_top = company.sort_values(["late", "complaints"], ascending=False).head(8)
 ws.cell(r, 1, "G. Konsentrasi keterlambatan").font = BOLD
-ws.cell(r + 1, 1, "Apakah keterlambatan tersebar merata atau terkumpul pada sedikit perusahaan?").font = NOTE
 header(ws, r + 2, 1, ["Perusahaan", "Terlambat", "Porsi seluruh keterlambatan", "Porsi kumulatif",
                       "Aduan", "Tingkat terlambat"])
 for k, label in enumerate(late_top.company):
@@ -319,7 +475,6 @@ body(ws, r + 3, last, 2, 6, OUT)
 r = last + 2
 
 ws.cell(r, 1, "H. Tingkat terlambat per produk dan kuartal").font = BOLD
-ws.cell(r + 1, 1, "Kapan lonjakan keterlambatan kartu prabayar terjadi, dan siapa penyumbangnya?").font = NOTE
 header(ws, r + 2, 1, ["Produk / perusahaan", "Q1", "Q2", "Q3", "Q4"])
 quarters = [(1, 3), (4, 6), (7, 9), (10, 12)]
 row_specs = [("Money transfer, virtual currency, or money service", "CleanProduct", None),
@@ -338,19 +493,19 @@ body(ws, r + 3, r + 6, 2, 5, OUT)
 r += 9
 
 regions = pd.read_csv(analysis / "region.csv").census_region
-r = grouped(r, "I. Wilayah sensus", "State diisi konsumen. 965 aduan tanpa state dicatat sebagai Not provided.",
+r = grouped(r, "I. Wilayah sensus", "965 aduan tanpa state = Not provided",
             list(regions), "CleanRegion", label_header="Wilayah")
-r = grouped(r, "J. Kanal pengajuan", "Kanal pengajuan aduan ke CFPB.",
+r = grouped(r, "J. Kanal pengajuan", None,
             ["Web", "Phone", "Referral", "Postal mail"], "CleanChannel", label_header="Kanal")
-r = grouped(r, "K. Respons perusahaan", "Untimely response hanya 59 aduan; 823 aduan bertanda terlambat.",
+r = grouped(r, "K. Respons perusahaan", None,
             ["Closed with explanation", "Closed with monetary relief", "Closed with non-monetary relief",
              "Untimely response"], "CleanResponse", label_header="Respons perusahaan")
 widths(ws, {"A": 46, "B": 12, "C": 13, "D": 13, "E": 13, "F": 15, "G": 15, "H": 15})
 pivot_col = 10  # native Google Sheets pivot (company × product) is added at J4 after import.
 
-# ---------------------------------------------------------- 06_QA_DICTIONARY
-ws = wb.create_sheet("06_QA_DICTIONARY")
-ws["A1"] = "Kontrol mutu, kamus data dan catatan normalisasi"
+# ---------------------------------------------------------- 09_QA_DICTIONARY
+ws = wb.create_sheet("09_QA_DICTIONARY")
+ws["A1"] = "Kontrol mutu dan kamus data"
 ws["A1"].font = TITLE
 kpi = pd.read_csv(analysis / "kpi.csv").iloc[0]
 checks = [
@@ -413,54 +568,18 @@ for i, values in enumerate(dictionary, start=r + 2):
 body(ws, r + 2, r + 1 + len(dictionary), 1, 5)
 r += len(dictionary) + 3
 
-normal = [
-    ("1NF", "Tags berisi dua label dalam satu sel ('Older American, Servicemember', 438 aduan).",
-     "Dipisah ke complaint_tag (complaint_id, tag_id): 4.311 baris. Semua kolom lain atomik."),
-    ("2NF", "Kunci complaint_id tunggal, jadi tidak ada dependensi parsial pada complaint. "
-     "complaint_tag hanya berisi kunci komposit.", "Tidak ada atribut non-kunci di complaint_tag."),
-    ("3NF", "sub_product → product (12 → 2, 0 pelanggaran); sub_issue → issue (19 → 21, 0 pelanggaran); "
-     "state → state_name, census_region; company_response → is_monetary_relief, is_any_relief.",
-     "Atribut transitif dipindah ke sub_product, sub_issue, state dan company_response. "
-     "complaint hanya menyimpan FK."),
-    ("Bukan dependensi", "issue ↛ product: 'Unexpected or other fees' muncul di dua produk. "
-     "company ↛ product, company ↛ state.", "Tidak dibuat relasi issue → product."),
-    ("Nullable FK", "sub_issue_id (17.371 null), state_code (965), public_response_id (17.780).",
-     "Opsionalitas 0..1 di ERD. Tidak diimputasi."),
-    ("Lossless", "reporting_mart direkonstruksi ke staging dengan EXCEPT ALL dua arah.", "0 selisih (validation_queries.sql)."),
-]
-ws.cell(r, 1, "C. Normalisasi dan dependensi fungsional").font = BOLD
-header(ws, r + 1, 1, ["Tahap", "Bukti dari data", "Keputusan"])
-for i, values in enumerate(normal, start=r + 2):
-    for j, v in enumerate(values, start=1):
-        ws.cell(i, j, v).alignment = WRAP
-body(ws, r + 2, r + 1 + len(normal), 1, 3)
-r += len(normal) + 3
-
-log = pd.read_csv(root / "02-data/cleaning_log.csv")
-ws.cell(r, 1, "D. Log pembersihan").font = BOLD
-header(ws, r + 1, 1, ["Aturan", "Kolom", "Baris terdampak", "Tindakan"])
-for i, values in enumerate(log.itertuples(index=False), start=r + 2):
-    for j, v in enumerate(values, start=1):
-        ws.cell(i, j, v).alignment = WRAP
-body(ws, r + 2, r + 1 + len(log), 1, 4)
-widths(ws, {"A": 34, "B": 52, "C": 52, "D": 46, "E": 14})
+widths(ws, {"A": 34, "B": 14, "C": 30, "D": 52, "E": 14})
 
 # ----------------------------------------------------------------- 00_README
 ws = wb.create_sheet("00_README", 0)
 ws["A1"] = "09 · Respons aduan pembayaran AS | CFPB 2024"
 ws["A1"].font = TITLE
 readme = [
-    ("Pertanyaan bisnis", "Di produk, isu dan perusahaan mana respons aduan pembayaran paling sering terlambat, "
-     "dan seberapa sering aduan berakhir dengan ganti rugi uang?"),
-    ("Sumber", "CFPB Consumer Complaint Database, ekstrak 14 Des 2026, lisensi CC0. "
-     "https://www.consumerfinance.gov/data-research/consumer-complaints/"),
-    ("Cakupan", "Amerika Serikat · Date received 1 Jan–31 Des 2024 · Product: Money transfer, virtual currency, "
-     "or money service; Prepaid card"),
-    ("Grain", "Satu baris = satu aduan terbit (Complaint ID). 23.074 baris, 23.074 ID unik."),
-    ("Bukan", "Bukan jumlah nasabah atau tingkat kegagalan produk; tidak ada penyebut nasabah atau transaksi. "
-     "Narasi aduan tidak dipakai. Kode ZIP tidak dipublikasikan."),
-    ("Ganti rugi uang", "Jumlah aduan berstatus Closed with monetary relief. Bukan nilai uang."),
-    ("Terlambat", "Timely response? = No menurut CFPB. Tidak ada informasi jam atau hari keterlambatan."),
+    ("Pertanyaan", "Di produk, isu dan perusahaan mana respons aduan paling sering terlambat?"),
+    ("Sumber", "CFPB Consumer Complaint Database · CC0 · https://www.consumerfinance.gov/data-research/consumer-complaints/"),
+    ("Cakupan", "AS · 1 Jan–31 Des 2024 · Prepaid card; Money transfer, virtual currency, or money service"),
+    ("Grain", "1 baris = 1 aduan (Complaint ID) · 23.074 baris"),
+    ("Ganti rugi uang", "Jumlah aduan, bukan nilai uang"),
 ]
 header(ws, 3, 1, ["Item", "Isi"])
 for i, (k, v) in enumerate(readme, start=4):
@@ -470,12 +589,15 @@ body(ws, 4, 3 + len(readme), 1, 2)
 r = 5 + len(readme)
 ws.cell(r, 1, "Navigasi").font = BOLD
 tabs = [
-    ("01_RAW_DATA", "Nilai asli CFPB tanpa ZIP code. Tidak diubah.", len(raw)),
-    ("02_CLEAN_DATA", "Satu baris per aduan; 9 kolom rumus (bulan, wilayah, flag, hari).", len(clean)),
-    ("03_3NF_MODEL", "10 tabel entitas dengan hitungan aduan berbasis COUNTIF.", sum(model_counts.values())),
-    ("04_FACT_COMPLAINT", "Tabel complaint (FK) dan complaint_tag dari PostgreSQL.", len(fact)),
-    ("05_PIVOT_ANALYSIS", "11 ringkasan COUNTIFS/SUMIFS + pivot perusahaan × produk.", None),
-    ("06_QA_DICTIONARY", "Rekonsiliasi, kamus data, normalisasi, log pembersihan.", None),
+    ("01_RAW_DATA", "Nilai asli CFPB, ditandai warna", len(raw)),
+    ("02_CLEAN_DATA", "Hasil pembersihan + kolom rumus", len(clean)),
+    ("03_CLEANING_LOG", "Before → after per aturan", None),
+    ("04_1NF", "Tags dipecah: satu sel satu nilai", len(links)),
+    ("05_2NF", "Pisah complaint, tag, complaint_tag", None),
+    ("06_3NF", "Tabel referensi tanpa dependensi transitif", sum(model_counts.values())),
+    ("07_FACT_COMPLAINT", "complaint dengan FK", len(fact)),
+    ("08_PIVOT_ANALYSIS", "Ringkasan COUNTIFS/SUMIFS + pivot", None),
+    ("09_QA_DICTIONARY", "Rekonsiliasi dan kamus data", None),
 ]
 header(ws, r + 1, 1, ["Tab", "Isi", "Baris data"])
 for i, (t, d, nrows) in enumerate(tabs, start=r + 2):
@@ -484,8 +606,7 @@ for i, (t, d, nrows) in enumerate(tabs, start=r + 2):
     if nrows is not None:
         ws.cell(i, 3, nrows).number_format = INT
 body(ws, r + 2, r + 1 + len(tabs), 1, 3)
-ws.cell(r + 3 + len(tabs), 1, "Warna: navy = judul, teal = hasil rumus, amber = pengecualian.").font = NOTE
-widths(ws, {"A": 22, "B": 100, "C": 12})
+widths(ws, {"A": 24, "B": 90, "C": 12})
 
 for sheet in wb:
     sheet.sheet_view.showGridLines = False

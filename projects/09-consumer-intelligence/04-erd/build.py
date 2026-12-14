@@ -1,7 +1,7 @@
 """Render the Project 09 ERDs from live PostgreSQL metadata (schema p09).
 
 Outputs: logical / physical / star / lineage as SVG + PNG (Graphviz) and one editable
-model.drawio whose pages reuse the Graphviz layout. Run after `run.py --persist`."""
+model.drawio with a hand-tuned layout (fixed-lane connectors anchored to FK rows). Run after `run.py --persist`."""
 from html import escape
 from pathlib import Path
 import json
@@ -138,52 +138,282 @@ def render(name, src):
     return layout
 
 
-def drawio_page(name, layout, tables, edges, titles=None, scale=1.35):
-    """Rebuild a page as editable draw.io shapes at the Graphviz coordinates."""
-    height = float(layout["bb"].split(",")[3]) * scale
-    page = ET.Element("diagram", name=name, id=name)
-    model = ET.SubElement(page, "mxGraphModel", dx="1400", dy="900", grid="0", page="0", background="#FFFFFF")
-    root = ET.SubElement(model, "root")
-    ET.SubElement(root, "mxCell", id="0")
-    ET.SubElement(root, "mxCell", id="1", parent="0")
-    for obj in layout.get("objects", []):
-        if obj["name"] not in tables:
-            continue
-        x, y = (float(v) for v in obj["pos"].split(","))
-        w, h = float(obj["width"]) * 72, float(obj["height"]) * 72
-        rows = tables[obj["name"]]
-        x, y = x * scale, y * scale
-        cell = ET.SubElement(root, "mxCell", id=obj["name"], value=escape((titles or {}).get(obj["name"], obj["name"])),
-                             parent="1", vertex="1",
-                             style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;"
-                                   "fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;"
-                                   "fontSize=11;collapsible=0;html=1;")
-        ET.SubElement(cell, "mxGeometry", x=f"{x - w / 2:.0f}", y=f"{height - y - h / 2:.0f}",
-                      width=f"{max(w, 160):.0f}", height=f"{24 + 20 * len(rows):.0f}", **{"as": "geometry"})
-        for i, text in enumerate(rows):
-            row = ET.SubElement(root, "mxCell", id=f"{obj['name']}_{i}", value=escape(text), parent=obj["name"],
-                                vertex="1", style="text;align=left;verticalAlign=middle;spacingLeft=6;"
-                                "fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;"
-                                + ("fontStyle=4;" if text.startswith("PK") and "·" not in text else ""))
-            ET.SubElement(row, "mxGeometry", y=f"{24 + 20 * i}", width=f"{max(w, 160):.0f}", height="20",
-                          **{"as": "geometry"})
-    arrows = {"teetee": "ERmandOne", "teeodot": "ERzeroToOne", "crowodot": "ERzeroToMany"}
-    for i, (a, b, attrs) in enumerate(edges):
-        er = attrs.get("arrowhead") in arrows
-        style = ("edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;"
-                 f"startArrow={arrows.get(attrs.get('arrowtail'), 'none')};startFill=0;"
-                 + (f"endArrow={arrows[attrs['arrowhead']]};endFill=0;" if er else "endArrow=block;endFill=1;")
-                 + ("dashed=1;" if attrs.get("style") == "dashed" else ""))
-        e = ET.SubElement(root, "mxCell", id=f"e{i}", value=attrs.get("label", ""), parent="1", edge="1",
-                          source=a, target=b, style=style)
-        ET.SubElement(e, "mxGeometry", relative="1", **{"as": "geometry"})
-    return page
-
-
 def row_text(c, physical):
     keys = "/".join(k for k in ("PK", "FK", "UK") if k in c["keys"])
     tail = f"  {c['type']}{'' if c['null'] else ' NN'}" if physical else (" (O)" if c["null"] else "")
     return f"{keys + '  ' if keys else ''}{c['name']}{tail}"
+
+
+# ------------------------------------------------------------------ draw.io (hand layout)
+CW, ROW, HEAD, GAP = 6.6, 22, 28, 50
+EDGE = ("edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;"
+        "strokeColor=#000000;strokeWidth=1.4;fontFamily=Arial;fontSize=10;fontColor=#000000;"
+        "labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;")
+
+
+def box_width(title, rows):
+    return int(max(170, CW * max(len(r) for r in [title] + rows) + 36))
+
+
+class Page:
+    def __init__(self, name, title):
+        self.page = ET.Element("diagram", name=name, id=name.replace(" ", "_"))
+        model = ET.SubElement(self.page, "mxGraphModel", dx="1400", dy="900", grid="0", page="0",
+                              background="#FFFFFF")
+        self.root = ET.SubElement(model, "root")
+        ET.SubElement(self.root, "mxCell", id="0")
+        ET.SubElement(self.root, "mxCell", id="1", parent="0")
+        self.boxes, self.n = {}, 0
+        t = ET.SubElement(self.root, "mxCell", id="title", value=title, parent="1", vertex="1",
+                          style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=top;")
+        ET.SubElement(t, "mxGeometry", x="40", y="0", width="900", height="30", **{"as": "geometry"})
+
+    def table(self, key, title, rows, x, y, notes=(), underline=()):
+        w = box_width(title, list(rows) + list(notes))
+        h = HEAD + ROW * (len(rows) + len(notes)) + (6 if notes else 0)
+        cell = ET.SubElement(self.root, "mxCell", id=key, value=escape(title), parent="1", vertex="1",
+                             style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=28;"
+                                   "fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontColor=#000000;"
+                                   "fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;")
+        ET.SubElement(cell, "mxGeometry", x=f"{x:.0f}", y=f"{y:.0f}", width=f"{w}", height=f"{h}",
+                      **{"as": "geometry"})
+        for i, text in enumerate(list(rows) + list(notes)):
+            note = i >= len(rows)
+            style = ("text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;"
+                     + ("fontSize=9;fontStyle=2;fontColor=#555555;" if note else "fontSize=11;fontColor=#000000;")
+                     + ("fontStyle=4;" if i in underline else ""))
+            r = ET.SubElement(self.root, "mxCell", id=f"{key}_{i}", value=escape(text), parent=key,
+                              vertex="1", style=style)
+            ET.SubElement(r, "mxGeometry", y=f"{HEAD + ROW * i + (6 if note else 0)}", width=f"{w}",
+                          height=f"{ROW}", **{"as": "geometry"})
+        self.boxes[key] = (x, y, w, h)
+        return w, h
+
+    def text(self, value, x, y, w, h, style=""):
+        self.n += 1
+        t = ET.SubElement(self.root, "mxCell", id=f"t{self.n}", value=value, parent="1", vertex="1",
+                          style="text;html=1;fontFamily=Arial;fontSize=11;align=left;verticalAlign=top;"
+                                "whiteSpace=wrap;" + style)
+        ET.SubElement(t, "mxGeometry", x=f"{x:.0f}", y=f"{y:.0f}", width=f"{w:.0f}", height=f"{h:.0f}",
+                      **{"as": "geometry"})
+
+    def edge(self, a, b, style, points, label="", exit=None, entry=None, label_pos=0):
+        self.n += 1
+        s = EDGE + style
+        if exit:
+            s += f"exitX={exit[0]};exitY={exit[1]:.4f};exitDx=0;exitDy=0;exitPerimeter=0;"
+        if entry:
+            s += f"entryX={entry[0]};entryY={entry[1]:.4f};entryDx=0;entryDy=0;entryPerimeter=0;"
+        e = ET.SubElement(self.root, "mxCell", id=f"e{self.n}", value=label, parent="1", edge="1",
+                          source=a, target=b, style=s)
+        g = ET.SubElement(e, "mxGeometry", x=f"{label_pos}", relative="1", **{"as": "geometry"})
+        if points:
+            arr = ET.SubElement(g, "Array", **{"as": "points"})
+            for px, py in points:
+                ET.SubElement(arr, "mxPoint", x=f"{px:.0f}", y=f"{py:.0f}")
+
+    def row_y(self, key, i):
+        x, y, w, h = self.boxes[key]
+        return y + HEAD + ROW * i + ROW / 2, (HEAD + ROW * i + ROW / 2) / h
+
+
+def crossings(paths):
+    """Count crossings of 3-segment orthogonal paths (yL at left edge, lane x, yR at right edge)."""
+    def segs(L, R, yl, x, yr):
+        return [("h", yl, min(L, x), max(L, x)), ("v", x, min(yl, yr), max(yl, yr)), ("h", yr, min(x, R), max(x, R))]
+    n = 0
+    for i in range(len(paths)):
+        for j in range(i + 1, len(paths)):
+            for a in segs(*paths[i]):
+                for b in segs(*paths[j]):
+                    if a[0] == b[0]:
+                        continue
+                    h, v = (a, b) if a[0] == "h" else (b, a)
+                    if h[2] < v[1] < h[3] and v[2] < h[1] < v[3]:
+                        n += 1
+    return n
+
+
+def route_gap(page, links, L, R):
+    """links: (src, src_side_x, yL, frac_src, dst, yR, frac_dst, style, label). Picks lanes with fewest crossings."""
+    from itertools import permutations
+    k = len(links)
+    lanes = [L + (R - L) * (i + 1) / (k + 1) for i in range(k)]
+    best = None
+    for perm in permutations(range(k)):
+        paths = [(L, R, links[i][2], lanes[perm[i]], links[i][5]) if links[i][1]
+                 else (L, R, links[i][5], lanes[perm[i]], links[i][2]) for i in range(k)]
+        c = crossings(paths)
+        if best is None or c < best[0]:
+            best = (c, perm)
+            if c == 0:
+                break
+    for i, (src, src_left, yl, fs, dst, yr, fd, style, label) in enumerate(links):
+        x = lanes[best[1][i]]
+        if src_left:   # source sits on the left of the gap
+            page.edge(src, dst, style, [(x, yl), (x, yr)], label, (1, fs), (0, fd), -0.75)
+        else:
+            page.edge(src, dst, style, [(x, yl), (x, yr)], label, (0, fs), (1, fd), -0.75)
+
+
+def er_style(fk, cols, pk_cols):
+    nullable = any(c["null"] for c in cols[fk["table"]] if c["name"] in fk["cols"])
+    identifying = set(fk["cols"]) <= set(pk_cols[fk["table"]])
+    return ((f"startArrow={'ERzeroToOne' if nullable else 'ERmandOne'};endArrow=ERzeroToMany;startSize=12;endSize=12;")
+            + ("" if identifying else "dashed=1;dashPattern=6 4;"))
+
+
+def legend_box(page, x, y):
+    rows = ["||   exactly one (FK NOT NULL)", "|o   zero or one (FK nullable)", "o<   zero or many",
+            "solid   identifying (FK in PK)", "dashed   non-identifying", "(O)   optional attribute",
+            "NN   NOT NULL"]
+    page.table("legend", "Notation (IE / Crow's Foot)", rows, x, y)
+
+
+def er_page(name, title, cols, fks, pk_cols, physical, uniques, idx, counts):
+    page = Page(name, title)
+    rows = {t: [row_text(c, physical) for c in cols[t]] for t in TABLES_3NF}
+    notes = {t: ([f"UK ({', '.join(u)})" for u in uniques.get(t, [])] + [f"IX {i}" for i in idx.get(t, [])]
+                 + [f"{counts[t]:,} rows"]) if physical else [] for t in TABLES_3NF}
+    under = {t: {i for i, c in enumerate(cols[t]) if "PK" in c["keys"]} for t in TABLES_3NF}
+    W = {t: box_width(t, rows[t] + notes[t]) for t in TABLES_3NF}
+    H = {t: HEAD + ROW * (len(rows[t]) + len(notes[t])) + (6 if notes[t] else 0) for t in TABLES_3NF}
+    col1 = ["company", "sub_product", "sub_issue", "state", "channel"]
+    right = ["company_response", "public_response"]
+    x0 = 40
+    x1 = x0 + max(W["product"], W["issue"]) + 90
+    xc = x1 + max(W[t] for t in col1) + 300
+    xr = xc + W["complaint"] + 260
+    xr2 = xr + max(W[t] for t in right + ["complaint_tag"]) + 110
+    y = 60
+    pos = {}
+    for t in col1:
+        pos[t] = (x1, y)
+        y += H[t] + GAP
+    bottom_left = y
+    pos["product"] = (x0, pos["sub_product"][1])
+    gap_y = pos["sub_issue"][1] + H["sub_issue"] + GAP / 2
+    pos["issue"] = (x0, gap_y - HEAD - ROW / 2)
+    pos["complaint"] = (xc, 60)
+    y = 60
+    for t in right:
+        pos[t] = (xr, y)
+        y += H[t] + GAP
+    pos["complaint_tag"] = (xr, max(y, 60 + H["complaint"] + GAP))
+    y = pos["complaint_tag"][1] + H["complaint_tag"] + GAP
+    pos["tag"] = (xr2, pos["complaint_tag"][1])
+    for t in TABLES_3NF:
+        page.table(t, t, rows[t], *pos[t], notes[t], under[t])
+    legend_box(page, x0, max(bottom_left, y, 60 + H["complaint"]) + 30)
+
+    def idx_of(t, colname):
+        return [c["name"] for c in cols[t]].index(colname)
+
+    left, rightl = [], []
+    for fk in fks:
+        if fk["table"] not in TABLES_3NF:
+            continue
+        child, parent = fk["table"], fk["ref"]
+        if child == "complaint" and parent == "sub_issue" and len(fk["cols"]) == 1:
+            continue
+        style = er_style(fk, cols, pk_cols)
+        label = VERB.get((parent, child), "") if not physical else ""
+        ys, fs = page.row_y(parent, idx_of(parent, fk["ref_cols"][0]))
+        yd, fd = page.row_y(child, idx_of(child, fk["cols"][0]))
+        if child == "complaint" and parent in col1 + ["issue"]:
+            left.append((parent, True, ys, fs, child, yd, fd, style, label))
+        elif child == "complaint":
+            rightl.append((parent, False, ys, fs, child, yd, fd, style, label))
+        elif child == "complaint_tag" and parent == "complaint":
+            cx = xc + W["complaint"] / 2
+            page.edge(parent, child, style, [(cx, yd)], label, (0.5, 1), (0, fd), 0.5)
+        elif parent == "product":
+            mid = (pos["product"][0] + W["product"] + x1) / 2
+            page.edge(parent, child, style, [(mid, ys), (mid, yd)], label, (1, fs), (0, fd), 0)
+        elif parent == "issue":
+            cx = pos["issue"][0] + W["issue"] / 2
+            page.edge(parent, child, style, [(cx, yd)], label, (0.5, 0), (0, fd), 0)
+        elif parent == "tag":
+            mid = (xr + W["complaint_tag"] + xr2) / 2
+            page.edge(parent, child, style, [(mid, ys), (mid, yd)], label, (0, fs), (1, fd), 0)
+    route_gap(page, left, x1 + max(W[t] for t in col1), xc)
+    route_gap(page, rightl, xc + W["complaint"], xr)
+    return page.page
+
+
+def star_page(cols, fks, pk_cols, counts):
+    page = Page("3 Star schema", "Star schema · fact_complaint (23,074 rows, one row per published complaint)")
+    rows = {t: [row_text(c, True) for c in cols[t]] for t in STAR}
+    notes = {t: [f"{counts[t]:,} rows"] for t in STAR}
+    W = {t: box_width(t, rows[t] + notes[t]) for t in STAR}
+    H = {t: HEAD + ROW * (len(rows[t]) + 1) + 6 for t in STAR}
+    left = ["dim_date", "dim_product", "dim_issue", "dim_company"]
+    right = ["dim_geography", "dim_channel", "dim_response"]
+    x1 = 40
+    xc = x1 + max(W[t] for t in left) + 260
+    xr = xc + W["fact_complaint"] + 260
+    pos, y = {}, 60
+    for t in left:
+        pos[t] = (x1, y)
+        y += H[t] + GAP
+    yl = y
+    y = 60
+    for t in right:
+        pos[t] = (xr, y)
+        y += H[t] + GAP
+    pos["fact_complaint"] = (xc, 60)
+    for t in STAR:
+        page.table(t, t, rows[t], *pos[t], notes[t], {i for i, c in enumerate(cols[t]) if "PK" in c["keys"]})
+    fy = 60 + H["fact_complaint"] + 30
+    page.text("<b>Grain</b>: one published complaint (complaint_id)<br><b>Measures</b>: complaint_count, late_flag, "
+              "monetary_relief_flag, any_relief_flag, days_to_company<br><b>Tag flags</b>: older_american_flag, "
+              "servicemember_flag", xc, fy, W["fact_complaint"] + 40, 80,
+              "strokeColor=#000000;dashed=1;spacing=8;")
+    links_l, links_r = [], []
+    names = [c["name"] for c in cols["fact_complaint"]]
+    for fk in fks:
+        if fk["table"] != "fact_complaint":
+            continue
+        ys, fs = page.row_y(fk["ref"], 0)
+        yd, fd = page.row_y("fact_complaint", names.index(fk["cols"][0]))
+        item = (fk["ref"], fk["ref"] in left, ys, fs, "fact_complaint", yd, fd, er_style(fk, cols, pk_cols), "")
+        (links_l if fk["ref"] in left else links_r).append(item)
+    route_gap(page, links_l, x1 + max(W[t] for t in left), xc)
+    route_gap(page, links_r, xc + W["fact_complaint"], xr)
+    return page.page
+
+
+def lineage_page(steps, lanes):
+    page = Page("4 Data lineage", "Data lineage · source to decision")
+    info = {k: (t.replace(chr(10), " "), d) for k, t, d in steps}
+    bw = {k: int(max(200, CW * max(len(t), len(d)) + 40)) for k, (t, d) in info.items()}
+    x, top, BH = 40, 70, 56
+    where = {}
+    for i, (lane, keys) in enumerate(lanes.items()):
+        lw = max(bw[k] for k in keys) + 50
+        lh = 44 + len(keys) * (BH + 40) + 10
+        c = ET.SubElement(page.root, "mxCell", id=f"lane{i}", value=escape(lane), parent="1", vertex="1",
+                          style="swimlane;html=1;startSize=30;fontStyle=1;fontFamily=Arial;fontSize=12;"
+                                "fillColor=#F2F2F2;strokeColor=#000000;dashed=1;collapsible=0;")
+        ET.SubElement(c, "mxGeometry", x=f"{x}", y=f"{top}", width=f"{lw}", height=f"{lh}", **{"as": "geometry"})
+        for j, k in enumerate(keys):
+            t, d = info[k]
+            bx, by = x + (lw - bw[k]) / 2, top + 44 + j * (BH + 40)
+            cell = ET.SubElement(page.root, "mxCell", id=k, value=f"<b>{escape(t)}</b><br><font style=\"font-size:10px\">{escape(d)}</font>",
+                                 parent="1", vertex="1",
+                                 style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;"
+                                       "strokeColor=#000000;strokeWidth=1.4;fillColor=#FFFFFF;")
+            ET.SubElement(cell, "mxGeometry", x=f"{bx:.0f}", y=f"{by:.0f}", width=f"{bw[k]}", height=f"{BH}",
+                          **{"as": "geometry"})
+            where[k] = (i, bx, by)
+        x += lw + 90
+    order = [k for k, _, _ in steps]
+    for a, b in zip(order, order[1:]):
+        if where[a][0] == where[b][0]:
+            page.edge(a, b, "endArrow=block;endFill=1;", [], "", (0.5, 1), (0.5, 0))
+        else:
+            page.edge(a, b, "endArrow=block;endFill=1;", [], "", (1, 0.5), (0, 0.5))
+    return page.page
 
 
 def main():
@@ -197,13 +427,15 @@ def main():
     edges = [(f["ref"], f["table"], edge_attrs(f, cols, pk_cols, True)) for f in rel
              if not (f["table"] == "complaint" and f["ref"] == "sub_issue" and len(f["cols"]) == 1)]
     lay = render("logical", dot_source("Logical ERD · CFPB payment complaints 2024 (3NF)", nodes, edges))
-    pages.append(drawio_page("1 Logical ERD", lay, {t: [row_text(c, False) for c in cols[t]] for t in TABLES_3NF}, edges))
+    pages.append(er_page("1 Logical ERD", "Logical ERD · CFPB payment complaints 2024 (3NF)", cols, fks, pk_cols,
+                         False, uniques, idx, counts))
 
     nodes = [(t, label(t, cols[t], True, uniques.get(t, []), idx.get(t, []), f"{counts[t]:,} rows"))
              for t in TABLES_3NF] + [legend()]
     edges = [(f["ref"], f["table"], edge_attrs(f, cols, pk_cols, False)) for f in rel]
     lay = render("physical", dot_source("Physical ERD · PostgreSQL 14 schema p09", nodes, edges))
-    pages.append(drawio_page("2 Physical ERD", lay, {t: [row_text(c, True) for c in cols[t]] for t in TABLES_3NF}, edges))
+    pages.append(er_page("2 Physical ERD", "Physical ERD · PostgreSQL 14 schema p09", cols, fks, pk_cols,
+                         True, uniques, idx, counts))
 
     star_rel = [f for f in fks if f["table"] == "fact_complaint"]
     measures = "GRAIN: one published complaint (complaint_id)|MEASURES: complaint_count, late_flag,|monetary_relief_flag, any_relief_flag, days_to_company|TAG FLAGS: older_american_flag, servicemember_flag|23,074 rows"
@@ -212,7 +444,7 @@ def main():
     edges = [(f["ref"], f["table"], edge_attrs(f, cols, pk_cols, False)) for f in star_rel]
     lay = render("star", dot_source("Star schema · fact_complaint (23,074 rows)", nodes, edges,
                                     graph_extra=", splines=spline, layout=neato, overlap=false, sep=\"+30\""))
-    pages.append(drawio_page("3 Star schema", lay, {t: [row_text(c, True) for c in cols[t]] for t in STAR}, edges))
+    pages.append(star_page(cols, fks, pk_cols, counts))
 
     steps = [("src", "CFPB Consumer\nComplaint Database", "public API · CC0"),
              ("raw", "Raw extract", "23,074 rows × 15 · SHA-256 · private"),
@@ -222,7 +454,7 @@ def main():
              ("nf", "3NF model (12 tables)", "PK · FK · UK · CHECK · lossless"),
              ("star", "Star schema", "fact_complaint + 7 dimensions"),
              ("mart", "reporting_mart view", "1 row per complaint · 20 columns"),
-             ("sheet", "Google Sheets", "02_CLEAN_DATA = mart · 7 tabs · 15 QA checks"),
+             ("sheet", "Google Sheets", "02_CLEAN_DATA = mart · 10 tabs · 15 QA checks"),
              ("looker", "Looker Studio", "reads 02_CLEAN_DATA · 4 pages"),
              ("ins", "Management insights", "late-response concentration")]
     lanes = {"Source": ["src", "raw"], "Python (run.py)": ["pub", "clean"],
@@ -243,8 +475,7 @@ def main():
     src += [f'"{a}" -> "{b}";' for a, b, _ in edges]
     src.append("}")
     lay = render("lineage", "\n".join(src))
-    pages.append(drawio_page("4 Data lineage", lay, {k: [d] for k, t, d in steps}, edges,
-                             {k: t.replace(chr(10), " ") for k, t, d in steps}, scale=1.6))
+    pages.append(lineage_page(steps, lanes))
 
     mxfile = ET.Element("mxfile", host="build.py")
     mxfile.extend(pages)
