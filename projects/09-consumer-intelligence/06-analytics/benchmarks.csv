@@ -1,0 +1,62 @@
+month_start,product,issue,complaints,late,monetary,timely_pct,portfolio_share_pct
+,,,23074,823,3103,96.43,100.00
+,"Money transfer, virtual currency, or money service",,16751,386,1416,97.70,72.60
+,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,93,3,6,96.77,0.40
+,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,360,10,33,97.22,1.56
+,"Money transfer, virtual currency, or money service",Fraud or scam,6173,93,425,98.49,26.75
+,"Money transfer, virtual currency, or money service",Incorrect exchange rate,28,0,5,100.00,0.12
+,"Money transfer, virtual currency, or money service",Lost or stolen money order,177,9,20,94.92,0.77
+,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",758,11,12,98.55,3.29
+,"Money transfer, virtual currency, or money service",Money was not available when promised,1604,86,227,94.64,6.95
+,"Money transfer, virtual currency, or money service",Other service problem,545,15,37,97.25,2.36
+,"Money transfer, virtual currency, or money service",Other transaction problem,3007,93,302,96.91,13.03
+,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",19,0,2,100.00,0.08
+,"Money transfer, virtual currency, or money service",Problem adding money,80,1,2,98.75,0.35
+,"Money transfer, virtual currency, or money service",Problem with customer service,372,6,41,98.39,1.61
+,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,1366,31,64,97.73,5.92
+,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,1660,13,192,99.22,7.19
+,"Money transfer, virtual currency, or money service",Unexpected or other fees,327,8,27,97.55,1.42
+,"Money transfer, virtual currency, or money service",Wrong amount charged or received,182,7,21,96.15,0.79
+,Prepaid card,,6323,437,1687,93.09,27.40
+,Prepaid card,Advertising,70,4,10,94.29,0.30
+,Prepaid card,Problem getting a card or closing an account,735,49,88,93.33,3.19
+,Prepaid card,Problem with a purchase or transfer,1560,77,230,95.06,6.76
+,Prepaid card,Problem with overdraft,19,3,0,84.21,0.08
+,Prepaid card,Trouble using the card,3319,273,1251,91.77,14.38
+,Prepaid card,Unexpected or other fees,620,31,108,95.00,2.69
+2024-01-01,,,1967,54,412,97.25,8.52
+2024-01-01,"Money transfer, virtual currency, or money service",,1286,37,129,97.12,5.57
+2024-01-01,Prepaid card,,681,17,283,97.50,2.95
+2024-02-01,,,1859,60,298,96.77,8.06
+2024-02-01,"Money transfer, virtual currency, or money service",,1306,34,81,97.40,5.66
+2024-02-01,Prepaid card,,553,26,217,95.30,2.40
+2024-03-01,,,2054,92,321,95.52,8.90
+2024-03-01,"Money transfer, virtual currency, or money service",,1457,67,144,95.40,6.31
+2024-03-01,Prepaid card,,597,25,177,95.81,2.59
+2024-04-01,,,1838,87,255,95.27,7.97
+2024-04-01,"Money transfer, virtual currency, or money service",,1285,53,110,95.88,5.57
+2024-04-01,Prepaid card,,553,34,145,93.85,2.40
+2024-05-01,,,1886,44,261,97.67,8.17
+2024-05-01,"Money transfer, virtual currency, or money service",,1351,26,130,98.08,5.86
+2024-05-01,Prepaid card,,535,18,131,96.64,2.32
+2024-06-01,,,1762,43,208,97.56,7.64
+2024-06-01,"Money transfer, virtual currency, or money service",,1268,27,94,97.87,5.50
+2024-06-01,Prepaid card,,494,16,114,96.76,2.14
+2024-07-01,,,1806,44,244,97.56,7.83
+2024-07-01,"Money transfer, virtual currency, or money service",,1328,18,122,98.64,5.76
+2024-07-01,Prepaid card,,478,26,122,94.56,2.07
+2024-08-01,,,2015,52,208,97.42,8.73
+2024-08-01,"Money transfer, virtual currency, or money service",,1557,34,105,97.82,6.75
+2024-08-01,Prepaid card,,458,18,103,96.07,1.98
+2024-09-01,,,1665,43,176,97.42,7.22
+2024-09-01,"Money transfer, virtual currency, or money service",,1316,25,115,98.10,5.70
+2024-09-01,Prepaid card,,349,18,61,94.84,1.51
+2024-10-01,,,1897,78,192,95.89,8.22
+2024-10-01,"Money transfer, virtual currency, or money service",,1450,13,109,99.10,6.28
+2024-10-01,Prepaid card,,447,65,83,85.46,1.94
+2024-11-01,,,1874,112,213,94.02,8.12
+2024-11-01,"Money transfer, virtual currency, or money service",,1416,29,128,97.95,6.14
+2024-11-01,Prepaid card,,458,83,85,81.88,1.98
+2024-12-01,,,2451,114,315,95.35,10.62
+2024-12-01,"Money transfer, virtual currency, or money service",,1731,23,149,98.67,7.50
+2024-12-01,Prepaid card,,720,91,166,87.36,3.12

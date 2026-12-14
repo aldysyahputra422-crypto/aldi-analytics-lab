@@ -1,0 +1,261 @@
+month_start,product,issue,complaints,late,monetary,timely
+2024-01-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,7,0,0,7
+2024-01-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,30,2,2,28
+2024-01-01,"Money transfer, virtual currency, or money service",Fraud or scam,488,7,40,481
+2024-01-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,1,0,0,1
+2024-01-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,14,0,1,14
+2024-01-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",80,2,1,78
+2024-01-01,"Money transfer, virtual currency, or money service",Money was not available when promised,117,6,18,111
+2024-01-01,"Money transfer, virtual currency, or money service",Other service problem,38,2,2,36
+2024-01-01,"Money transfer, virtual currency, or money service",Other transaction problem,226,10,33,216
+2024-01-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",2,0,0,2
+2024-01-01,"Money transfer, virtual currency, or money service",Problem adding money,5,0,0,5
+2024-01-01,"Money transfer, virtual currency, or money service",Problem with customer service,27,0,0,27
+2024-01-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,93,5,9,88
+2024-01-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,117,3,20,114
+2024-01-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,27,0,2,27
+2024-01-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,14,0,1,14
+2024-01-01,Prepaid card,Advertising,3,0,1,3
+2024-01-01,Prepaid card,Problem getting a card or closing an account,62,1,9,61
+2024-01-01,Prepaid card,Problem with a purchase or transfer,150,2,30,148
+2024-01-01,Prepaid card,Problem with overdraft,1,0,0,1
+2024-01-01,Prepaid card,Trouble using the card,417,13,230,404
+2024-01-01,Prepaid card,Unexpected or other fees,48,1,13,47
+2024-02-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,9,1,1,8
+2024-02-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,28,1,0,27
+2024-02-01,"Money transfer, virtual currency, or money service",Fraud or scam,524,10,27,514
+2024-02-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,3,0,0,3
+2024-02-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,11,0,2,11
+2024-02-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",69,0,3,69
+2024-02-01,"Money transfer, virtual currency, or money service",Money was not available when promised,97,10,9,87
+2024-02-01,"Money transfer, virtual currency, or money service",Other service problem,38,1,2,37
+2024-02-01,"Money transfer, virtual currency, or money service",Other transaction problem,227,5,19,222
+2024-02-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",3,0,0,3
+2024-02-01,"Money transfer, virtual currency, or money service",Problem with customer service,21,0,0,21
+2024-02-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,114,5,4,109
+2024-02-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,123,0,11,123
+2024-02-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,27,0,2,27
+2024-02-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,12,1,1,11
+2024-02-01,Prepaid card,Advertising,7,1,2,6
+2024-02-01,Prepaid card,Problem getting a card or closing an account,59,4,12,55
+2024-02-01,Prepaid card,Problem with a purchase or transfer,134,3,31,131
+2024-02-01,Prepaid card,Problem with overdraft,2,0,0,2
+2024-02-01,Prepaid card,Trouble using the card,310,16,160,294
+2024-02-01,Prepaid card,Unexpected or other fees,41,2,12,39
+2024-03-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,9,0,1,9
+2024-03-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,28,0,2,28
+2024-03-01,"Money transfer, virtual currency, or money service",Fraud or scam,472,12,36,460
+2024-03-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,3,0,0,3
+2024-03-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,11,2,2,9
+2024-03-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",49,1,2,48
+2024-03-01,"Money transfer, virtual currency, or money service",Money was not available when promised,189,14,41,175
+2024-03-01,"Money transfer, virtual currency, or money service",Other service problem,45,2,3,43
+2024-03-01,"Money transfer, virtual currency, or money service",Other transaction problem,276,20,26,256
+2024-03-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-03-01,"Money transfer, virtual currency, or money service",Problem adding money,4,1,0,3
+2024-03-01,"Money transfer, virtual currency, or money service",Problem with customer service,35,2,4,33
+2024-03-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,125,9,1,116
+2024-03-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,164,1,18,163
+2024-03-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,32,2,3,30
+2024-03-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,14,1,5,13
+2024-03-01,Prepaid card,Advertising,9,0,1,9
+2024-03-01,Prepaid card,Problem getting a card or closing an account,47,2,8,45
+2024-03-01,Prepaid card,Problem with a purchase or transfer,151,6,18,145
+2024-03-01,Prepaid card,Problem with overdraft,1,0,0,1
+2024-03-01,Prepaid card,Trouble using the card,327,15,143,312
+2024-03-01,Prepaid card,Unexpected or other fees,62,2,7,60
+2024-04-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,4,0,0,4
+2024-04-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,23,2,3,21
+2024-04-01,"Money transfer, virtual currency, or money service",Fraud or scam,447,6,36,441
+2024-04-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,1,2
+2024-04-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,20,7,0,13
+2024-04-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",60,1,0,59
+2024-04-01,"Money transfer, virtual currency, or money service",Money was not available when promised,134,14,17,120
+2024-04-01,"Money transfer, virtual currency, or money service",Other service problem,48,1,5,47
+2024-04-01,"Money transfer, virtual currency, or money service",Other transaction problem,272,15,27,257
+2024-04-01,"Money transfer, virtual currency, or money service",Problem adding money,6,0,0,6
+2024-04-01,"Money transfer, virtual currency, or money service",Problem with customer service,24,1,3,23
+2024-04-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,96,2,2,94
+2024-04-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,111,1,15,110
+2024-04-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,30,3,1,27
+2024-04-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,8,0,0,8
+2024-04-01,Prepaid card,Advertising,6,1,0,5
+2024-04-01,Prepaid card,Problem getting a card or closing an account,57,2,6,55
+2024-04-01,Prepaid card,Problem with a purchase or transfer,152,9,30,143
+2024-04-01,Prepaid card,Problem with overdraft,2,0,0,2
+2024-04-01,Prepaid card,Trouble using the card,284,22,97,262
+2024-04-01,Prepaid card,Unexpected or other fees,52,0,12,52
+2024-05-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,5,0,0,5
+2024-05-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,33,2,5,31
+2024-05-01,"Money transfer, virtual currency, or money service",Fraud or scam,498,7,40,491
+2024-05-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,5,0,1,5
+2024-05-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,24,0,3,24
+2024-05-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",65,0,0,65
+2024-05-01,"Money transfer, virtual currency, or money service",Money was not available when promised,141,5,24,136
+2024-05-01,"Money transfer, virtual currency, or money service",Other service problem,41,1,2,40
+2024-05-01,"Money transfer, virtual currency, or money service",Other transaction problem,228,7,22,221
+2024-05-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-05-01,"Money transfer, virtual currency, or money service",Problem adding money,11,0,1,11
+2024-05-01,"Money transfer, virtual currency, or money service",Problem with customer service,28,2,6,26
+2024-05-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,103,0,7,103
+2024-05-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,128,1,16,127
+2024-05-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,23,0,1,23
+2024-05-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,17,1,2,16
+2024-05-01,Prepaid card,Advertising,3,0,1,3
+2024-05-01,Prepaid card,Problem getting a card or closing an account,78,1,9,77
+2024-05-01,Prepaid card,Problem with a purchase or transfer,150,3,21,147
+2024-05-01,Prepaid card,Problem with overdraft,2,0,0,2
+2024-05-01,Prepaid card,Trouble using the card,252,12,93,240
+2024-05-01,Prepaid card,Unexpected or other fees,50,2,7,48
+2024-06-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,4,0,1,4
+2024-06-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,16,0,1,16
+2024-06-01,"Money transfer, virtual currency, or money service",Fraud or scam,500,13,31,487
+2024-06-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,0,2
+2024-06-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,9,0,1,9
+2024-06-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",40,1,0,39
+2024-06-01,"Money transfer, virtual currency, or money service",Money was not available when promised,121,2,14,119
+2024-06-01,"Money transfer, virtual currency, or money service",Other service problem,46,2,5,44
+2024-06-01,"Money transfer, virtual currency, or money service",Other transaction problem,218,5,20,213
+2024-06-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-06-01,"Money transfer, virtual currency, or money service",Problem adding money,6,0,0,6
+2024-06-01,"Money transfer, virtual currency, or money service",Problem with customer service,39,0,3,39
+2024-06-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,98,1,4,97
+2024-06-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,129,1,14,128
+2024-06-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,27,2,0,25
+2024-06-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,12,0,0,12
+2024-06-01,Prepaid card,Advertising,9,1,3,8
+2024-06-01,Prepaid card,Problem getting a card or closing an account,57,1,11,56
+2024-06-01,Prepaid card,Problem with a purchase or transfer,153,2,19,151
+2024-06-01,Prepaid card,Problem with overdraft,4,2,0,2
+2024-06-01,Prepaid card,Trouble using the card,219,6,71,213
+2024-06-01,Prepaid card,Unexpected or other fees,52,4,10,48
+2024-07-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,5,0,0,5
+2024-07-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,29,0,2,29
+2024-07-01,"Money transfer, virtual currency, or money service",Fraud or scam,512,7,36,505
+2024-07-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,0,2
+2024-07-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,11,0,2,11
+2024-07-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",56,0,1,56
+2024-07-01,"Money transfer, virtual currency, or money service",Money was not available when promised,120,2,20,118
+2024-07-01,"Money transfer, virtual currency, or money service",Other service problem,36,1,0,35
+2024-07-01,"Money transfer, virtual currency, or money service",Other transaction problem,236,7,27,229
+2024-07-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",4,0,1,4
+2024-07-01,"Money transfer, virtual currency, or money service",Problem adding money,5,0,0,5
+2024-07-01,"Money transfer, virtual currency, or money service",Problem with customer service,18,0,1,18
+2024-07-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,108,1,7,107
+2024-07-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,143,0,21,143
+2024-07-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,27,0,3,27
+2024-07-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,16,0,1,16
+2024-07-01,Prepaid card,Advertising,7,0,2,7
+2024-07-01,Prepaid card,Problem getting a card or closing an account,66,4,6,62
+2024-07-01,Prepaid card,Problem with a purchase or transfer,139,10,21,129
+2024-07-01,Prepaid card,Problem with overdraft,2,1,0,1
+2024-07-01,Prepaid card,Trouble using the card,222,7,87,215
+2024-07-01,Prepaid card,Unexpected or other fees,42,4,6,38
+2024-08-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,8,2,1,6
+2024-08-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,44,1,2,43
+2024-08-01,"Money transfer, virtual currency, or money service",Fraud or scam,630,11,28,619
+2024-08-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,1,2
+2024-08-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,16,0,1,16
+2024-08-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",69,0,0,69
+2024-08-01,"Money transfer, virtual currency, or money service",Money was not available when promised,111,4,12,107
+2024-08-01,"Money transfer, virtual currency, or money service",Other service problem,25,1,2,24
+2024-08-01,"Money transfer, virtual currency, or money service",Other transaction problem,250,8,26,242
+2024-08-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-08-01,"Money transfer, virtual currency, or money service",Problem adding money,14,0,0,14
+2024-08-01,"Money transfer, virtual currency, or money service",Problem with customer service,37,1,4,36
+2024-08-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,135,1,9,134
+2024-08-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,163,2,15,161
+2024-08-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,31,1,2,30
+2024-08-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,21,2,2,19
+2024-08-01,Prepaid card,Advertising,5,1,0,4
+2024-08-01,Prepaid card,Problem getting a card or closing an account,61,4,9,57
+2024-08-01,Prepaid card,Problem with a purchase or transfer,109,2,15,107
+2024-08-01,Prepaid card,Trouble using the card,216,9,65,207
+2024-08-01,Prepaid card,Unexpected or other fees,67,2,14,65
+2024-09-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,8,0,0,8
+2024-09-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,27,0,3,27
+2024-09-01,"Money transfer, virtual currency, or money service",Fraud or scam,462,4,32,458
+2024-09-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,1,2
+2024-09-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,15,0,0,15
+2024-09-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",79,1,2,78
+2024-09-01,"Money transfer, virtual currency, or money service",Money was not available when promised,146,13,25,133
+2024-09-01,"Money transfer, virtual currency, or money service",Other service problem,44,0,3,44
+2024-09-01,"Money transfer, virtual currency, or money service",Other transaction problem,221,4,17,217
+2024-09-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-09-01,"Money transfer, virtual currency, or money service",Problem adding money,3,0,0,3
+2024-09-01,"Money transfer, virtual currency, or money service",Problem with customer service,31,0,5,31
+2024-09-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,117,1,4,116
+2024-09-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,120,2,14,118
+2024-09-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,26,0,8,26
+2024-09-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,14,0,1,14
+2024-09-01,Prepaid card,Advertising,9,0,0,9
+2024-09-01,Prepaid card,Problem getting a card or closing an account,43,2,5,41
+2024-09-01,Prepaid card,Problem with a purchase or transfer,91,3,7,88
+2024-09-01,Prepaid card,Trouble using the card,175,12,46,163
+2024-09-01,Prepaid card,Unexpected or other fees,31,1,3,30
+2024-10-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,5,0,0,5
+2024-10-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,39,1,5,38
+2024-10-01,"Money transfer, virtual currency, or money service",Fraud or scam,545,1,27,544
+2024-10-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,1,0,0,1
+2024-10-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,20,0,5,20
+2024-10-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",60,2,1,58
+2024-10-01,"Money transfer, virtual currency, or money service",Money was not available when promised,119,3,18,116
+2024-10-01,"Money transfer, virtual currency, or money service",Other service problem,48,1,1,47
+2024-10-01,"Money transfer, virtual currency, or money service",Other transaction problem,266,1,24,265
+2024-10-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-10-01,"Money transfer, virtual currency, or money service",Problem adding money,11,0,0,11
+2024-10-01,"Money transfer, virtual currency, or money service",Problem with customer service,32,0,6,32
+2024-10-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,108,2,7,106
+2024-10-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,155,0,14,155
+2024-10-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,23,0,0,23
+2024-10-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,17,2,1,15
+2024-10-01,Prepaid card,Advertising,1,0,0,1
+2024-10-01,Prepaid card,Problem getting a card or closing an account,70,12,4,58
+2024-10-01,Prepaid card,Problem with a purchase or transfer,119,8,16,111
+2024-10-01,Prepaid card,Problem with overdraft,2,0,0,2
+2024-10-01,Prepaid card,Trouble using the card,198,40,54,158
+2024-10-01,Prepaid card,Unexpected or other fees,57,5,9,52
+2024-11-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,8,0,1,8
+2024-11-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,29,1,1,28
+2024-11-01,"Money transfer, virtual currency, or money service",Fraud or scam,477,12,32,465
+2024-11-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,3,0,1,3
+2024-11-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,12,0,2,12
+2024-11-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",63,1,1,62
+2024-11-01,"Money transfer, virtual currency, or money service",Money was not available when promised,136,5,16,131
+2024-11-01,"Money transfer, virtual currency, or money service",Other service problem,59,1,6,58
+2024-11-01,"Money transfer, virtual currency, or money service",Other transaction problem,279,6,35,273
+2024-11-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",3,0,1,3
+2024-11-01,"Money transfer, virtual currency, or money service",Problem adding money,5,0,0,5
+2024-11-01,"Money transfer, virtual currency, or money service",Problem with customer service,43,0,5,43
+2024-11-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,123,2,6,121
+2024-11-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,135,1,14,134
+2024-11-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,25,0,4,25
+2024-11-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,16,0,3,16
+2024-11-01,Prepaid card,Advertising,4,0,0,4
+2024-11-01,Prepaid card,Problem getting a card or closing an account,52,8,1,44
+2024-11-01,Prepaid card,Problem with a purchase or transfer,92,13,8,79
+2024-11-01,Prepaid card,Problem with overdraft,1,0,0,1
+2024-11-01,Prepaid card,Trouble using the card,252,59,70,193
+2024-11-01,Prepaid card,Unexpected or other fees,57,3,6,54
+2024-12-01,"Money transfer, virtual currency, or money service",Confusing or misleading advertising or marketing,21,0,1,21
+2024-12-01,"Money transfer, virtual currency, or money service",Confusing or missing disclosures,34,0,7,34
+2024-12-01,"Money transfer, virtual currency, or money service",Fraud or scam,618,3,60,615
+2024-12-01,"Money transfer, virtual currency, or money service",Incorrect exchange rate,2,0,0,2
+2024-12-01,"Money transfer, virtual currency, or money service",Lost or stolen money order,14,0,1,14
+2024-12-01,"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",68,2,1,66
+2024-12-01,"Money transfer, virtual currency, or money service",Money was not available when promised,173,8,13,165
+2024-12-01,"Money transfer, virtual currency, or money service",Other service problem,77,2,6,75
+2024-12-01,"Money transfer, virtual currency, or money service",Other transaction problem,308,5,26,303
+2024-12-01,"Money transfer, virtual currency, or money service","Overdraft, savings, or rewards features",1,0,0,1
+2024-12-01,"Money transfer, virtual currency, or money service",Problem adding money,10,0,1,10
+2024-12-01,"Money transfer, virtual currency, or money service",Problem with customer service,37,0,4,37
+2024-12-01,"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,146,2,4,144
+2024-12-01,"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,172,1,20,171
+2024-12-01,"Money transfer, virtual currency, or money service",Unexpected or other fees,29,0,1,29
+2024-12-01,"Money transfer, virtual currency, or money service",Wrong amount charged or received,21,0,4,21
+2024-12-01,Prepaid card,Advertising,7,0,0,7
+2024-12-01,Prepaid card,Problem getting a card or closing an account,83,8,8,75
+2024-12-01,Prepaid card,Problem with a purchase or transfer,120,16,14,104
+2024-12-01,Prepaid card,Problem with overdraft,2,0,0,2
+2024-12-01,Prepaid card,Trouble using the card,447,62,135,385
+2024-12-01,Prepaid card,Unexpected or other fees,61,5,9,56

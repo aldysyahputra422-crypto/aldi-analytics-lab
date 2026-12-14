@@ -7,5 +7,5 @@ id,directory,status,research,owner
 06,projects/06-warehouse-distribution,PROJECT_SPEC_LOCKED,Supply,P06 · Supervisor picking
 07,projects/07-port-operations,PROJECT_SPEC_LOCKED,Maritime,P07 · Perencana jaringan
 08,projects/08-ecommerce-fulfillment,PROJECT_SPEC_LOCKED,Commerce,P08 · Operasi marketplace
-09,projects/09-consumer-intelligence,PROJECT_SPEC_LOCKED,Consumer,P09 · Kepala layanan
+09,projects/09-consumer-intelligence,BLOCKED,Consumer,P09 · Kepala layanan
 10,projects/10-customer-retention,PROJECT_SPEC_LOCKED,Commerce,P10 · CRM
