@@ -5,7 +5,16 @@
 # (DRAWIO=/path/to/drawio; headless runs also need xvfb-run); otherwise Graphviz renders are kept.
 set -eu
 cd "$(dirname "$0")"
-../../../.venv/bin/python build.py
+if [ -z "${PYTHON:-}" ]; then
+  if [ -x ../../../.venv/bin/python ]; then
+    PYTHON=../../../.venv/bin/python
+  elif command -v python3 >/dev/null 2>&1; then
+    PYTHON=$(command -v python3)
+  else
+    PYTHON=$(command -v python)
+  fi
+fi
+"$PYTHON" build.py
 DRAWIO=${DRAWIO:-$(command -v drawio || true)}
 if [ -n "$DRAWIO" ]; then
   RUN=""
