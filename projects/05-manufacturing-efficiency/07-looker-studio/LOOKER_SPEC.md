@@ -38,7 +38,10 @@ Catatan editor Looker Studio berbahasa Indonesia: pilih nama field dari daftar f
 | `Tingkat Gagal` | `SUM(fail_flag) / SUM(test_count)` | Percent (`0,00%`) |
 | `Tingkat Lolos` | `SUM(pass_flag) / SUM(test_count)` | Percent (`0,00%`) |
 | `Status Basis Minggu` | `CASE WHEN low_base_flag = 1 THEN "Basis <30" WHEN partial_week_flag = 1 THEN "Parsial (n>=30)" ELSE "Penuh (n>=30)" END` | Text |
-| `UCL 3-Sigma Mingguan` | `0.066369 + 3 * SQRT(0.066369 * (1 - 0.066369) / SUM(test_count))` | Percent (`0,00%`) |
+| `Status Basis Terfilter` | `CASE WHEN SUM(test_count) < 30 THEN "Basis terfilter <30" ELSE "Basis terfilter memadai (n>=30)" END` | Text |
+| `UCL 3-Sigma Mingguan` | `CASE WHEN SUM(test_count) >= 30 THEN 0.066369 + 3 * SQRT(0.066369 * (1 - 0.066369) / SUM(test_count)) ELSE NULL END` | Percent (`0,00%`) |
+
+Catatan filter lintas dimensi: `Status Basis Minggu` adalah atribut minggu penuh tanpa filter shift (`low_base_flag` dihitung pada seluruh shift). Saat pengguna memilih satu `Shift` (mis. `Sore (16-23)`), jumlah uji terfilter pada suatu minggu bisa turun di bawah 30 (mis. W33 hanya 12 uji). Karena itu, `UCL 3-Sigma Mingguan` mengembalikan `NULL` bila `SUM(test_count) < 30` dan `Status Basis Terfilter` wajib ditampilkan sebagai kolom/tooltip agar irisan di bawah 30 uji tidak pernah dianggap pemicu audit.
 
 ## 2. Tata letak halaman tunggal (`1600 × 1000 px`)
 
