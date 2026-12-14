@@ -1,0 +1,87 @@
+[
+  [
+    "problem",
+    "In 2017, 45,101 Brazilian e-commerce orders crossed 27 states, and 2,453 arrived past the promised date.",
+    "Pada 2017, 45.101 pesanan e-commerce Brasil melintasi 27 negara bagian, dan 2.453 tiba melewati tanggal estimasi."
+  ],
+  [
+    "problem",
+    "An overall 94.35 percent on-time rate looks healthy, yet hides where fulfillment actually fails.",
+    "Ketepatan kirim 94,35 persen tampak sehat, tetapi menyembunyikan di mana pemenuhan benar-benar terganggu."
+  ],
+  [
+    "solution",
+    "This project answers one question: which periods and states need a late-delivery review first?",
+    "Proyek ini menjawab satu pertanyaan: periode dan wilayah mana perlu tinjauan kiriman terlambat lebih dulu?"
+  ],
+  [
+    "solution",
+    "We built a reproducible pipeline from Olist data into PostgreSQL, a ten-tab workbook, an ERD, and a one-page dashboard.",
+    "Kami membangun pipeline dari data Olist ke PostgreSQL, workbook sepuluh tab, ERD, dan dasbor satu halaman."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, raw data flags real issues: yellow for missing dates, orange for timestamp conflicts, blue for midnight estimates.",
+    "Di Google Sheets, data mentah menandai masalah nyata: kuning untuk tanggal kosong, oranye untuk konflik timestamp, biru untuk estimasi tengah malam."
+  ],
+  [
+    "sheets",
+    "The cleaning log tracks every before-and-after change with real order IDs, including two delivered orders without a delivery date.",
+    "Log pembersihan mencatat setiap perubahan sebelum-sesudah dengan ID pesanan asli, termasuk dua pesanan delivered tanpa tanggal terima."
+  ],
+  [
+    "sheets",
+    "We normalize step by step from 1NF to 3NF, separating 43,713 customer accounts, 27 IBGE states, and 8 statuses.",
+    "Kami menormalisasi bertahap dari 1NF ke 3NF, memisahkan 43.713 akun pelanggan, 27 negara bagian IBGE, dan 8 status."
+  ],
+  [
+    "sheets",
+    "On the QA tab, every workbook total reconciles against PostgreSQL with zero difference.",
+    "Pada tab QA, seluruh total workbook direkonsiliasi terhadap PostgreSQL dengan nol selisih."
+  ],
+  [
+    "drawio",
+    "In draw.io, the logical and physical ERDs map five 3NF tables with strict foreign keys and eight negative tests.",
+    "Di draw.io, ERD logis dan fisik memetakan lima tabel 3NF dengan foreign key ketat dan delapan uji negatif."
+  ],
+  [
+    "drawio",
+    "A four-table star schema then drives the reporting mart at one row per order.",
+    "Star schema empat tabel lalu menggerakkan reporting mart pada grain satu baris per pesanan."
+  ],
+  [
+    "looker",
+    "In Looker Studio, five KPI cards summarize 45,101 orders, 5.65 percent late deliveries, and a 12.98-day average lead time.",
+    "Di Looker Studio, lima kartu KPI meringkas 45.101 pesanan, 5,65 persen kiriman terlambat, dan rata-rata lead time 12,98 hari."
+  ],
+  [
+    "looker",
+    "The monthly trend stays near three to four percent through September, then spikes to 12.40 percent in November.",
+    "Tren bulanan bertahan di tiga sampai empat persen hingga September, lalu melonjak ke 12,40 persen di November."
+  ],
+  [
+    "looker",
+    "Filter to November and December: those two months hold 53.61 percent of all late orders, with Rio de Janeiro at 25.14 percent.",
+    "Saring ke November dan Desember: dua bulan itu memegang 53,61 persen kiriman terlambat, dengan Rio de Janeiro di 25,14 persen."
+  ],
+  [
+    "looker",
+    "Sort the exception table by late rate, and Nordeste stands out year-round at 10.95 percent, led by Alagoas at 20.71 percent.",
+    "Urutkan tabel pengecualian menurut tingkat terlambat, dan Nordeste menonjol di 10,95 persen, dipimpin Alagoas di 20,71 persen."
+  ],
+  [
+    "action",
+    "Three actions follow: audit Rio peak capacity, add a ten-percent monthly state alert, and recalibrate Nordeste delivery promises.",
+    "Tiga aksi konkret: audit kapasitas puncak Rio, pasang peringatan bulanan sepuluh persen per wilayah, dan kalibrasi ulang estimasi Nordeste."
+  ],
+  [
+    "caveat",
+    "One caveat: Olist lacks carrier names and delivery attempts, so this pinpoints where to audit rather than proving cause.",
+    "Satu catatan: Olist tidak memuat nama kurir dan percobaan antar, sehingga analisis ini menunjukkan titik audit, bukan sebab kausal."
+  ],
+  [
+    "end",
+    "All code, SQL checks, the workbook, and the one-page PDF are open in the repository for full reproduction.",
+    "Seluruh kode, uji SQL, workbook, dan PDF satu halaman terbuka di repositori untuk reproduksi penuh."
+  ]
+]
