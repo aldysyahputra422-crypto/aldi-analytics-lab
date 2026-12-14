@@ -245,7 +245,7 @@ for i, r in enumerate(clog.itertuples(index=False), start=4):
     ws.cell(i, 4).fill = GREY if r.after == "NULL" else GREEN if r.rule == "C2" else PatternFill()
     ws.cell(i, 6, f).number_format = INT
     ws.cell(i, 7, int(r.rows_affected)).number_format = INT
-    ws.cell(i, 8, f'=IF(F{i}="","-",IF(F{i}=G{i},"OK","CEK"))')
+    ws.cell(i, 8, f'=IF(F{i}=G{i},"OK","CEK")' if f else "-")
 last = 3 + len(clog)
 body(ws, 4, last, 1, 8)
 body(ws, 4, last, 6, 8, OUT)
