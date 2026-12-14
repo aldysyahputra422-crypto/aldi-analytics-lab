@@ -1,0 +1,87 @@
+[
+  [
+    "problem",
+    "When a factory fail rate jumps, quality teams must tell a real process shift from a tiny sample.",
+    "Saat tingkat gagal naik, tim mutu harus membedakan pergeseran proses nyata dari sampel kecil."
+  ],
+  [
+    "problem",
+    "In UCI SECOM, 1,567 semiconductor tests ran over fourteen weeks, and week twenty-nine showed 23.1 percent failures from just thirteen tests.",
+    "Di UCI SECOM, 1.567 uji semikonduktor berjalan empat belas minggu, dan minggu dua puluh sembilan mencatat 23,1 persen gagal hanya dari tiga belas uji."
+  ],
+  [
+    "solution",
+    "I built a reproducible pipeline from the verified UCI archive into PostgreSQL, a ten-tab workbook, and a one-page Looker dashboard.",
+    "Saya membangun alur yang dapat diulang dari arsip UCI terverifikasi ke PostgreSQL, workbook sepuluh tab, dan dashboard Looker satu halaman."
+  ],
+  [
+    "solution",
+    "Each row keeps one test result, flagging partial weeks, weeks under thirty tests, and repeated timestamps.",
+    "Setiap baris menyimpan satu hasil uji, menandai minggu parsial, minggu di bawah tiga puluh uji, dan cap waktu berulang."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, the raw tab marks non-ISO dates in orange, coded labels in yellow, and sixty-five repeated timestamps in blue.",
+    "Di Google Sheets, tab mentah menandai tanggal non-ISO dengan oranye, label berkode dengan kuning, dan enam puluh lima cap waktu berulang dengan biru."
+  ],
+  [
+    "sheets",
+    "The cleaning log pairs every rule with real before-and-after rows, with zero dropped or imputed records.",
+    "Log pembersihan memasangkan setiap aturan dengan baris sebelum dan sesudah nyata, tanpa baris dihapus atau diimputasi."
+  ],
+  [
+    "sheets",
+    "Normalization moves from 1NF through 2NF—no split needed on a single key—into five 3NF tables and one fact table.",
+    "Normalisasi berjalan dari 1NF melewati 2NF—tanpa pemecahan pada kunci tunggal—menjadi lima tabel 3NF dan satu tabel fakta."
+  ],
+  [
+    "sheets",
+    "Twelve named-range QA checks reconcile every workbook count and rate against PostgreSQL with zero difference.",
+    "Dua belas pemeriksaan QA named range merekonsiliasi seluruh jumlah dan rasio workbook terhadap PostgreSQL dengan nol selisih."
+  ],
+  [
+    "drawio",
+    "The draw.io model shows the logical and physical 3NF schemas, backed by ten negative constraint tests in PostgreSQL.",
+    "Model draw.io menampilkan skema 3NF logis dan fisik, didukung sepuluh uji negatif constraint di PostgreSQL."
+  ],
+  [
+    "drawio",
+    "Separate star schema and lineage pages trace every metric from raw archive to dashboard.",
+    "Halaman star schema dan lineage menelusuri setiap metrik dari arsip mentah hingga dashboard."
+  ],
+  [
+    "looker",
+    "Looker Studio confirms 1,567 tests, 104 failures, a 6.64 percent fail rate, and 93.36 percent yield.",
+    "Looker Studio mengonfirmasi 1.567 uji, 104 gagal, tingkat gagal 6,64 persen, dan yield 93,36 persen."
+  ],
+  [
+    "looker",
+    "Filtered to full weeks with thirty or more tests, week thirty-one peaks at 20.83 percent, breaching the 17.42 percent three-sigma limit.",
+    "Disaring ke minggu penuh minimal tiga puluh uji, minggu tiga puluh satu memuncak di 20,83 persen, menembus batas tiga sigma 17,42 persen."
+  ],
+  [
+    "looker",
+    "Weeks thirty-one to thirty-four hold 53 of 104 failures—51 percent—and after five stable weeks at 3.07 percent, week forty rebounds to 8.88 percent.",
+    "Minggu tiga puluh satu hingga tiga puluh empat menampung 53 dari 104 gagal—51 persen—dan setelah lima minggu stabil di 3,07 persen, minggu empat puluh naik lagi ke 8,88 persen."
+  ],
+  [
+    "looker",
+    "The exceptions table ranks August twentieth and October fifth highest, with six failures each.",
+    "Tabel pengecualian menempatkan dua puluh Agustus dan lima Oktober teratas, masing-masing enam gagal."
+  ],
+  [
+    "action",
+    "Trigger audits only on full weeks of thirty or more tests above the stable-baseline limit, audit process logs for weeks thirty-one to thirty-four and week forty, and focus Sunday handoffs at 10.55 percent rather than changing shifts.",
+    "Picu audit hanya pada minggu penuh minimal tiga puluh uji di atas batas baseline stabil, audit catatan proses minggu tiga puluh satu sampai tiga puluh empat dan minggu empat puluh, serta fokuskan serah-terima Minggu di 10,55 persen alih-alih mengubah shift."
+  ],
+  [
+    "caveat",
+    "SECOM lacks machine, operator, and root-cause fields, and 590 anonymous signals are excluded. This shows when failures rose, not why, and is not OEE.",
+    "SECOM tidak memiliki kolom mesin, operator, dan penyebab, serta 590 sinyal anonim dikecualikan. Ini menunjukkan kapan gagal naik, bukan mengapa, dan bukan OEE."
+  ],
+  [
+    "end",
+    "Every number is reproducible from the repository, SQL scripts, and verified UCI snapshot.",
+    "Setiap angka dapat direproduksi ulang dari repositori, skrip SQL, dan snapshot UCI terverifikasi."
+  ]
+]

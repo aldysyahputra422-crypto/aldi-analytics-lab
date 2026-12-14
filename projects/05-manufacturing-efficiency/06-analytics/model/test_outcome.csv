@@ -1,0 +1,3 @@
+outcome_id,raw_label,outcome_label,fail_flag,pass_flag
+1,-1,Lolos,0,1
+2,1,Gagal,1,0
