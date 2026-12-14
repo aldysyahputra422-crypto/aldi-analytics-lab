@@ -1,0 +1,5 @@
+expiry_bucket,total_lots,active_lots,total_units,stock_value_idr,value_share_pct
+<0 hari (Kedaluwarsa),20,19,827,28944500,16.71
+0-30 hari (Berisiko),14,7,259,9527000,5.50
+31-60 hari (Pantau),23,17,870,27341500,15.78
+>60 hari (Aman),103,83,4630,107444000,62.01

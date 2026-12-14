@@ -1,0 +1,14 @@
+field,non_null,null,distinct
+lot_id,1409,0,160
+as_of,1409,0,12
+sku,1409,0,40
+sku_name,1409,0,40
+category,1409,0,4
+storage_zone,1409,0,3
+supplier,1409,0,5
+uom,1409,0,3
+received_on,1409,0,101
+expires_on,1409,0,124
+qty,1409,0,100
+unit_cost_idr,1409,0,70
+handling_flags,738,671,4

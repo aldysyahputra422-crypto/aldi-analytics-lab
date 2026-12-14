@@ -1,0 +1,4 @@
+zone_id,zone_name,temp_range_c
+1,Zona Chiller,2-8 C
+2,Zona Kering A,18-25 C
+3,Zona Kering B,15-22 C

@@ -1,0 +1,42 @@
+lot_id,sku,storage_zone,received_on,expires_on,days_to_expiry,qty,stock_value_idr,expiry_bucket,expired_flag,at_risk_flag,active_lot_flag
+LOT-009-C,SKU-009,Zona Chiller,2026-04-23,2026-06-24,-6,0,0,<0 hari (Kedaluwarsa),1,0,0
+LOT-001-A,SKU-001,Zona Chiller,2026-04-10,2026-06-29,-1,18,684000,<0 hari (Kedaluwarsa),1,0,1
+LOT-005-B,SKU-005,Zona Chiller,2026-03-12,2026-06-29,-1,30,1290000,<0 hari (Kedaluwarsa),1,0,1
+LOT-001-B,SKU-001,Zona Chiller,2026-04-15,2026-06-30,0,18,684000,0-30 hari (Berisiko),0,1,1
+LOT-019-A,SKU-019,Zona Kering A,2026-01-07,2026-07-03,3,0,0,0-30 hari (Berisiko),0,1,0
+LOT-029-A,SKU-029,Zona Kering B,2026-02-05,2026-07-24,24,0,0,0-30 hari (Berisiko),0,1,0
+LOT-015-A,SKU-015,Zona Kering A,2026-02-11,2026-07-27,27,0,0,0-30 hari (Berisiko),0,1,0
+LOT-007-C,SKU-007,Zona Chiller,2026-05-02,2026-07-28,28,0,0,0-30 hari (Berisiko),0,1,0
+LOT-024-A,SKU-024,Zona Kering A,2026-01-10,2026-07-28,28,0,0,0-30 hari (Berisiko),0,1,0
+LOT-002-A,SKU-002,Zona Chiller,2026-04-25,2026-07-30,30,18,657000,0-30 hari (Berisiko),0,1,1
+LOT-014-B,SKU-014,Zona Kering A,2026-03-08,2026-07-30,30,34,1020000,0-30 hari (Berisiko),0,1,1
+LOT-016-A,SKU-016,Zona Kering A,2026-01-17,2026-07-30,30,0,0,0-30 hari (Berisiko),0,1,0
+LOT-026-A,SKU-026,Zona Kering B,2026-02-04,2026-07-30,30,0,0,0-30 hari (Berisiko),0,1,0
+LOT-002-B,SKU-002,Zona Chiller,2026-04-26,2026-07-31,31,18,657000,31-60 hari (Pantau),0,0,1
+LOT-013-B,SKU-013,Zona Chiller,2026-03-22,2026-07-31,31,44,550000,31-60 hari (Pantau),0,0,1
+LOT-017-B,SKU-017,Zona Kering A,2026-04-13,2026-08-07,38,0,0,31-60 hari (Pantau),0,0,0
+LOT-030-A,SKU-030,Zona Kering B,2026-01-17,2026-08-12,43,0,0,31-60 hari (Pantau),0,0,0
+LOT-020-A,SKU-020,Zona Kering A,2026-01-30,2026-08-13,44,0,0,31-60 hari (Pantau),0,0,0
+LOT-018-B,SKU-018,Zona Kering A,2026-04-15,2026-08-22,53,0,0,31-60 hari (Pantau),0,0,0
+LOT-022-A,SKU-022,Zona Kering A,2026-02-27,2026-08-24,55,0,0,31-60 hari (Pantau),0,0,0
+LOT-020-B,SKU-020,Zona Kering A,2026-03-09,2026-08-25,56,0,0,31-60 hari (Pantau),0,0,0
+LOT-028-A,SKU-028,Zona Kering B,2026-02-14,2026-08-30,61,0,0,>60 hari (Aman),0,0,0
+LOT-037-A,SKU-037,Zona Kering B,2026-01-23,2026-09-06,68,0,0,>60 hari (Aman),0,0,0
+LOT-023-A,SKU-023,Zona Kering A,2026-01-26,2026-09-08,70,0,0,>60 hari (Aman),0,0,0
+LOT-021-B,SKU-021,Zona Kering A,2026-03-18,2026-09-27,89,0,0,>60 hari (Aman),0,0,0
+LOT-025-A,SKU-025,Zona Kering A,2026-01-12,2026-09-27,89,0,0,>60 hari (Aman),0,0,0
+LOT-036-B,SKU-036,Zona Kering B,2026-03-11,2026-10-19,111,0,0,>60 hari (Aman),0,0,0
+LOT-033-A,SKU-033,Zona Kering B,2026-02-18,2026-10-26,118,0,0,>60 hari (Aman),0,0,0
+LOT-040-A,SKU-040,Zona Kering B,2026-01-24,2026-10-29,121,0,0,>60 hari (Aman),0,0,0
+LOT-027-A,SKU-027,Zona Kering B,2026-02-07,2026-11-06,129,0,0,>60 hari (Aman),0,0,0
+LOT-024-C,SKU-024,Zona Kering A,2026-05-05,2026-11-08,131,0,0,>60 hari (Aman),0,0,0
+LOT-026-B,SKU-026,Zona Kering B,2026-03-07,2026-11-17,140,0,0,>60 hari (Aman),0,0,0
+LOT-032-A,SKU-032,Zona Kering B,2026-02-26,2026-11-18,141,0,0,>60 hari (Aman),0,0,0
+LOT-034-A,SKU-034,Zona Kering B,2026-02-11,2026-11-25,148,0,0,>60 hari (Aman),0,0,0
+LOT-031-A,SKU-031,Zona Kering B,2026-01-18,2026-11-27,150,0,0,>60 hari (Aman),0,0,0
+LOT-034-B,SKU-034,Zona Kering B,2026-03-31,2026-12-08,161,0,0,>60 hari (Aman),0,0,0
+LOT-039-A,SKU-039,Zona Kering B,2026-01-26,2026-12-09,162,0,0,>60 hari (Aman),0,0,0
+LOT-035-A,SKU-035,Zona Kering B,2026-01-27,2026-12-11,164,0,0,>60 hari (Aman),0,0,0
+LOT-040-B,SKU-040,Zona Kering B,2026-03-22,2026-12-28,181,0,0,>60 hari (Aman),0,0,0
+LOT-038-A,SKU-038,Zona Kering B,2026-01-19,2026-12-29,182,0,0,>60 hari (Aman),0,0,0
+LOT-038-B,SKU-038,Zona Kering B,2026-04-05,2027-02-16,231,0,0,>60 hari (Aman),0,0,0

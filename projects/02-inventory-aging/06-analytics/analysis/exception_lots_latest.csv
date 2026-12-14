@@ -1,0 +1,27 @@
+lot_id,sku,sku_name,category,storage_zone,supplier,received_on,expires_on,age_days,days_to_expiry,expiry_bucket,qty,unit_cost_idr,stock_value_idr,at_risk_value_idr,expired_value_idr
+LOT-007-A,SKU-007,Krim Masak Cair 500ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Gamma (Sim),2026-01-16,2026-04-03,165,-88,<0 hari (Kedaluwarsa),86,20500,1763000,0,1763000
+LOT-006-A,SKU-006,Mentega Tawar 200g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-01-09,2026-04-15,172,-76,<0 hari (Kedaluwarsa),73,28500,2080500,0,2080500
+LOT-009-A,SKU-009,Susu Almond Tanpa Gula 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-02-23,2026-04-24,127,-67,<0 hari (Kedaluwarsa),85,47500,4037500,0,4037500
+LOT-010-A,SKU-010,Minuman Probiotik 5x65ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-01-13,2026-05-06,168,-55,<0 hari (Kedaluwarsa),15,42000,630000,0,630000
+LOT-005-A,SKU-005,Keju Cheddar Blok 165g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-01-22,2026-05-14,159,-47,<0 hari (Kedaluwarsa),71,43000,3053000,0,3053000
+LOT-018-A,SKU-018,Sari Kacang Hijau 250ml (Sim),Minuman Siap Saji,Zona Kering A,Pemasok Epsilon (Sim),2026-02-14,2026-05-18,136,-43,<0 hari (Kedaluwarsa),24,4000,96000,0,96000
+LOT-007-B,SKU-007,Krim Masak Cair 500ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-10,2026-05-22,112,-39,<0 hari (Kedaluwarsa),62,23500,1457000,0,1457000
+LOT-003-A,SKU-003,Yogurt Minum Stroberi 250ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Gamma (Sim),2026-02-08,2026-05-24,142,-37,<0 hari (Kedaluwarsa),7,41500,290500,0,290500
+LOT-004-A,SKU-004,Yogurt Plain Cup 500g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-02-02,2026-05-24,148,-37,<0 hari (Kedaluwarsa),49,41000,2009000,0,2009000
+LOT-006-B,SKU-006,Mentega Tawar 200g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Gamma (Sim),2026-03-26,2026-05-28,96,-33,<0 hari (Kedaluwarsa),47,28500,1339500,0,1339500
+LOT-009-B,SKU-009,Susu Almond Tanpa Gula 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-22,2026-05-30,100,-31,<0 hari (Kedaluwarsa),76,48500,3686000,0,3686000
+LOT-014-A,SKU-014,Teh Melati Botol 350ml (Sim),Minuman Siap Saji,Zona Kering A,Pemasok Delta (Sim),2026-02-16,2026-06-04,134,-26,<0 hari (Kedaluwarsa),5,31500,157500,0,157500
+LOT-008-B,SKU-008,Susu Pasteurisasi 950ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-21,2026-06-07,101,-23,<0 hari (Kedaluwarsa),46,40500,1863000,0,1863000
+LOT-013-A,SKU-013,Teh Hijau Dingin 500ml (Sim),Minuman Siap Saji,Zona Chiller,Pemasok Beta (Sim),2026-02-14,2026-06-11,136,-19,<0 hari (Kedaluwarsa),33,12000,396000,0,396000
+LOT-010-B,SKU-010,Minuman Probiotik 5x65ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-09,2026-06-15,113,-15,<0 hari (Kedaluwarsa),21,43000,903000,0,903000
+LOT-008-A,SKU-008,Susu Pasteurisasi 950ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-03-01,2026-06-16,121,-14,<0 hari (Kedaluwarsa),47,39000,1833000,0,1833000
+LOT-011-A,SKU-011,Jus Jeruk Dingin 1L (Sim),Minuman Siap Saji,Zona Chiller,Pemasok Gamma (Sim),2026-02-27,2026-06-26,123,-4,<0 hari (Kedaluwarsa),32,43000,1376000,0,1376000
+LOT-001-A,SKU-001,Susu UHT Full Cream 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-04-10,2026-06-29,81,-1,<0 hari (Kedaluwarsa),18,38000,684000,0,684000
+LOT-005-B,SKU-005,Keju Cheddar Blok 165g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-12,2026-06-29,110,-1,<0 hari (Kedaluwarsa),30,43000,1290000,0,1290000
+LOT-003-B,SKU-003,Yogurt Minum Stroberi 250ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-03-15,2026-07-07,107,7,0-30 hari (Berisiko),63,39000,2457000,2457000,0
+LOT-008-C,SKU-008,Susu Pasteurisasi 950ml (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-05-05,2026-07-22,56,22,0-30 hari (Berisiko),50,40500,2025000,2025000,0
+LOT-001-C,SKU-001,Susu UHT Full Cream 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-05-05,2026-07-23,56,23,0-30 hari (Berisiko),52,32000,1664000,1664000,0
+LOT-004-B,SKU-004,Yogurt Plain Cup 500g (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Beta (Sim),2026-03-20,2026-07-04,102,4,0-30 hari (Berisiko),24,42500,1020000,1020000,0
+LOT-014-B,SKU-014,Teh Melati Botol 350ml (Sim),Minuman Siap Saji,Zona Kering A,Pemasok Alpha (Sim),2026-03-08,2026-07-30,114,30,0-30 hari (Berisiko),34,30000,1020000,1020000,0
+LOT-001-B,SKU-001,Susu UHT Full Cream 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Alpha (Sim),2026-04-15,2026-06-30,76,0,0-30 hari (Berisiko),18,38000,684000,684000,0
+LOT-002-A,SKU-002,Susu UHT Cokelat 1L (Sim),Produk Susu & Olahan,Zona Chiller,Pemasok Gamma (Sim),2026-04-25,2026-07-30,66,30,0-30 hari (Berisiko),18,36500,657000,657000,0
