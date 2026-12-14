@@ -32,7 +32,7 @@
 |S|`placeholder_pub_date_flag`|Number|Sum|1 = tanggal publikasi `1970-01-01` (48 baris)|
 |T|`days_pub_to_award`|Number|Average|Selisih hari publikasi ke penetapan (NULL untuk 48 placeholder)|
 |U|`eligible_value_idr`|Currency (IDR)|Sum|Nilai penetapan layak konsentrasi (`award_value_idr` jika flag=1, else 0)|
-|V|`in_buyer_top5_flag`|Number|Sum|1 = pemasok termasuk 5 besar pembeli berdasarkan nilai layak|
+|V|`in_buyer_top5_flag`|Number|Sum|1 = pemasok termasuk 5 besar tahunan 2023 pembeli berdasarkan nilai layak (dihitung penuh setahun di `reporting_mart`)|
 
 ## 3. Calculated Fields (Rumus Persis Looker Studio)
 
@@ -44,13 +44,13 @@
 |`Total Nilai Layak (Rp)`|Currency (IDR)|`SUM(eligible_value_idr)`|
 |`Jumlah Pembeli Aktif`|Number|`COUNT_DISTINCT(buyer_id)`|
 |`Jumlah Pemasok Layak`|Number|`COUNT_DISTINCT(CASE WHEN eligible_concentration_flag = 1 THEN supplier_code ELSE NULL END)`|
-|`Nilai Top-5 Pemasok Pembeli (Rp)`|Currency (IDR)|`SUM(CASE WHEN eligible_concentration_flag = 1 AND in_buyer_top5_flag = 1 THEN eligible_value_idr ELSE 0 END)`|
-|`Pangsa Top-5 Pemasok (%)`|Percent|`SUM(CASE WHEN eligible_concentration_flag = 1 AND in_buyer_top5_flag = 1 THEN eligible_value_idr ELSE 0 END) / SUM(eligible_value_idr)`|
+|`Nilai Top-5 Tahunan Pembeli (Rp)`|Currency (IDR)|`SUM(CASE WHEN eligible_concentration_flag = 1 AND in_buyer_top5_flag = 1 THEN eligible_value_idr ELSE 0 END)`|
+|`Pangsa Top-5 Tahunan Pembeli (%)`|Percent|`SUM(CASE WHEN eligible_concentration_flag = 1 AND in_buyer_top5_flag = 1 THEN eligible_value_idr ELSE 0 END) / SUM(eligible_value_idr)`|
 |`Rata-rata Rasio Nilai/HPS`|Number|`AVG(award_to_min_ratio)`|
 |`Rata-rata Jeda Publikasi (Hari)`|Number|`AVG(days_pub_to_award)`|
 |`Penetapan Dikecualikan`|Number|`SUM(CASE WHEN eligible_concentration_flag = 0 THEN 1 ELSE 0 END)`|
 
-> Catatan: HHI per pembeli (`SUM(share_pct^2)`) bersifat non-aditif antar-pembeli; Looker Studio menampilkan `Pangsa Top-5 Pemasok (%)` langsung dari `02_CLEAN_DATA`, sementara HHI eksak dan uji sensitivitas tanpa 1 paket terbesar direkonsiliasi di `08_PIVOT_ANALYSIS` dan [06-analytics/analysis/sensitivity_ex_max_award.csv](../06-analytics/analysis/sensitivity_ex_max_award.csv).
+> Catatan penting perilaku filter: Looker Studio pada konektor Google Sheets tidak mendukung *window function* per pembeli (`RANK() OVER (PARTITION BY buyer_id)`). Karena `in_buyer_top5_flag` dihitung pada lingkup penuh 2023, saat filter tanggal atau kategori aktif, `Pangsa Top-5 Tahunan Pembeli (%)` mengukur **porsi belanja terfilter yang dimenangkan oleh 5 pemasok terbesar tahunan 2023 pembeli tersebut** (bukan peringkat Top-5 yang dihitung ulang khusus sub-periode/kategori). Contoh: pada Q4, pembeli yang 5 pemasok tahunannya tidak menang di Q4 akan menunjukkan 0% pada irisan Q4. Untuk pemeringkatan prioritas pembeli dan HHI eksak (termasuk uji sensitivitas tanpa 1 paket terbesar), gunakan tampilan default 2023 penuh atau jalankan ulang `05-sql/analytical_queries.sql` di PostgreSQL.
 
 ## 4. Tata Letak: Satu Halaman `1600 × 1000 px`
 
@@ -74,7 +74,7 @@
 2. **Penetapan Layak** — `Penetapan Layak Konsentrasi` + label cakupan `Cakupan Konsentrasi (%)`
 3. **Pembeli Aktif** — `Jumlah Pembeli Aktif`
 4. **Pemasok Kanonik Layak** — `Jumlah Pemasok Layak`
-5. **Pangsa Top-5 Tertimbang (%)** — `Pangsa Top-5 Pemasok (%)` (Koral `#B94E46`)
+5. **Pangsa Top-5 Tertimbang (%)** — `Pangsa Top-5 Tahunan Pembeli (%)` (Koral `#B94E46`)
 
 ### Baris 3 — Tren & Perbandingan (`y: 228..560`)
 1. **Chart 1 (kiri, `x: 20..790`): Tren Nilai & Jumlah Penetapan Bulanan** (Combo bar + line)
@@ -91,9 +91,9 @@
 ### Baris 4 — Tabel Pengecualian & Distribusi Pembeli (`y: 576..980`)
 4. **Chart 4 (kiri-tengah, `x: 20..1020`): Tabel Pengecualian Pembeli (Prioritas Tinjau)**
    - Dimensi: `buyer_name`, `buyer_type`
-   - Metrik: `Penetapan Layak Konsentrasi`, `Jumlah Pemasok Layak`, `Total Nilai Layak (Rp)`, `Pangsa Top-5 Pemasok (%)`
+   - Metrik: `Penetapan Layak Konsentrasi`, `Jumlah Pemasok Layak`, `Total Nilai Layak (Rp)`, `Pangsa Top-5 Tahunan Pembeli (%)`
    - Filter chart: `Penetapan Layak Konsentrasi >= 20` DAN `Total Nilai Layak (Rp) >= 100000000000` (Rp100 miliar)
-   - Urutan: turun menurut `Pangsa Top-5 Pemasok (%)` (warna kondisional koral `#B94E46` untuk `>= 70%`)
+   - Urutan: turun menurut `Pangsa Top-5 Tahunan Pembeli (%)` (warna kondisional koral `#B94E46` untuk `>= 70%`)
 5. **Chart 5 (kanan, `x: 1040..1580`): 10 Pembeli Terbesar menurut Nilai Layak** (Horizontal bar)
    - Dimensi: `buyer_name`
    - Metrik: `Total Nilai Layak (Rp)` (Navy `#172F46`)
