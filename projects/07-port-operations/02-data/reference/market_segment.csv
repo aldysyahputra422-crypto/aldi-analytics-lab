@@ -1,0 +1,10 @@
+market_code,segment_code,segment_name
+00,ALL,All Ships Aggregate
+01,PAX,Passenger & Ro-Ro
+02,LIQ,Liquid & Gas Tankers
+03,CNT,Container
+04,DRY,Dry Bulk & Breakbulk
+05,DRY,Dry Bulk & Breakbulk
+06,PAX,Passenger & Ro-Ro
+07,LIQ,Liquid & Gas Tankers
+08,LIQ,Liquid & Gas Tankers

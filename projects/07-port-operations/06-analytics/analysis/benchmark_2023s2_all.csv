@@ -1,0 +1,24 @@
+economy_code,economy_name,region_name,benchmark_group,is_world_flag,calls,calls_prev_year,calls_yoy_pct,median_days,median_hours,ratio_to_world_median,avg_age_years,avg_size_gt
+036,Australia,Oceania,Asia-Pasifik,0,22818,24589,-0.0720,1.5497,37.19,1.5638,17.0,35245
+842,United States of America,North America,Amerika Utara,0,137229,134784,0.0181,1.5139,36.33,1.5276,26.0,18889
+643,Russian Federation,Europe,Eropa,0,32491,32716,-0.0069,1.4819,35.57,1.4954,26.0,11755
+191,Croatia,Europe,Eropa,0,44565,43694,0.0199,1.3337,32.01,1.3458,18.0,3938
+360,Indonesia,Southeast Asia (ASEAN),ASEAN,0,101886,102203,-0.0031,1.2660,30.38,1.2775,20.0,7868
+380,Italy,Europe,Eropa,0,128813,126710,0.0166,1.2472,29.93,1.2585,28.0,11254
+792,Türkiye,Europe,Eropa,0,90260,106656,-0.1537,1.2042,28.90,1.2151,24.0,6703
+251,France,Europe,Eropa,0,38681,36215,0.0681,1.1250,27.00,1.1352,18.0,23565
+926,United Kingdom,Europe,Eropa,0,94390,93960,0.0046,1.1194,26.87,1.1296,19.0,14354
+156,China,East Asia,Asia-Pasifik,0,132999,121608,0.0937,1.0521,25.25,1.0617,13.0,34200
+0000,World,Global Aggregate,Benchmark Global,1,2461711,2392624,0.0289,0.9910,23.78,1.0000,18.0,14520
+410,"Korea, Republic of",East Asia,Asia-Pasifik,0,52428,50764,0.0328,0.8611,20.67,0.8689,15.0,20044
+724,Spain,Europe,Eropa,0,75042,73141,0.0260,0.8493,20.38,0.8570,18.0,17561
+608,Philippines,Southeast Asia (ASEAN),ASEAN,0,31232,26046,0.1991,0.8382,20.12,0.8458,17.0,6909
+752,Sweden,Europe,Eropa,0,33327,36367,-0.0836,0.8368,20.08,0.8444,23.0,17932
+300,Greece,Europe,Eropa,0,97295,93983,0.0352,0.8201,19.68,0.8275,24.0,8881
+702,Singapore,Southeast Asia (ASEAN),ASEAN,0,29470,27088,0.0879,0.7250,17.40,0.7316,12.0,26358
+208,Denmark,Europe,Eropa,0,55333,56450,-0.0198,0.7056,16.93,0.7120,21.0,10114
+276,Germany,Europe,Eropa,0,54134,55021,-0.0161,0.6458,15.50,0.6517,21.0,13014
+528,Netherlands (Kingdom of the),Europe,Eropa,0,66325,70193,-0.0551,0.5486,13.17,0.5536,19.0,12607
+124,Canada,North America,Amerika Utara,0,68476,65039,0.0528,0.4681,11.23,0.4724,25.0,11924
+579,Norway,Europe,Eropa,0,473751,435385,0.0881,0.4313,10.35,0.4352,14.0,3924
+392,Japan,East Asia,Asia-Pasifik,0,149409,148449,0.0065,0.4125,9.90,0.4162,14.0,10519

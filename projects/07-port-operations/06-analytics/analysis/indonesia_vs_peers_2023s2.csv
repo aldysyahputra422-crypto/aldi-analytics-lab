@@ -1,0 +1,10 @@
+market_code,market_name,idn_days,idn_hours,world_days,sgp_days,phl_days,chn_days,jpn_days,kor_days,idn_vs_world_ratio,idn_vs_sgp_ratio
+00,All ships,1.2660,30.38,0.9910,0.7250,0.8382,1.0521,0.4125,0.8611,1.2775,1.7462
+01,Passenger ships,,,,,,,,,,
+02,Liquid bulk carriers,1.3354,32.05,0.9840,0.6257,0.8118,1.1035,0.3229,0.7507,1.3571,2.1342
+03,Container ships,0.9573,22.98,0.7139,0.8556,0.8378,0.6104,0.3542,0.6597,1.3409,1.1189
+04,Dry breakbulk carriers,1.1351,27.24,1.0701,0.7451,0.7340,1.3417,1.1069,1.1896,1.0607,1.5234
+05,Dry bulk carriers,2.5833,62.00,2.0764,1.0014,4.7778,2.0125,0.8687,2.6681,1.2441,2.5797
+06,Roll-on/roll-off ships,,,,,,,,,,
+07,Liquefied petroleum gas carriers,1.0757,25.82,1.0368,1.0736,0.6993,1.0222,0.3660,0.8938,1.0375,1.0020
+08,Liquefied natural gas carriers,1.4212,34.11,1.1222,1.0750,,1.1493,1.0118,1.0313,1.2664,1.3220

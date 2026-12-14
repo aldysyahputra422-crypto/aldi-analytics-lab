@@ -1,0 +1,6 @@
+segment_code,segment_name
+ALL,All Ships Aggregate
+CNT,Container
+DRY,Dry Bulk & Breakbulk
+LIQ,Liquid & Gas Tankers
+PAX,Passenger & Ro-Ro

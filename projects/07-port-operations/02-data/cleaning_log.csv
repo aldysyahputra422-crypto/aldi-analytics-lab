@@ -1,0 +1,8 @@
+rule,column,rows_affected,action
+C1,US_PortCalls_S + US_PortCallsArrivals_S,2388,"1-to-1 inner join on (Period, Economy, CommercialMarket); 0 unmatched; 6,912 arrivals-only rows outside performance scope"
+C2,9 Footnote columns,2388,"Dropped 9 Footnote columns that are 100% empty across all 2,388 rows"
+C3,Period Label,2388,"Normalized irregular triple spaces ('S1   2018' -> '2018-S1') and split composite Period into year_num, semester_num, period_start"
+C4,CommercialMarket Label,264,Removed stray space after slash ('Roll-on/ roll-off ships' -> 'Roll-on/roll-off ships')
+C5,Number of port calls,72,Empty string converted to NULL; not imputed (72 Singapore 2018S01-2021S02 'Not publishable')
+C6,Median time in port (days),596,Empty string converted to NULL; not imputed (540 'Not available or not separately reported' + 56 'Not publishable')
+C7,ID and label text columns,0,Checked for leading/trailing whitespace; none found
