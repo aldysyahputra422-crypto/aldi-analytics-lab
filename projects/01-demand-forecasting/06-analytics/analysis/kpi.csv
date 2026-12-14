@@ -1,0 +1,2 @@
+rows,stores,products,mgmt_groups,first_categories,total_actual,total_pred_lag7,total_pred_ma4,total_abs_err_lag7,total_abs_err_ma4,wape_lag7,wape_ma4,mae_lag7,mae_ma4,bias_lag7,bias_ma4,stockout_days,stockout_day_rate,stockout_hours,stockout_hour_rate,full_day_oos_rows,zero_sale_rows,discount_zero_rows
+18536,101,173,7,23,12809.9280,12805.9270,12597.7813,7784.4930,6989.0488,0.607692,0.545596,0.419966,0.377053,-0.000312,-0.016561,7486,0.403863,67192,0.226559,1976,2096,32
