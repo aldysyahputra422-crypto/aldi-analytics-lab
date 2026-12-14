@@ -1,164 +1,673 @@
-<mxfile host="app.diagrams.net">
-  <diagram name="Logical">
-    <mxGraphModel grid="0" pageWidth="1200" pageHeight="620">
+<mxfile host="build.py">
+  <diagram name="1 Logical ERD" id="1 Logical ERD">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" vertex="1" value="01   /   Relasi logis     •     Pengaduan pembayaran" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fillColor=#172F46;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="10" width="1160" height="65" />
+        <mxCell id="product" value="product" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="63" y="275" width="160" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" parent="1" vertex="1" value="Grain: satu bulan penerimaan × produk × isu. Agregat CFPB, AS 2024. Semua kolom wajib terisi." style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="75" width="1160" height="55" />
+        <mxCell id="product_0" value="PK  product_id" parent="product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="product-title" parent="1" vertex="1" value="product" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="215" width="320" height="48" />
+        <mxCell id="product_1" value="UK  product_name" parent="product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="product" parent="1" vertex="1" value="PK   product_id   ·   smallint&#10;&#10;UK   product   ·   text" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="263" width="320" height="130" />
+        <mxCell id="sub_product" value="sub_product" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="357" y="266" width="160" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="issue-title" parent="1" vertex="1" value="issue" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="850" y="215" width="320" height="48" />
+        <mxCell id="sub_product_0" value="PK  sub_product_id" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="issue" parent="1" vertex="1" value="PK   issue_id   ·   smallint&#10;&#10;UK   issue   ·   text" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="850" y="263" width="320" height="130" />
+        <mxCell id="sub_product_1" value="FK  product_id" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="fact-title" parent="1" vertex="1" value="complaint_month" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#172F46;strokeColor=none;">
-          <mxGeometry as="geometry" x="410" y="155" width="360" height="48" />
+        <mxCell id="sub_product_2" value="UK  sub_product_name" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="fact" parent="1" vertex="1" value="PK          month_start   ·   date&#10;&#10;PK, FK   product_id   ·   smallint&#10;&#10;PK, FK   issue_id   ·   smallint&#10;&#10;             complaints   ·   int&#10;&#10;             late   ·   int&#10;&#10;             monetary   ·   int" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="410" y="203" width="360" height="250" />
+        <mxCell id="issue" value="issue" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="68" y="469" width="160" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="product-fact" edge="1" parent="1" source="product" target="fact" style="edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="issue_0" value="PK  issue_id" parent="issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="issue_1" value="UK  issue_name" parent="issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue" value="sub_issue" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="361" y="404" width="160" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_0" value="PK  sub_issue_id" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_1" value="FK  issue_id" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_2" value="sub_issue_name" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company" value="company" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="363" y="628" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="company_0" value="PK  company_id" parent="company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_1" value="UK  company_name" parent="company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state" value="state" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="366" y="747" width="160" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="state_0" value="PK  state_code" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state_1" value="UK  state_name" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state_2" value="census_region" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="channel" value="channel" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="366" y="882" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="channel_0" value="PK  channel_id" parent="channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="channel_1" value="UK  channel_name" parent="channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response" value="company_response" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="358" y="1003" width="160" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_0" value="PK  response_id" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_1" value="UK  response_name" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_2" value="is_monetary_relief" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_3" value="is_any_relief" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response" value="public_response" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="352" y="1157" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response_0" value="PK  public_response_id" parent="public_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response_1" value="UK  public_response_text" parent="public_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tag" value="tag" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="662" y="921" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_0" value="PK  tag_id" parent="tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_1" value="UK  tag_name" parent="tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint" value="complaint" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="633" y="607" width="160" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_0" value="PK  complaint_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_1" value="date_received" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_2" value="date_sent_to_company" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_3" value="FK  company_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_4" value="FK  sub_product_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="104" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_5" value="FK  issue_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="124" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_6" value="FK  sub_issue_id (O)" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="144" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_7" value="FK  state_code (O)" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="164" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_8" value="FK  channel_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="184" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_9" value="FK  response_id" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="204" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_10" value="FK  public_response_id (O)" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="224" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_11" value="timely_response" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="244" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag" value="complaint_tag" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="917" y="806" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag_0" value="PK/FK  complaint_id" parent="complaint_tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag_1" value="PK/FK  tag_id" parent="complaint_tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="submits" parent="1" edge="1" source="channel" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="issue-fact" edge="1" parent="1" source="issue" target="fact" style="edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e1" value="receives" parent="1" edge="1" source="company" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="note" parent="1" vertex="1" value="Satu produk atau isu dapat terkait dengan 0 hingga banyak fakta. Tiap fakta harus memiliki tepat satu produk dan satu isu." style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="488" width="1160" height="58" />
+        <mxCell id="e2" value="categorises" parent="1" edge="1" source="issue" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="comments on" parent="1" edge="1" source="public_response" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="closes" parent="1" edge="1" source="company_response" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="locates" parent="1" edge="1" source="state" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="refines" parent="1" edge="1" source="sub_issue" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="is subject of" parent="1" edge="1" source="sub_product" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="has" parent="1" edge="1" source="complaint" target="complaint_tag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="labels" parent="1" edge="1" source="tag" target="complaint_tag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="details" parent="1" edge="1" source="issue" target="sub_issue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="classifies" parent="1" edge="1" source="product" target="sub_product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="Star">
-    <mxGraphModel grid="0" pageWidth="1200" pageHeight="620">
+  <diagram name="2 Physical ERD" id="2 Physical ERD">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" vertex="1" value="02   /   Bintang analitik     •     260 kombinasi teramati" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fillColor=#172F46;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="10" width="1160" height="65" />
+        <mxCell id="product" value="product" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="36" y="277" width="160" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" parent="1" vertex="1" value="Grain: satu bulan penerimaan × produk × isu. Agregat CFPB, AS 2024. Semua kolom wajib terisi." style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="75" width="1160" height="55" />
+        <mxCell id="product_0" value="PK  product_id  smallint NN" parent="product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="product-title" parent="1" vertex="1" value="DIM   /   product" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="215" width="320" height="48" />
+        <mxCell id="product_1" value="UK  product_name  text NN" parent="product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="product" parent="1" vertex="1" value="PK   product_id   ·   smallint&#10;&#10;UK   product   ·   text" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="263" width="320" height="130" />
+        <mxCell id="sub_product" value="sub_product" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="366" y="268" width="179" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="issue-title" parent="1" vertex="1" value="DIM   /   issue" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="850" y="215" width="320" height="48" />
+        <mxCell id="sub_product_0" value="PK  sub_product_id  smallint NN" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="179" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="issue" parent="1" vertex="1" value="PK   issue_id   ·   smallint&#10;&#10;UK   issue   ·   text" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="850" y="263" width="320" height="130" />
+        <mxCell id="sub_product_1" value="FK  product_id  smallint NN" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="179" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="fact-title" parent="1" vertex="1" value="FACT   /   complaint_month" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#FFFFFF;fillColor=#172F46;strokeColor=none;">
-          <mxGeometry as="geometry" x="410" y="155" width="360" height="48" />
+        <mxCell id="sub_product_2" value="UK  sub_product_name  text NN" parent="sub_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="179" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="fact" parent="1" vertex="1" value="PK          month_start   ·   date&#10;&#10;PK, FK   product_id   ·   smallint&#10;&#10;PK, FK   issue_id   ·   smallint&#10;&#10;             complaints   ·   int&#10;&#10;             late   ·   int&#10;&#10;             monetary   ·   int" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="410" y="203" width="360" height="250" />
+        <mxCell id="issue" value="issue" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="41" y="526" width="160" height="64" as="geometry" />
         </mxCell>
-        <mxCell id="product-fact" edge="1" parent="1" source="product" target="fact" style="edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="issue_0" value="PK  issue_id  smallint NN" parent="issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="issue_1" value="UK  issue_name  text NN" parent="issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue" value="sub_issue" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="371" y="431" width="170" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_0" value="PK  sub_issue_id  smallint NN" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_1" value="FK  issue_id  smallint NN" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_issue_2" value="sub_issue_name  text NN" parent="sub_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company" value="company" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="374" y="711" width="163" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="company_0" value="PK  company_id  integer NN" parent="company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_1" value="UK  company_name  text NN" parent="company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state" value="state" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="377" y="850" width="160" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="state_0" value="PK  state_code  char(2) NN" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state_1" value="UK  state_name  text NN" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="state_2" value="census_region  text NN" parent="state" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="channel" value="channel" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="376" y="1006" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="channel_0" value="PK  channel_id  smallint NN" parent="channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="channel_1" value="UK  channel_name  text NN" parent="channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response" value="company_response" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="367" y="1146" width="178" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_0" value="PK  response_id  smallint NN" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_1" value="UK  response_name  text NN" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_2" value="is_monetary_relief  boolean NN" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="company_response_3" value="is_any_relief  boolean NN" parent="company_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response" value="public_response" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="361" y="1321" width="189" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response_0" value="PK  public_response_id  smallint NN" parent="public_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="public_response_1" value="UK  public_response_text  text NN" parent="public_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="189" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tag" value="tag" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="746" y="1087" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_0" value="PK  tag_id  smallint NN" parent="tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_1" value="UK  tag_name  text NN" parent="tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint" value="complaint" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="715" y="663" width="200" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_0" value="PK  complaint_id  bigint NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_1" value="date_received  date NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_2" value="date_sent_to_company  date NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_3" value="FK  company_id  integer NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_4" value="FK  sub_product_id  smallint NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="104" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_5" value="FK  issue_id  smallint NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="124" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_6" value="FK  sub_issue_id  smallint" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="144" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_7" value="FK  state_code  char(2)" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="164" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_8" value="FK  channel_id  smallint NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="184" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_9" value="FK  response_id  smallint NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="204" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_10" value="FK  public_response_id  smallint" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="224" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_11" value="timely_response  boolean NN" parent="complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="244" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag" value="complaint_tag" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1075" y="929" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag_0" value="PK/FK  complaint_id  bigint NN" parent="complaint_tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="complaint_tag_1" value="PK/FK  tag_id  smallint NN" parent="complaint_tag" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="channel_id" parent="1" edge="1" source="channel" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="issue-fact" edge="1" parent="1" source="issue" target="fact" style="edgeStyle=orthogonalEdgeStyle;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e1" value="company_id" parent="1" edge="1" source="company" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="note" parent="1" vertex="1" value="SUM pada ketiga ukuran. Persentase tepat waktu = 1 − SUM(late) / SUM(complaints). Tanggal = awal bulan." style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="488" width="1160" height="58" />
+        <mxCell id="e2" value="issue_id" parent="1" edge="1" source="issue" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="public_response_id" parent="1" edge="1" source="public_response" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="response_id" parent="1" edge="1" source="company_response" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="state_code" parent="1" edge="1" source="state" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="sub_issue_id, issue_id" parent="1" edge="1" source="sub_issue" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="sub_product_id" parent="1" edge="1" source="sub_product" target="complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="complaint_id" parent="1" edge="1" source="complaint" target="complaint_tag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="tag_id" parent="1" edge="1" source="tag" target="complaint_tag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="issue_id" parent="1" edge="1" source="issue" target="sub_issue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="product_id" parent="1" edge="1" source="product" target="sub_product" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="Lineage">
-    <mxGraphModel grid="0" pageWidth="1200" pageHeight="620">
+  <diagram name="3 Star schema" id="3 Star schema">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" vertex="1" value="03   /   Alur data     •     Dari aduan ke keputusan" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fillColor=#172F46;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="10" width="1160" height="65" />
+        <mxCell id="fact_complaint" value="fact_complaint" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="446" y="410" width="207" height="324" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" parent="1" vertex="1" value="CFPB 2024   /   Hanya agregat keluar dari proses lokal. Panah menunjukkan urutan transformasi, bukan akses langsung." style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="75" width="1160" height="55" />
+        <mxCell id="fact_complaint_0" value="PK  complaint_id  bigint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="207" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="s0" parent="1" vertex="1" value="01   Sumber privat&#10;23.074 aduan" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="165" width="245" height="95" />
+        <mxCell id="fact_complaint_1" value="FK  date_key  integer NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="207" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="s1" parent="1" vertex="1" value="02   Staging lokal&#10;Profil &amp; validasi" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="315" y="165" width="245" height="95" />
+        <mxCell id="fact_complaint_2" value="FK  product_key  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="207" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="s0-s1" edge="1" parent="1" source="s0" target="s1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="fact_complaint_3" value="FK  issue_key  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_4" value="FK  company_key  integer NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="104" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_5" value="FK  geography_key  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="124" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_6" value="FK  channel_key  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="144" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_7" value="FK  response_key  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="164" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_8" value="complaint_count  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="184" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_9" value="late_flag  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="204" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_10" value="monetary_relief_flag  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="224" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_11" value="any_relief_flag  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="244" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_12" value="older_american_flag  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="264" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_13" value="servicemember_flag  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="284" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_complaint_14" value="days_to_company  smallint NN" parent="fact_complaint" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="304" width="207" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date" value="dim_date" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="954" y="506" width="161" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_0" value="PK  date_key  integer NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_1" value="UK  full_date  date NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_2" value="month_start  date NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_3" value="month_number  smallint NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_4" value="quarter  smallint NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="104" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_5" value="iso_weekday  smallint NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="124" width="161" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_product" value="dim_product" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="356" y="1007" width="179" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_product_0" value="PK  product_key  smallint NN" parent="dim_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="179" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_product_1" value="product_name  text NN" parent="dim_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="179" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_product_2" value="sub_product_name  text NN" parent="dim_product" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="179" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue" value="dim_issue" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="30" y="304" width="170" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue_0" value="PK  issue_key  smallint NN" parent="dim_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue_1" value="issue_id  smallint NN" parent="dim_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue_2" value="sub_issue_id  smallint" parent="dim_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue_3" value="issue_name  text NN" parent="dim_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_issue_4" value="sub_issue_name  text" parent="dim_issue" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="104" width="170" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_company" value="dim_company" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="770" y="164" width="163" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_company_0" value="PK  company_key  integer NN" parent="dim_company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_company_1" value="company_name  text NN" parent="dim_company" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_geography" value="dim_geography" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="364" y="53" width="163" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_geography_0" value="PK  geography_key  smallint NN" parent="dim_geography" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_geography_1" value="UK  state_code  char(2)" parent="dim_geography" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_geography_2" value="state_name  text NN" parent="dim_geography" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_geography_3" value="census_region  text NN" parent="dim_geography" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="163" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_channel" value="dim_channel" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="33" y="753" width="160" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_channel_0" value="PK  channel_key  smallint NN" parent="dim_channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_channel_1" value="channel_name  text NN" parent="dim_channel" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_response" value="dim_response" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="767" y="902" width="178" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_response_0" value="PK  response_key  smallint NN" parent="dim_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;fontStyle=4;">
+          <mxGeometry y="24" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_response_1" value="response_name  text NN" parent="dim_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="44" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_response_2" value="is_monetary_relief  boolean NN" parent="dim_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="64" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_response_3" value="is_any_relief  boolean NN" parent="dim_response" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="84" width="178" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="channel_key" parent="1" edge="1" source="dim_channel" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s2" parent="1" vertex="1" value="03   Pembersihan&#10;UTC, status, minimisasi" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="620" y="165" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s1-s2" edge="1" parent="1" source="s1" target="s2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e1" value="company_key" parent="1" edge="1" source="dim_company" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s3" parent="1" vertex="1" value="04   1NF&#10;260 grup atomik" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="925" y="165" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s2-s3" edge="1" parent="1" source="s2" target="s3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e2" value="date_key" parent="1" edge="1" source="dim_date" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s4" parent="1" vertex="1" value="05   2NF&#10;Pisahkan label" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="925" y="300" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s3-s4" edge="1" parent="1" source="s3" target="s4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e3" value="geography_key" parent="1" edge="1" source="dim_geography" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s5" parent="1" vertex="1" value="06   3NF&#10;Uji dependensi" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="620" y="300" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s4-s5" edge="1" parent="1" source="s4" target="s5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e4" value="issue_key" parent="1" edge="1" source="dim_issue" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s6" parent="1" vertex="1" value="07   PostgreSQL&#10;Fakta + dua dimensi" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="315" y="300" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s5-s6" edge="1" parent="1" source="s5" target="s6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e5" value="product_key" parent="1" edge="1" source="dim_product" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s7" parent="1" vertex="1" value="08   Mart SQL&#10;Uji join dua arah" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="300" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s6-s7" edge="1" parent="1" source="s6" target="s7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e6" value="response_key" parent="1" edge="1" source="dim_response" target="fact_complaint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;dashed=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s8" parent="1" vertex="1" value="09   Sheets&#10;Pivot &amp; validasi" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="10" y="435" width="245" height="95" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4 Data lineage" id="4 Data lineage">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="src" value="CFPB Consumer Complaint Database" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="69" y="126" width="160" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="s7-s8" edge="1" parent="1" source="s7" target="s8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="src_0" value="public API · CC0" parent="src" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="raw" value="Raw extract" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="304" y="131" width="166" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_0" value="23,074 rows × 15 · SHA-256 · private" parent="raw" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="166" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value="Public raw layer" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="315" y="306" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="pub_0" value="ZIP code removed · 14 columns" parent="pub" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="clean" value="Clean CSV" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="594" y="306" width="169" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="clean_0" value="&amp;#x27;None&amp;#x27; → NULL · UM code · ISO dates" parent="clean" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="169" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="stage" value="PostgreSQL staging" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="600" y="474" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="stage_0" value="complaint_id unique · 23,074 rows" parent="stage" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nf" value="3NF model (12 tables)" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="887" y="474" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="nf_0" value="PK · FK · UK · CHECK · lossless" parent="nf" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="star" value="Star schema" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1159" y="474" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="star_0" value="fact_complaint + 7 dimensions" parent="star" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="mart" value="reporting_mart view" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1427" y="474" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mart_0" value="1 row per complaint · 20 columns" parent="mart" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sheet" value="Google Sheets" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1429" y="642" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="sheet_0" value="7 tabs · formulas · 15 QA checks" parent="sheet" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="looker" value="Looker Studio" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1696" y="642" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="looker_0" value="4 pages · default all / 2024" parent="looker" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ins" value="Management insights" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=24;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;collapsible=0;html=1;">
+          <mxGeometry x="1938" y="642" width="160" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ins_0" value="late-response concentration" parent="ins" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#000000;html=1;">
+          <mxGeometry y="24" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" parent="1" edge="1" source="src" target="raw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s9" parent="1" vertex="1" value="10   Looker Studio&#10;Filter bulan dan produk" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="315" y="435" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s8-s9" edge="1" parent="1" source="s8" target="s9" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e1" value="" parent="1" edge="1" source="raw" target="pub" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s10" parent="1" vertex="1" value="11   Insight&#10;Prioritas layanan" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#FFFFFF;fillColor=#096C69;strokeColor=none;">
-          <mxGeometry as="geometry" x="620" y="435" width="245" height="95" />
-        </mxCell>
-        <mxCell id="s9-s10" edge="1" parent="1" source="s9" target="s10" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e2" value="" parent="1" edge="1" source="pub" target="clean" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s11" parent="1" vertex="1" value="12   Tinjauan&#10;Uji tindak lanjut" style="rounded=0;whiteSpace=wrap;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172F46;fillColor=#ECF4F6;strokeColor=none;">
-          <mxGeometry as="geometry" x="925" y="435" width="245" height="95" />
+        <mxCell id="e3" value="" parent="1" edge="1" source="clean" target="stage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="s10-s11" edge="1" parent="1" source="s10" target="s11" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#096C69;strokeWidth=2;">
+        <mxCell id="e4" value="" parent="1" edge="1" source="stage" target="nf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" parent="1" edge="1" source="nf" target="star" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" parent="1" edge="1" source="star" target="mart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" parent="1" edge="1" source="mart" target="sheet" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" parent="1" edge="1" source="sheet" target="looker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" parent="1" edge="1" source="looker" target="ins" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontFamily=Arial;fontSize=9;startArrow=none;startFill=0;endArrow=block;endFill=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
