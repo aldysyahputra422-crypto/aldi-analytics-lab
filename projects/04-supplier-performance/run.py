@@ -235,9 +235,7 @@ def build(database, persist):
 
     with psycopg.connect(dbname=database, host="/var/run/postgresql") as conn:
         schema = sql("schema")
-        if persist:
-            conn.execute("DROP SCHEMA IF EXISTS p04 CASCADE;")
-        else:
+        if not persist:
             schema = schema.replace("p04", "check_" + uuid.uuid4().hex)
         conn.execute(schema)
         for name in ["create_tables", "constraints"]:
