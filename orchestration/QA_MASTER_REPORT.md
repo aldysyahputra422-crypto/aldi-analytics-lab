@@ -30,4 +30,4 @@ Versi agregat 260 baris ditolak pemilik; lihat [audit](../projects/09-consumer-i
 |F|PASS|[Workbook](../projects/09-consumer-intelligence/03-spreadsheet/CFPB-2024.xlsx) 7 tab; ekspor Google Sheet cocok dengan mart (23.074 baris, 0 sel berbeda). Sheet terbuka tanpa login, hanya lihat.|
 |G|PASS|[Rekonsiliasi Looker](../projects/09-consumer-intelligence/07-looker-studio/RECONCILIATION.md): 4 halaman, filter, lintas-filter, Reset, tampilan kosong; diuji tanpa login.|
 |H|PASS|[Temuan](../projects/09-consumer-intelligence/docs/BUSINESS_INSIGHTS.md) dan [batas](../projects/09-consumer-intelligence/docs/LIMITATIONS.md).|
-|I|BLOCKED|[Manifes](../projects/09-consumer-intelligence/docs/publication.md): Google dan Drive terbuka tanpa login. Menunggu video baru, red-team review dan rute Astro.|
+|I|BLOCKED|[Manifes](../projects/09-consumer-intelligence/docs/publication.md): Sheet, Looker, video baru 104 detik, PDF, empat ERD dan draw.io terbuka dan terunduh tanpa login. Menunggu red-team review dan rute Astro.|
