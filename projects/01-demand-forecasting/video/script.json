@@ -1,0 +1,87 @@
+[
+  [
+    "problem",
+    "In City 3, forty percent of store-product days ran out of stock in one week.",
+    "Di Kota 3, empat puluh persen hari toko-produk mengalami kekosongan stok dalam satu minggu."
+  ],
+  [
+    "problem",
+    "Reorder from raw sales alone, and empty shelves look like low demand.",
+    "Pesan ulang dari penjualan mentah saja, maka rak kosong terlihat seperti permintaan rendah."
+  ],
+  [
+    "solution",
+    "We built a reproducible pipeline on 18,536 City 3 rows across 101 stores and 173 products.",
+    "Kami membangun pipeline yang dapat diulang pada 18.536 baris Kota 3 di 101 toko dan 173 produk."
+  ],
+  [
+    "solution",
+    "Two leakage-free baselines were tested from training history only: Lag-7 and four-week average MA4.",
+    "Dua baseline tanpa kebocoran diuji hanya dari histori train: Lag-7 dan rata-rata empat pekan MA4."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, raw data flags 24-hour vectors in blue, full stockouts in yellow, and zero discounts in orange.",
+    "Di Google Sheets, data mentah menandai vektor 24 jam biru, kosong seharian kuning, dan diskon nol oranye."
+  ],
+  [
+    "sheets",
+    "The cleaning log records real before-and-after counts, including 32 zero-discount rows flagged without imputation.",
+    "Log pembersihan mencatat angka sebelum-dan-sesudah nyata, termasuk 32 baris diskon nol yang ditandai tanpa imputasi."
+  ],
+  [
+    "sheets",
+    "1NF unpacks 444,864 hourly rows, 2NF separates store weather, and 3NF splits the five-level product hierarchy.",
+    "1NF mengurai 444.864 baris per jam, 2NF memisahkan cuaca toko, dan 3NF memecah hierarki produk lima tingkat."
+  ],
+  [
+    "sheets",
+    "The QA tab reconciles every workbook total against PostgreSQL with zero mismatches.",
+    "Tab QA mencocokkan seluruh total workbook terhadap PostgreSQL dengan nol selisih."
+  ],
+  [
+    "drawio",
+    "In draw.io, the physical ERD documents 11 third-normal-form tables guarded by eight negative constraint tests.",
+    "Di draw.io, Physical ERD mendokumentasikan 11 tabel 3NF yang dikawal delapan uji negatif constraint."
+  ],
+  [
+    "drawio",
+    "The star schema feeds a clean reporting mart at one row per store, product, and date.",
+    "Star schema mengalirkan data ke reporting mart bersih dengan satu baris per toko, produk, dan tanggal."
+  ],
+  [
+    "looker",
+    "On Looker, MA4 cuts error to 54.56 percent WAPE versus 60.77 percent for Lag-7.",
+    "Di Looker, MA4 menurunkan galat ke WAPE 54,56 persen dibanding 60,77 persen pada Lag-7."
+  ],
+  [
+    "looker",
+    "Overall bias looks tiny at minus 1.66 percent, yet stockout days jump to 70.93 percent WAPE.",
+    "Bias keseluruhan tampak tipis di minus 1,66 persen, namun hari kosong melonjak ke WAPE 70,93 persen."
+  ],
+  [
+    "looker",
+    "Filter to Management Group 6: it drives 62.24 percent of total error, led by SKU 92 and Store 113.",
+    "Filter ke Management Group 6: kelompok ini menyumbang 62,24 persen galat, dipimpin SKU 92 dan Store 113."
+  ],
+  [
+    "action",
+    "Review MG 6 SKUs 92, 316, and 280 first, and pre-load Store 113 and Store 429 before weekends.",
+    "Telaah SKU 92, 316, dan 280 di MG 6 dulu, lalu tambah stok Store 113 dan Store 429 sebelum akhir pekan."
+  ],
+  [
+    "action",
+    "Flag series with three or four recent stockout days so censored history does not drag orders down.",
+    "Tandai seri dengan tiga atau empat hari kosong terakhir agar histori tersensor tidak menurunkan pesanan."
+  ],
+  [
+    "caveat",
+    "One caveat: sale amount is a normalized index without supplier lead times, showing where to act, not root causes.",
+    "Satu batas: sale amount adalah indeks tanpa waktu kirim pemasok, jadi ini menunjukkan lokasi prioritas, bukan penyebab."
+  ],
+  [
+    "end",
+    "Every number comes from reproducible SQL on observational data. Full code and workbook are in the repository.",
+    "Setiap angka berasal dari SQL yang dapat diulang pada data observasi. Kode dan workbook lengkap ada di repositori."
+  ]
+]
