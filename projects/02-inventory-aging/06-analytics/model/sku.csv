@@ -1,0 +1,41 @@
+sku_code,sku_name,category_id,zone_id,uom
+SKU-001,Susu UHT Full Cream 1L (Sim),4,1,karton
+SKU-002,Susu UHT Cokelat 1L (Sim),4,1,karton
+SKU-003,Yogurt Minum Stroberi 250ml (Sim),4,1,dus
+SKU-004,Yogurt Plain Cup 500g (Sim),4,1,dus
+SKU-005,Keju Cheddar Blok 165g (Sim),4,1,pak
+SKU-006,Mentega Tawar 200g (Sim),4,1,pak
+SKU-007,Krim Masak Cair 500ml (Sim),4,1,karton
+SKU-008,Susu Pasteurisasi 950ml (Sim),4,1,karton
+SKU-009,Susu Almond Tanpa Gula 1L (Sim),4,1,karton
+SKU-010,Minuman Probiotik 5x65ml (Sim),4,1,pak
+SKU-011,Jus Jeruk Dingin 1L (Sim),3,1,karton
+SKU-012,Kopi Susu Botol 250ml (Sim),3,1,dus
+SKU-013,Teh Hijau Dingin 500ml (Sim),3,1,dus
+SKU-014,Teh Melati Botol 350ml (Sim),3,2,dus
+SKU-015,Air Mineral Botol 600ml (Sim),3,2,dus
+SKU-016,Minuman Isotonik 500ml (Sim),3,2,dus
+SKU-017,Teh Lemon Kotak 250ml (Sim),3,2,karton
+SKU-018,Sari Kacang Hijau 250ml (Sim),3,2,karton
+SKU-019,Kopi Hitam Kaleng 240ml (Sim),3,2,dus
+SKU-020,Air Kelapa Kemasan 330ml (Sim),3,2,karton
+SKU-021,Keripik Kentang Asin 120g (Sim),2,2,dus
+SKU-022,Keripik Singkong Balado 150g (Sim),2,2,dus
+SKU-023,Biskuit Gandum 250g (Sim),2,2,pak
+SKU-024,Wafer Cokelat 140g (Sim),2,2,pak
+SKU-025,Kacang Panggang 180g (Sim),2,2,pak
+SKU-026,Krekers Keju 200g (Sim),2,3,pak
+SKU-027,Granola Bar Madu 6x30g (Sim),2,3,pak
+SKU-028,Biskuit Kelapa 300g (Sim),2,3,dus
+SKU-029,Keripik Pisang Manis 160g (Sim),2,3,dus
+SKU-030,Cokelat Batang Susu 90g (Sim),2,3,pak
+SKU-031,Kecap Manis Botol 520ml (Sim),1,3,dus
+SKU-032,Saus Sambal Ekstra 335ml (Sim),1,3,dus
+SKU-033,Saus Tomat Botol 335ml (Sim),1,3,dus
+SKU-034,Saus Tiram 270ml (Sim),1,3,dus
+SKU-035,Minyak Wijen 150ml (Sim),1,3,pak
+SKU-036,Kaldu Ayam Bubuk 250g (Sim),1,3,pak
+SKU-037,Sambal Terasi Sachet 10x20g (Sim),1,3,pak
+SKU-038,Bumbu Rendang Instan 50g (Sim),1,3,pak
+SKU-039,Cuka Makan Botol 650ml (Sim),1,3,dus
+SKU-040,Lada Putih Bubuk 100g (Sim),1,3,pak
