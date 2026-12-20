@@ -1,0 +1,4 @@
+scenario,tests,fails,passes,fail_rate,pass_rate
+Default (semua data),1567,104,1463,0.066369,0.933631
+Minggu penuh & basis >=30 (W31-W41),1439,98,1341,0.068103,0.931897
+Agustus 2008 + Shift Pagi (08-15),191,16,175,0.083770,0.916230

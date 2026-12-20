@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:06,400
+Saat tingkat gagal naik, tim mutu harus membedakan pergeseran proses nyata dari sampel kecil.
+
+2
+00:00:06,800 --> 00:00:18,133
+Di UCI SECOM, 1.567 uji semikonduktor berjalan empat belas minggu, dan minggu dua puluh sembilan mencatat 23,1 persen gagal hanya dari tiga belas uji.
+
+3
+00:00:19,033 --> 00:00:27,333
+Saya membangun alur yang dapat diulang dari arsip UCI terverifikasi ke PostgreSQL, workbook sepuluh tab, dan dashboard Looker satu halaman.
+
+4
+00:00:27,733 --> 00:00:34,600
+Setiap baris menyimpan satu hasil uji, menandai minggu parsial, minggu di bawah tiga puluh uji, dan cap waktu berulang.
+
+5
+00:00:38,400 --> 00:00:46,833
+Di Google Sheets, tab mentah menandai tanggal non-ISO dengan oranye, label berkode dengan kuning, dan enam puluh lima cap waktu berulang dengan biru.
+
+6
+00:00:47,233 --> 00:00:53,633
+Log pembersihan memasangkan setiap aturan dengan baris sebelum dan sesudah nyata, tanpa baris dihapus atau diimputasi.
+
+7
+00:00:54,033 --> 00:01:03,167
+Normalisasi berjalan dari 1NF melewati 2NF—tanpa pemecahan pada kunci tunggal—menjadi lima tabel 3NF dan satu tabel fakta.
+
+8
+00:01:03,567 --> 00:01:10,200
+Dua belas pemeriksaan QA named range merekonsiliasi seluruh jumlah dan rasio workbook terhadap PostgreSQL dengan nol selisih.
+
+9
+00:01:12,800 --> 00:01:21,300
+Model draw.io menampilkan skema 3NF logis dan fisik, didukung sepuluh uji negatif constraint di PostgreSQL.
+
+10
+00:01:21,700 --> 00:01:27,267
+Halaman star schema dan lineage menelusuri setiap metrik dari arsip mentah hingga dashboard.
+
+11
+00:01:29,867 --> 00:01:41,233
+Looker Studio mengonfirmasi 1.567 uji, 104 gagal, tingkat gagal 6,64 persen, dan yield 93,36 persen.
+
+12
+00:01:41,633 --> 00:01:51,367
+Disaring ke minggu penuh minimal tiga puluh uji, minggu tiga puluh satu memuncak di 20,83 persen, menembus batas tiga sigma 17,42 persen.
+
+13
+00:01:51,767 --> 00:02:04,667
+Minggu tiga puluh satu hingga tiga puluh empat menampung 53 dari 104 gagal—51 persen—dan setelah lima minggu stabil di 3,07 persen, minggu empat puluh naik lagi ke 8,88 persen.
+
+14
+00:02:05,067 --> 00:02:10,633
+Tabel pengecualian menempatkan dua puluh Agustus dan lima Oktober teratas, masing-masing enam gagal.
+
+15
+00:02:12,033 --> 00:02:26,700
+Picu audit hanya pada minggu penuh minimal tiga puluh uji di atas batas baseline stabil, audit catatan proses minggu tiga puluh satu sampai tiga puluh empat dan minggu empat puluh, serta fokuskan serah-terima Minggu di 10,55 persen alih-alih mengubah shift.
+
+16
+00:02:27,400 --> 00:02:38,200
+SECOM tidak memiliki kolom mesin, operator, dan penyebab, serta 590 sinyal anonim dikecualikan. Ini menunjukkan kapan gagal naik, bukan mengapa, dan bukan OEE.
+
+17
+00:02:39,100 --> 00:02:45,567
+Setiap angka dapat direproduksi ulang dari repositori, skrip SQL, dan snapshot UCI terverifikasi.

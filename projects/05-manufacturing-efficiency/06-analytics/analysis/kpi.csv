@@ -1,0 +1,2 @@
+tests,fails,passes,fail_rate,pass_rate,active_days,calendar_days,weeks,full_adequate_weeks,duplicate_ts_rows
+1567,104,1463,0.066369,0.933631,86,91,14,11,65
