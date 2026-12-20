@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:11,767
+Pada 2017, 45.101 pesanan e-commerce Brasil melintasi 27 negara bagian, dan 2.453 tiba melewati tanggal estimasi.
+
+2
+00:00:12,167 --> 00:00:18,800
+Ketepatan kirim 94,35 persen tampak sehat, tetapi menyembunyikan di mana pemenuhan benar-benar terganggu.
+
+3
+00:00:19,700 --> 00:00:25,367
+Proyek ini menjawab satu pertanyaan: periode dan wilayah mana perlu tinjauan kiriman terlambat lebih dulu?
+
+4
+00:00:25,767 --> 00:00:33,933
+Kami membangun pipeline dari data Olist ke PostgreSQL, workbook sepuluh tab, ERD, dan dasbor satu halaman.
+
+5
+00:00:37,733 --> 00:00:45,933
+Di Google Sheets, data mentah menandai masalah nyata: kuning untuk tanggal kosong, oranye untuk konflik timestamp, biru untuk estimasi tengah malam.
+
+6
+00:00:46,333 --> 00:00:53,967
+Log pembersihan mencatat setiap perubahan sebelum-sesudah dengan ID pesanan asli, termasuk dua pesanan delivered tanpa tanggal terima.
+
+7
+00:00:54,367 --> 00:01:05,733
+Kami menormalisasi bertahap dari 1NF ke 3NF, memisahkan 43.713 akun pelanggan, 27 negara bagian IBGE, dan 8 status.
+
+8
+00:01:06,133 --> 00:01:12,033
+Pada tab QA, seluruh total workbook direkonsiliasi terhadap PostgreSQL dengan nol selisih.
+
+9
+00:01:14,633 --> 00:01:23,233
+Di draw.io, ERD logis dan fisik memetakan lima tabel 3NF dengan foreign key ketat dan delapan uji negatif.
+
+10
+00:01:23,633 --> 00:01:28,100
+Star schema empat tabel lalu menggerakkan reporting mart pada grain satu baris per pesanan.
+
+11
+00:01:30,700 --> 00:01:41,967
+Di Looker Studio, kartu KPI meringkas 45.101 pesanan, 5,65 persen kiriman terlambat, dan rata-rata lead time 12,98 hari.
+
+12
+00:01:42,367 --> 00:01:49,000
+Tren bulanan bertahan di tiga sampai empat persen hingga September, lalu melonjak ke 12,40 persen di November.
+
+13
+00:01:49,400 --> 00:01:59,233
+November dan Desember memegang 53,61 persen kiriman terlambat, dan Rio de Janeiro mencapai 25,14 persen terlambat di dua bulan itu.
+
+14
+00:01:59,633 --> 00:02:07,833
+Grafik wilayah menunjukkan Nordeste menonjol sepanjang tahun di 10,95 persen terlambat, dipimpin Alagoas di 20,71 persen.
+
+15
+00:02:09,233 --> 00:02:17,633
+Tiga aksi konkret: audit kapasitas puncak Rio, pasang peringatan bulanan sepuluh persen per wilayah, dan kalibrasi ulang estimasi Nordeste.
+
+16
+00:02:18,333 --> 00:02:25,667
+Satu catatan: Olist tidak memuat nama kurir dan percobaan antar, sehingga analisis ini menunjukkan titik audit, bukan sebab kausal.
+
+17
+00:02:26,567 --> 00:02:33,867
+Seluruh kode, uji SQL, workbook, dan PDF satu halaman terbuka di repositori untuk reproduksi penuh.

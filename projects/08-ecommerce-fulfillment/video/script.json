@@ -51,8 +51,8 @@
   ],
   [
     "looker",
-    "In Looker Studio, five KPI cards summarize 45,101 orders, 5.65 percent late deliveries, and a 12.98-day average lead time.",
-    "Di Looker Studio, lima kartu KPI meringkas 45.101 pesanan, 5,65 persen kiriman terlambat, dan rata-rata lead time 12,98 hari."
+    "In Looker Studio, the KPI cards summarize 45,101 orders, 5.65 percent late deliveries, and a 12.98-day average lead time.",
+    "Di Looker Studio, kartu KPI meringkas 45.101 pesanan, 5,65 persen kiriman terlambat, dan rata-rata lead time 12,98 hari."
   ],
   [
     "looker",
@@ -61,13 +61,13 @@
   ],
   [
     "looker",
-    "Filter to November and December: those two months hold 53.61 percent of all late orders, with Rio de Janeiro at 25.14 percent.",
-    "Saring ke November dan Desember: dua bulan itu memegang 53,61 persen kiriman terlambat, dengan Rio de Janeiro di 25,14 persen."
+    "November and December hold 53.61 percent of all late orders, and Rio de Janeiro reaches 25.14 percent late in those two months.",
+    "November dan Desember memegang 53,61 persen kiriman terlambat, dan Rio de Janeiro mencapai 25,14 persen terlambat di dua bulan itu."
   ],
   [
     "looker",
-    "Sort the exception table by late rate, and Nordeste stands out year-round at 10.95 percent, led by Alagoas at 20.71 percent.",
-    "Urutkan tabel pengecualian menurut tingkat terlambat, dan Nordeste menonjol di 10,95 persen, dipimpin Alagoas di 20,71 persen."
+    "The region chart shows Nordeste standing out year-round at 10.95 percent late, led by Alagoas at 20.71 percent.",
+    "Grafik wilayah menunjukkan Nordeste menonjol sepanjang tahun di 10,95 persen terlambat, dipimpin Alagoas di 20,71 persen."
   ],
   [
     "action",
