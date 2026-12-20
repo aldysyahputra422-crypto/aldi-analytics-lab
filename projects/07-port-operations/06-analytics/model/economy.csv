@@ -1,0 +1,24 @@
+economy_code,economy_name,region_code,is_world
+0000,World,GLB,True
+036,Australia,OCN,False
+124,Canada,NAM,False
+156,China,EAS,False
+191,Croatia,EUR,False
+208,Denmark,EUR,False
+251,France,EUR,False
+276,Germany,EUR,False
+300,Greece,EUR,False
+360,Indonesia,SEA,False
+380,Italy,EUR,False
+392,Japan,EAS,False
+410,"Korea, Republic of",EAS,False
+528,Netherlands (Kingdom of the),EUR,False
+579,Norway,EUR,False
+608,Philippines,SEA,False
+643,Russian Federation,EUR,False
+702,Singapore,SEA,False
+724,Spain,EUR,False
+752,Sweden,EUR,False
+792,Türkiye,EUR,False
+842,United States of America,NAM,False
+926,United Kingdom,EUR,False

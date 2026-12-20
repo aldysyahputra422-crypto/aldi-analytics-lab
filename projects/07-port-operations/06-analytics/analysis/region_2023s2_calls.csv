@@ -1,0 +1,6 @@
+benchmark_group,economies,all_ships_calls,specific_markets_calls_sum,container_calls,dry_bulk_calls,liquid_bulk_calls
+Benchmark Global,1,2461711,2461711,247593,143686,280862
+Eropa,13,1284407,1284407,40432,16748,84365
+Asia-Pasifik,4,357654,357654,73676,58460,59591
+Amerika Utara,2,205705,205705,10886,15903,13908
+ASEAN,3,162588,162588,20607,8026,34341

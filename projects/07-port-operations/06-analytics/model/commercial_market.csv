@@ -1,0 +1,10 @@
+market_code,market_name,segment_code,is_all_ships
+00,All ships,ALL,True
+01,Passenger ships,PAX,False
+02,Liquid bulk carriers,LIQ,False
+03,Container ships,CNT,False
+04,Dry breakbulk carriers,DRY,False
+05,Dry bulk carriers,DRY,False
+06,Roll-on/roll-off ships,PAX,False
+07,Liquefied petroleum gas carriers,LIQ,False
+08,Liquefied natural gas carriers,LIQ,False
