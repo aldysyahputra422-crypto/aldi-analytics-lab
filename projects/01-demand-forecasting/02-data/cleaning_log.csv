@@ -1,0 +1,8 @@
+rule,column,rows_affected,action
+C1,"city_id, dt",18536,"Locked row-level scope to City 3 eval window (2024-06-26..2024-07-02) from 350,000 eval rows"
+C2,"hours_sale, hours_stock_status",18536,"24-value arrays separated from daily table and expanded to 444,864 atomic 1NF rows"
+C3,discount,32,discount = 0.0 retained without imputation; flagged via discount_zero_flag = 1
+C4,"activity_flag, discount",62,activity_flag = 1 with discount = 1.0 retained and documented as non-price promo
+C5,stock_hour6_22_cnt,1976,Full daytime stockout (16/16 hours) flagged via full_day_oos_flag = 1; sales censored
+C6,"sale_amount, stock_hour6_22_cnt",1742,Zero-sale rows on stockout days retained (not dropped); flagged via zero_sale_flag
+C7,"pred_lag7, pred_ma4",18536,Baselines joined strictly from train.parquet (2024-05-29..2024-06-25); zero eval leakage

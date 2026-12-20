@@ -1,0 +1,6 @@
+rule,column,rows_affected,action
+C1,raw_timestamp,1567,Double quotes stripped; DD/MM/YYYY HH:MM:SS parsed to ISO timestamp
+C2,source_row,1567,1-based file order assigned as surrogate PK (65 rows share 32 repeated timestamps)
+C3,raw_label,1567,Numeric code -1/1 mapped to outcome_label Lolos/Gagal
+C4,"test_date, test_time, hour_of_day",1567,"Calendar date, time and hour extracted from ISO timestamp"
+C5,secom.data (590 signals),1567,Unnamed sensor signals excluded per CONTRACT.md

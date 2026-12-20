@@ -1,0 +1,10 @@
+public_response_id,public_response_text
+1,Company believes complaint caused principally by actions of third party outside the control or direction of the company
+2,Company believes complaint is the result of an isolated error
+3,Company believes complaint represents an opportunity for improvement to better serve consumers
+4,Company believes it acted appropriately as authorized by contract or law
+5,Company believes the complaint is the result of a misunderstanding
+6,Company believes the complaint provided an opportunity to answer consumer's questions
+7,Company can't verify or dispute the facts in the complaint
+8,Company disputes the facts presented in the complaint
+9,Company has responded to the consumer and the CFPB and chooses not to provide a public response

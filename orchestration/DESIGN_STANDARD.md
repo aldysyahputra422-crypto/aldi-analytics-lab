@@ -1,0 +1,9 @@
+# Aturan visual | draf sebelum pilot
+
+**Sheets.** Gunakan `00_README` untuk keputusan, sumber, lisensi, waktu cakupan, unit dan cara menelusuri hasil. Urutkan data aman, profil/log, bukti 1–3NF dan dependensi, entitas, kamus dan relasi, pivot, `10_REPORTING_MART`, validasi. Gabungkan dokumentasi yang berulang, jangan menggandakan tabel yang sudah normal. Kolom data tunggal, tanpa penggabungan, tanpa baris atau kolom beku, termasuk hasil ekspor. Arial 10–11 pt, putih, judul navy `#172F46`, hasil teal `#096C69`, pengecualian amber `#945307`. Lebar sesuai isi, wrap catatan, filter tabel. Tanggal ISO; `Rp` hanya untuk rupiah. Gunakan rumus lokal relatif sederhana hanya jika informatif, tanpa `$`, `!`, INDIRECT, OFFSET, ARRAYFORMULA atau IF bertingkat. Untuk setiap pivot simpan pertanyaan, pembanding SQL dan interpretasi.
+
+**Diagram.** Satu sumber draw.io yang dapat disunting, tiga halaman: entitas logis, bintang dan aliran. Ekspor SVG dan PNG per halaman. Latar putih, teks arang, kunci tebal, konektor siku-siku Crow’s Foot, keterbacaan lebih penting daripada simetri. Jangan menambah relasi demi contoh.
+
+**Looker Studio.** Ikhtisar terang, navy `#172F46`, teal `#096C69` untuk metrik utama, koral `#B94E46` untuk masalah, pembanding abu-abu. Baris atas: judul keputusan, periode, pembaruan, asal/simulasi. Filter waktu dan kategori yang berlaku. Angka utama, tren, perbandingan, pengecualian: 4–6 visual. Tambah halaman hanya jika diperlukan. Gunakan satuan pada judul; garis waktu berurutan dan batang dimulai dari nol. Jangan tandai penurunan sebagai buruk jika justru baik. Uji tanpa data dan saat disaring.
+
+**Demo.** 60–120 detik, 16:9, tampilan nyata dan bersih dari identitas akun. Masalah → sumber → transformasi dan diagram → interaksi pada laporan → satu temuan, batas dan tindakan. Simpan video di luar Git.

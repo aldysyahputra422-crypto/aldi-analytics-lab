@@ -1,0 +1,11 @@
+id,directory,status,research,owner
+01,projects/01-demand-forecasting,PROJECT_SPEC_LOCKED,FMCG,P01 · Planner
+02,projects/02-inventory-aging,RESEARCHING,Supply,P02 · Kepala gudang
+03,projects/03-trade-promotion,RESEARCHING,FMCG,P03 · Trade marketing
+04,projects/04-supplier-performance,PROJECT_SPEC_LOCKED,Supply,P04 · Manajer pengadaan
+05,projects/05-manufacturing-efficiency,PROJECT_SPEC_LOCKED,FMCG,P05 · Quality control
+06,projects/06-warehouse-distribution,PROJECT_SPEC_LOCKED,Supply,P06 · Supervisor picking
+07,projects/07-port-operations,PROJECT_SPEC_LOCKED,Maritime,P07 · Perencana jaringan
+08,projects/08-ecommerce-fulfillment,PROJECT_SPEC_LOCKED,Commerce,P08 · Operasi marketplace
+09,projects/09-consumer-intelligence,BLOCKED,Consumer,P09 · Kepala layanan
+10,projects/10-customer-retention,PROJECT_SPEC_LOCKED,Commerce,P10 · CRM

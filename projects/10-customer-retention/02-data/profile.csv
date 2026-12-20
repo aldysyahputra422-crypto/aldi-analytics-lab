@@ -1,0 +1,9 @@
+field,raw_non_null,raw_null,raw_distinct
+InvoiceNo,541909,0,25900
+StockCode,541909,0,4070
+Description,540455,1454,4223
+Quantity,541909,0,722
+InvoiceDate,541909,0,23260
+UnitPrice,541909,0,1630
+CustomerID,406829,135080,4372
+Country,541909,0,38

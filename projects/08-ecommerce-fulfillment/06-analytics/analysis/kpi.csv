@@ -1,0 +1,2 @@
+orders,delivered_eval,on_time,late,on_time_pct,late_pct,canceled,cancel_pct,unavailable,states,customer_accounts,avg_lead_time_days,median_lead_time_days,avg_days_late,median_days_late
+45101,43426,40973,2453,94.35,5.65,265,0.59,457,27,43713,12.98,11.0,11.75,7.0

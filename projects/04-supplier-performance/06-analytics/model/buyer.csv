@@ -1,0 +1,554 @@
+buyer_id,buyer_name,buyer_type_code
+B102,PDAM Tirta Mahakam,B
+B105,PDAM Tirta Mangutama Kabupaten Badung,B
+B123,PD BKK Kesugihan Kabupaten Cilacap,B
+B159,PDAM Kabupaten Buleleng,B
+D1,Pemerintah Daerah Provinsi Aceh,D
+D10,Pemerintah Daerah Kabupaten Bireuen,D
+D100,Pemerintah Daerah Kabupaten Majalengka,D
+D1005,Pemerintah Daerah Provinsi Papua Pegunungan,D
+D101,Pemerintah Daerah Kota Bogor,D
+D102,Pemerintah Daerah Kabupaten Bandung Barat,D
+D103,Pemerintah Daerah Kabupaten Cirebon,D
+D105,Pemerintah Daerah Kabupaten Garut,D
+D107,Pemerintah Daerah Kabupaten Bandung,D
+D108,Pemerintah Daerah Kabupaten Bogor,D
+D109,Pemerintah Daerah Kabupaten Purwakarta,D
+D11,Pemerintah Daerah Kabupaten Nagan Raya,D
+D110,Pemerintah Daerah Kabupaten Tasikmalaya,D
+D111,Pemerintah Daerah Kota Cimahi,D
+D113,Pemerintah Daerah Kota Tasikmalaya,D
+D114,Pemerintah Daerah Kota Bekasi,D
+D115,Pemerintah Daerah Kabupaten Bekasi,D
+D116,Pemerintah Daerah Kabupaten Ciamis,D
+D117,Pemerintah Daerah Kabupaten Cianjur,D
+D118,Pemerintah Daerah Kabupaten Sumedang,D
+D119,Pemerintah Daerah Kota Banjar,D
+D12,Pemerintah Daerah Kabupaten Pidie,D
+D121,Pemerintah Daerah Kabupaten Sukabumi,D
+D122,Pemerintah Daerah Provinsi Jawa Tengah,D
+D124,Pemerintah Daerah Kabupaten Banyumas,D
+D126,Pemerintah Daerah Kabupaten Blora,D
+D127,Pemerintah Daerah Kota Tegal,D
+D128,Pemerintah Daerah Kabupaten Kebumen,D
+D129,Pemerintah Daerah Kota Semarang,D
+D130,Pemerintah Daerah Kabupaten Purworejo,D
+D131,Pemerintah Daerah Kabupaten Banjarnegara,D
+D132,Pemerintah Daerah Kabupaten Pekalongan,D
+D133,Pemerintah Daerah Kabupaten Pemalang,D
+D134,Pemerintah Daerah Kabupaten Jepara,D
+D135,Pemerintah Daerah Kabupaten Cilacap,D
+D137,Pemerintah Daerah Kabupaten Boyolali,D
+D138,Pemerintah Daerah Kabupaten Semarang,D
+D139,Pemerintah Daerah Kabupaten Sragen,D
+D14,Pemerintah Daerah Kota Langsa,D
+D140,Pemerintah Daerah Kabupaten Temanggung,D
+D141,Pemerintah Daerah Kabupaten Klaten,D
+D142,Pemerintah Daerah Kabupaten Tegal,D
+D144,Pemerintah Daerah Kabupaten Grobogan,D
+D145,Pemerintah Daerah Kabupaten Kudus,D
+D146,Pemerintah Daerah Kabupaten Magelang,D
+D147,Pemerintah Daerah Kota Surakarta,D
+D148,Pemerintah Daerah Kota Salatiga,D
+D149,Pemerintah Daerah Kabupaten Purbalingga,D
+D15,Pemerintah Daerah Kabupaten Simeulue,D
+D150,Pemerintah Daerah Kabupaten Sukoharjo,D
+D151,Pemerintah Daerah Kabupaten Wonosobo,D
+D152,Pemerintah Daerah Kota Magelang,D
+D153,Pemerintah Daerah Kabupaten Wonogiri,D
+D154,Pemerintah Daerah Kabupaten Demak,D
+D155,Pemerintah Daerah Kabupaten Kendal,D
+D156,Pemerintah Daerah Kabupaten Pati,D
+D158,Pemerintah Daerah Provinsi Jawa Timur,D
+D159,Pemerintah Daerah Kabupaten Banyuwangi,D
+D16,Pemerintah Daerah Kabupaten Aceh Barat Daya,D
+D160,Pemerintah Daerah Kabupaten Sidoarjo,D
+D161,Pemerintah Daerah Kabupaten Madiun,D
+D162,Pemerintah Daerah Kabupaten Sumenep,D
+D164,Pemerintah Daerah Kabupaten Jombang,D
+D165,Pemerintah Daerah Kabupaten Magetan,D
+D166,Pemerintah Daerah Kabupaten Malang,D
+D167,Pemerintah Daerah Kabupaten Nganjuk,D
+D168,Pemerintah Daerah Kabupaten Gresik,D
+D169,Pemerintah Daerah Kabupaten Blitar,D
+D17,Pemerintah Daerah Kabupaten Aceh Singkil,D
+D170,Pemerintah Daerah Kabupaten Mojokerto,D
+D171,Pemerintah Daerah Kabupaten Bojonegoro,D
+D172,Pemerintah Daerah Kabupaten Jember,D
+D173,Pemerintah Daerah Kabupaten Kediri,D
+D174,Pemerintah Daerah Kabupaten Lamongan,D
+D175,Pemerintah Daerah Kabupaten Ngawi,D
+D176,Pemerintah Daerah Kabupaten Situbondo,D
+D177,Pemerintah Daerah Kota Batu,D
+D178,Pemerintah Daerah Kota Blitar,D
+D179,Pemerintah Daerah Kota Madiun,D
+D18,Pemerintah Daerah Kabupaten Aceh Tamiang,D
+D180,Pemerintah Daerah Kota Malang,D
+D181,Pemerintah Daerah Kota Surabaya,D
+D182,Pemerintah Daerah Kabupaten Probolinggo,D
+D183,Pemerintah Daerah Kabupaten Lumajang,D
+D184,Pemerintah Daerah Kota Mojokerto,D
+D185,Pemerintah Daerah Kabupaten Pasuruan,D
+D186,Pemerintah Daerah Kabupaten Sampang,D
+D187,Pemerintah Daerah Kota Kediri,D
+D188,Pemerintah Daerah Kota Probolinggo,D
+D189,Pemerintah Daerah Kabupaten Tuban,D
+D19,Pemerintah Daerah Kabupaten Gayo Lues,D
+D190,Pemerintah Daerah Kabupaten Bondowoso,D
+D191,Pemerintah Daerah Kota Pasuruan,D
+D193,Pemerintah Daerah Kabupaten Pamekasan,D
+D194,Pemerintah Daerah Kabupaten Tulungagung,D
+D195,Pemerintah Daerah Kabupaten Bangkalan,D
+D197,Pemerintah Daerah Provinsi Kalimantan Barat,D
+D198,Pemerintah Daerah Kabupaten Sekadau,D
+D199,Pemerintah Daerah Kota Pontianak,D
+D2,Pemerintah Daerah Kota Banda Aceh,D
+D20,Pemerintah Daerah Kota Subulussalam,D
+D200,Pemerintah Daerah Kota Singkawang,D
+D201,Pemerintah Daerah Kabupaten Ketapang,D
+D202,Pemerintah Daerah Kabupaten Kubu Raya,D
+D204,Pemerintah Daerah Kabupaten Sanggau,D
+D205,Pemerintah Daerah Kabupaten Landak,D
+D206,Pemerintah Daerah Kabupaten Bengkayang,D
+D207,Pemerintah Daerah Kabupaten Kayong Utara,D
+D209,Pemerintah Daerah Kabupaten Kapuas Hulu,D
+D21,Pemerintah Daerah Kabupaten Bener Meriah,D
+D210,Pemerintah Daerah Kabupaten Melawi,D
+D211,Pemerintah Daerah Kabupaten Sintang,D
+D212,Pemerintah Daerah Provinsi Kalimantan Selatan,D
+D213,Pemerintah Daerah Kabupaten Banjar,D
+D214,Pemerintah Daerah Kota Banjarmasin,D
+D215,Pemerintah Daerah Kabupaten Balangan,D
+D216,Pemerintah Daerah Kota Banjarbaru,D
+D217,Pemerintah Daerah Kabupaten Hulu Sungai Utara,D
+D218,Pemerintah Daerah Kabupaten Tanah Laut,D
+D219,Pemerintah Daerah Kabupaten Tabalong,D
+D22,Pemerintah Daerah Kabupaten Aceh Selatan,D
+D220,Pemerintah Daerah Kabupaten Tapin,D
+D221,Pemerintah Daerah Kabupaten Hulu Sungai Selatan,D
+D222,Pemerintah Daerah Kabupaten Tanah Bumbu,D
+D223,Pemerintah Daerah Kabupaten Barito Kuala,D
+D224,Pemerintah Daerah Kabupaten Hulu Sungai Tengah,D
+D225,Pemerintah Daerah Kabupaten Kotabaru,D
+D226,Pemerintah Daerah Provinsi Kalimantan Tengah,D
+D227,Pemerintah Daerah Kabupaten Kotawaringin Timur,D
+D228,Pemerintah Daerah Kabupaten Kotawaringin Barat,D
+D229,Pemerintah Daerah Kabupaten Lamandau,D
+D23,Pemerintah Daerah Kabupaten Aceh Tenggara,D
+D230,Pemerintah Daerah Kabupaten Seruyan,D
+D231,Pemerintah Daerah Kota Palangka Raya,D
+D232,Pemerintah Daerah Kabupaten Barito Utara,D
+D233,Pemerintah Daerah Kabupaten Barito Selatan,D
+D234,Pemerintah Daerah Kabupaten Barito Timur,D
+D235,Pemerintah Daerah Kabupaten Gunung Mas,D
+D236,Pemerintah Daerah Kabupaten Katingan,D
+D237,Pemerintah Daerah Kabupaten Sukamara,D
+D238,Pemerintah Daerah Kabupaten Pulang Pisau,D
+D239,Pemerintah Daerah Kabupaten Kapuas,D
+D24,Pemerintah Daerah Kabupaten Aceh Timur,D
+D240,Pemerintah Daerah Kabupaten Murung Raya,D
+D241,Pemerintah Daerah Provinsi Kalimantan Timur,D
+D242,Pemerintah Daerah Kabupaten Berau,D
+D243,Pemerintah Daerah Kota Samarinda,D
+D244,Pemerintah Daerah Kabupaten Penajam Paser Utara,D
+D245,Pemerintah Daerah Kota Tarakan,D
+D246,Pemerintah Daerah Kabupaten Kutai Kartanegara,D
+D247,Pemerintah Daerah Kabupaten Paser,D
+D248,Pemerintah Daerah Kabupaten Bulungan,D
+D249,Pemerintah Daerah Kota Balikpapan,D
+D25,Pemerintah Daerah Provinsi Bali,D
+D250,Pemerintah Daerah Kabupaten Nunukan,D
+D251,Pemerintah Daerah Kota Bontang,D
+D252,Pemerintah Daerah Kabupaten Kutai Timur,D
+D253,Pemerintah Daerah Kabupaten Malinau,D
+D254,Pemerintah Daerah Kabupaten Tana Tidung,D
+D255,Pemerintah Daerah Kabupaten Kutai Barat,D
+D256,Pemerintah Daerah Provinsi Kepulauan Riau,D
+D257,Pemerintah Daerah Kota Batam,D
+D258,Pemerintah Daerah Kabupaten Karimun,D
+D259,Pemerintah Daerah Kota Tanjung Pinang,D
+D26,Pemerintah Daerah Kabupaten Badung,D
+D260,Pemerintah Daerah Kabupaten Natuna,D
+D262,Pemerintah Daerah Kabupaten Bintan,D
+D263,Pemerintah Daerah Kabupaten Kepulauan Anambas,D
+D264,Pemerintah Daerah Provinsi Lampung,D
+D265,Pemerintah Daerah Kabupaten Pesawaran,D
+D269,Pemerintah Daerah Kota Bandar Lampung,D
+D27,Pemerintah Daerah Kota Denpasar,D
+D270,Pemerintah Daerah Kabupaten Lampung Barat,D
+D271,Pemerintah Daerah Kabupaten Lampung Utara,D
+D272,Pemerintah Daerah Kabupaten Way Kanan,D
+D273,Pemerintah Daerah Kabupaten Lampung Tengah,D
+D274,Pemerintah Daerah Kabupaten Tulang Bawang Barat,D
+D276,Pemerintah Daerah Kabupaten Mesuji,D
+D277,Pemerintah Daerah Kabupaten Tanggamus,D
+D278,Pemerintah Daerah Kabupaten Pringsewu,D
+D279,Pemerintah Daerah Provinsi Maluku,D
+D28,Pemerintah Daerah Kabupaten Jembrana,D
+D280,Pemerintah Daerah Kabupaten Buru,D
+D281,Pemerintah Daerah Kota Ambon,D
+D282,Pemerintah Daerah Kabupaten Maluku Tenggara,D
+D284,Pemerintah Daerah Kabupaten Maluku Tenggara Barat,D
+D285,Pemerintah Daerah Kota Tual,D
+D286,Pemerintah Daerah Kabupaten Seram Bagian Timur,D
+D287,Pemerintah Daerah Kabupaten Maluku Tengah,D
+D288,Pemerintah Daerah Kabupaten Kepulauan Aru,D
+D289,Pemerintah Daerah Kabupaten Buru Selatan,D
+D29,Pemerintah Daerah Kabupaten Bangli,D
+D291,Pemerintah Daerah Provinsi Maluku Utara,D
+D292,Pemerintah Daerah Kabupaten Halmahera Utara,D
+D293,Pemerintah Daerah Kota Ternate,D
+D294,Pemerintah Daerah Kabupaten Halmahera Tengah,D
+D295,Pemerintah Daerah Kabupaten Halmahera Selatan,D
+D296,Pemerintah Daerah Kabupaten Halmahera Barat,D
+D297,Pemerintah Daerah Kabupaten Halmahera Timur,D
+D298,Pemerintah Daerah Kabupaten Kepulauan Sula,D
+D3,Pemerintah Daerah Kota Lhokseumawe,D
+D30,Pemerintah Daerah Kabupaten Buleleng,D
+D300,Pemerintah Daerah Kota Tidore,D
+D301,Pemerintah Daerah Provinsi Nusa Tenggara Barat,D
+D302,Pemerintah Daerah Kabupaten Sumbawa Barat,D
+D303,Pemerintah Daerah Kabupaten Sumbawa,D
+D304,Pemerintah Daerah Kabupaten Lombok Tengah,D
+D305,Pemerintah Daerah Kabupaten Lombok Timur,D
+D307,Pemerintah Daerah Kabupaten Lombok Barat,D
+D308,Pemerintah Daerah Kabupaten Lombok Utara,D
+D309,Pemerintah Daerah Kota Mataram,D
+D31,Pemerintah Daerah Kabupaten Gianyar,D
+D310,Pemerintah Daerah Kota Bima,D
+D311,Pemerintah Daerah Kabupaten Bima,D
+D312,Pemerintah Daerah Provinsi Nusa Tenggara Timur,D
+D314,Pemerintah Daerah Kabupaten Sumba Barat,D
+D315,Pemerintah Daerah Kabupaten Sumba Barat Daya,D
+D316,Pemerintah Daerah Kabupaten Belu,D
+D317,Pemerintah Daerah Kota Kupang,D
+D318,Pemerintah Daerah Kabupaten Timor Tengah Utara,D
+D319,Pemerintah Daerah Kabupaten Manggarai,D
+D32,Pemerintah Daerah Kabupaten Klungkung,D
+D320,Pemerintah Daerah Kabupaten Alor,D
+D321,Pemerintah Daerah Kabupaten Manggarai Barat,D
+D322,Pemerintah Daerah Kabupaten Kupang,D
+D323,Pemerintah Daerah Kabupaten Rote Ndao,D
+D324,Pemerintah Daerah Kabupaten Timor Tengah Selatan,D
+D325,Pemerintah Daerah Kabupaten Ngada,D
+D326,Pemerintah Daerah Kabupaten Nagekeo,D
+D327,Pemerintah Daerah Kabupaten Manggarai Timur,D
+D328,Pemerintah Daerah Kabupaten Sikka,D
+D329,Pemerintah Daerah Kabupaten Sumba Tengah,D
+D33,Pemerintah Daerah Kabupaten Tabanan,D
+D330,Pemerintah Daerah Kabupaten Sumba Timur,D
+D331,Pemerintah Daerah Kabupaten Flores Timur,D
+D332,Pemerintah Daerah Kabupaten Lembata,D
+D333,Pemerintah Daerah Kabupaten Sabu Raijua,D
+D334,Pemerintah Daerah Provinsi Papua,D
+D335,Pemerintah Daerah Kabupaten Merauke,D
+D336,Pemerintah Daerah Kabupaten Asmat,D
+D337,Pemerintah Daerah Kabupaten Jayapura,D
+D338,Pemerintah Daerah Kabupaten Keerom,D
+D34,Pemerintah Daerah Kabupaten Karangasem,D
+D340,Pemerintah Daerah Kabupaten Mimika,D
+D341,Pemerintah Daerah Kabupaten Nabire,D
+D342,Pemerintah Daerah Kabupaten Puncak Jaya,D
+D344,Pemerintah Daerah Kabupaten Biak Numfor,D
+D35,Pemerintah Daerah Provinsi Kepulauan Bangka Belitung,D
+D36,Pemerintah Daerah Kabupaten Bangka,D
+D364,Pemerintah Daerah Provinsi Papua Barat,D
+D365,Pemerintah Daerah Kabupaten Manokwari,D
+D367,Pemerintah Daerah Kabupaten Fak-Fak,D
+D369,Pemerintah Daerah Kabupaten Raja Ampat,D
+D37,Pemerintah Daerah Kabupaten Bangka Tengah,D
+D373,Pemerintah Daerah Kabupaten Tambrauw,D
+D376,Pemerintah Daerah Provinsi Riau,D
+D377,Pemerintah Daerah Kota Pekanbaru,D
+D378,Pemerintah Daerah Kabupaten Kuantan Singingi,D
+D379,Pemerintah Daerah Kabupaten Indragiri Hilir,D
+D38,Pemerintah Daerah Kota Pangkal Pinang,D
+D380,Pemerintah Daerah Kabupaten Kampar,D
+D381,Pemerintah Daerah Kabupaten Bengkalis,D
+D382,Pemerintah Daerah Kabupaten Pelalawan,D
+D383,Pemerintah Daerah Kabupaten Rokan Hulu,D
+D384,Pemerintah Daerah Kabupaten Siak,D
+D385,Pemerintah Daerah Kota Dumai,D
+D386,Pemerintah Daerah Kabupaten Meranti,D
+D387,Pemerintah Daerah Kabupaten Rokan Hilir,D
+D388,Pemerintah Daerah Kabupaten Indragiri Hulu,D
+D389,Pemerintah Daerah Provinsi Sulawesi Barat,D
+D39,Pemerintah Daerah Kabupaten Bangka Selatan,D
+D390,Pemerintah Daerah Kabupaten Mamuju,D
+D391,Pemerintah Daerah Kabupaten Polewali Mandar,D
+D392,Pemerintah Daerah Kabupaten Majene,D
+D393,Pemerintah Daerah Kabupaten Pasangkayu,D
+D394,Pemerintah Daerah Kabupaten Mamasa,D
+D395,Pemerintah Daerah Provinsi Sulawesi Selatan,D
+D396,Pemerintah Daerah Kabupaten Luwu Utara,D
+D397,Pemerintah Daerah Kabupaten Maros,D
+D398,Pemerintah Daerah Kota Makassar,D
+D399,Pemerintah Daerah Kabupaten Enrekang,D
+D4,Pemerintah Daerah Kabupaten Aceh Utara,D
+D40,Pemerintah Daerah Kabupaten Belitung,D
+D401,Pemerintah Daerah Kabupaten Sinjai,D
+D402,Pemerintah Daerah Kota Palopo,D
+D403,Pemerintah Daerah Kota Parepare,D
+D406,Pemerintah Daerah Kabupaten Sidenreng Rappang,D
+D407,Pemerintah Daerah Kabupaten Luwu,D
+D408,Pemerintah Daerah Kabupaten Luwu Timur,D
+D409,Pemerintah Daerah Kabupaten Gowa,D
+D41,Pemerintah Daerah Kabupaten Belitung Timur,D
+D410,Pemerintah Daerah Kabupaten Bone,D
+D411,Pemerintah Daerah Kabupaten Bulukumba,D
+D412,Pemerintah Daerah Kabupaten Kepulauan Selayar,D
+D413,Pemerintah Daerah Kabupaten Takalar,D
+D414,Pemerintah Daerah Kabupaten Soppeng,D
+D415,Pemerintah Daerah Kabupaten Wajo,D
+D416,Pemerintah Daerah Kabupaten Toraja Utara,D
+D417,Pemerintah Daerah Kabupaten Barru,D
+D418,Pemerintah Daerah Kabupaten Jeneponto,D
+D419,Pemerintah Daerah Kabupaten Tana Toraja,D
+D42,Pemerintah Daerah Kabupaten Bangka Barat,D
+D421,Pemerintah Daerah Provinsi Sulawesi Tengah,D
+D422,Pemerintah Daerah Kabupaten Donggala,D
+D423,Pemerintah Daerah Kabupaten Parigi Moutong,D
+D424,Pemerintah Daerah Kabupaten Tojo Una-Una,D
+D425,Pemerintah Daerah Kota Palu,D
+D426,Pemerintah Daerah Kabupaten Morowali,D
+D427,Pemerintah Daerah Kabupaten Banggai,D
+D428,Pemerintah Daerah Kabupaten Poso,D
+D429,Pemerintah Daerah Kabupaten Buol,D
+D43,Pemerintah Daerah Provinsi Banten,D
+D430,Pemerintah Daerah Kabupaten Toli-Toli,D
+D431,Pemerintah Daerah Kabupaten Sigi,D
+D432,Pemerintah Daerah Kabupaten Banggai Kepulauan,D
+D433,Pemerintah Daerah Provinsi Sulawesi Tenggara,D
+D434,Pemerintah Daerah Kota Kendari,D
+D435,Pemerintah Daerah Kabupaten Buton,D
+D436,Pemerintah Daerah Kota Bau-Bau,D
+D437,Pemerintah Daerah Kabupaten Buton Utara,D
+D438,Pemerintah Daerah Kabupaten Konawe Selatan,D
+D44,Pemerintah Daerah Kota Tangerang,D
+D440,Pemerintah Daerah Kabupaten Wakatobi,D
+D441,Pemerintah Daerah Kabupaten Bombana,D
+D442,Pemerintah Daerah Kabupaten Kolaka Utara,D
+D443,Pemerintah Daerah Kabupaten Muna,D
+D444,Pemerintah Daerah Kabupaten Kolaka,D
+D445,Pemerintah Daerah Kabupaten Konawe,D
+D446,Pemerintah Daerah Provinsi Sulawesi Utara,D
+D447,Pemerintah Daerah Kabupaten Kepulauan Siau Tagulandang Biaro,D
+D448,Pemerintah Daerah Kabupaten Minahasa Utara,D
+D449,Pemerintah Daerah Kota Kotamobagu,D
+D45,Pemerintah Daerah Kabupaten Lebak,D
+D450,Pemerintah Daerah Kota Tomohon,D
+D451,Pemerintah Daerah Kabupaten Minahasa Tenggara,D
+D453,Pemerintah Daerah Kabupaten Bolaang Mongondow,D
+D454,Pemerintah Daerah Kabupaten Bolaang Mongondow Timur,D
+D455,Pemerintah Daerah Kabupaten Bolaang Mongondow Utara,D
+D456,Pemerintah Daerah Kota Manado,D
+D457,Pemerintah Daerah Kabupaten Talaud,D
+D458,Pemerintah Daerah Kabupaten Kepulauan Sangihe,D
+D459,Pemerintah Daerah Kabupaten Minahasa Selatan,D
+D46,Pemerintah Daerah Kota Serang,D
+D460,Pemerintah Daerah Kota Bitung,D
+D462,Pemerintah Daerah Provinsi Sumatera Barat,D
+D463,Pemerintah Daerah Kabupaten Sijunjung,D
+D464,Pemerintah Daerah Kabupaten Pesisir Selatan,D
+D465,Pemerintah Daerah Kabupaten Tanah Datar,D
+D466,Pemerintah Daerah Kabupaten Dharmasraya,D
+D468,Pemerintah Daerah Kota Sawahlunto,D
+D47,Pemerintah Daerah Kota Tangerang Selatan,D
+D471,Pemerintah Daerah Kota Padang,D
+D472,Pemerintah Daerah Kabupaten Agam,D
+D473,Pemerintah Daerah Kabupaten Padang Pariaman,D
+D474,Pemerintah Daerah Kota Solok,D
+D477,Pemerintah Daerah Kabupaten Pasaman Barat,D
+D478,Pemerintah Daerah Kabupaten Solok Selatan,D
+D48,Pemerintah Daerah Kabupaten Serang,D
+D480,Pemerintah Daerah Kota Pariaman,D
+D481,Pemerintah Daerah Kabupaten Kepulauan Mentawai,D
+D482,Pemerintah Daerah Provinsi Sumatera Selatan,D
+D483,Pemerintah Daerah Kabupaten Banyuasin,D
+D484,Pemerintah Daerah Kota Pagar Alam,D
+D485,Pemerintah Daerah Kabupaten Muara Enim,D
+D486,Pemerintah Daerah Kota Palembang,D
+D487,Pemerintah Daerah Kota Prabumulih,D
+D488,Pemerintah Daerah Kabupaten Musi Banyuasin,D
+D489,Pemerintah Daerah Kabupaten Ogan Komering Ilir,D
+D49,Pemerintah Daerah Kota Cilegon,D
+D490,Pemerintah Daerah Kota Lubuklinggau,D
+D491,Pemerintah Daerah Kabupaten Empat Lawang,D
+D492,Pemerintah Daerah Kabupaten Musi Rawas,D
+D493,Pemerintah Daerah Kabupaten Ogan Komering Ulu Selatan,D
+D494,Pemerintah Daerah Kabupaten Ogan Komering Ulu Timur,D
+D495,Pemerintah Daerah Kabupaten Ogan Komering Ulu,D
+D496,Pemerintah Daerah Kabupaten Ogan Ilir,D
+D497,Pemerintah Daerah Kabupaten Lahat,D
+D498,Pemerintah Daerah Provinsi Sumatera Utara,D
+D499,Pemerintah Daerah Kabupaten Labuhan Batu,D
+D5,Pemerintah Daerah Kabupaten Aceh Barat,D
+D50,Pemerintah Daerah Kabupaten Tangerang,D
+D500,Pemerintah Daerah Kabupaten Tapanuli Utara,D
+D501,Pemerintah Daerah Kota Tanjung Balai,D
+D502,Pemerintah Daerah Kota Medan,D
+D503,Pemerintah Daerah Kabupaten Asahan,D
+D504,Pemerintah Daerah Kabupaten Batubara,D
+D505,Pemerintah Daerah Kabupaten Dairi,D
+D506,Pemerintah Daerah Kabupaten Deli Serdang,D
+D507,Pemerintah Daerah Kabupaten Humbang Hasundutan,D
+D508,Pemerintah Daerah Kabupaten Labuhan Batu Selatan,D
+D509,Pemerintah Daerah Kabupaten Mandailing Natal,D
+D51,Pemerintah Daerah Kabupaten Pandeglang,D
+D510,Pemerintah Daerah Kabupaten Nias Selatan,D
+D511,Pemerintah Daerah Kabupaten Padang Lawas,D
+D512,Pemerintah Daerah Kabupaten Pakpak Bharat,D
+D513,Pemerintah Daerah Kabupaten Samosir,D
+D514,Pemerintah Daerah Kota Padang Sidempuan,D
+D515,Pemerintah Daerah Kota Pematang Siantar,D
+D516,Pemerintah Daerah Kota Tebing Tinggi,D
+D517,Pemerintah Daerah Kota Binjai,D
+D518,Pemerintah Daerah Kabupaten Serdang Bedagai,D
+D519,Pemerintah Daerah Kabupaten Langkat,D
+D52,Pemerintah Daerah Provinsi Bengkulu,D
+D520,Pemerintah Daerah Kabupaten Toba Samosir,D
+D521,Pemerintah Daerah Kabupaten Karo,D
+D522,Pemerintah Daerah Kabupaten Simalungun,D
+D523,Pemerintah Daerah Kabupaten Nias Barat,D
+D524,Pemerintah Daerah Kabupaten Tapanuli Tengah,D
+D525,Pemerintah Daerah Kabupaten Labuhan Batu Utara,D
+D526,Pemerintah Daerah Kota Gunungsitoli,D
+D527,Pemerintah Daerah Kabupaten Nias,D
+D528,Pemerintah Daerah Kabupaten Nias Utara,D
+D529,Pemerintah Daerah Kabupaten Tapanuli Selatan,D
+D53,Pemerintah Daerah Kabupaten Bengkulu Utara,D
+D530,Pemerintah Daerah Kabupaten Padang Lawas Utara,D
+D532,Pemerintah Daerah Kabupaten Bolaang Mongondow Selatan,D
+D533,Pemerintah Daerah Provinsi Kalimantan Utara,D
+D535,Pemerintah Daerah Kabupaten Malaka,D
+D536,Pemerintah Daerah Kabupaten Pangandaran,D
+D538,Pemerintah Daerah Kabupaten Konawe Kepulauan,D
+D539,Pemerintah Daerah Kabupaten Pesisir Barat,D
+D54,Pemerintah Daerah Kabupaten Lebong,D
+D540,Pemerintah Daerah Kabupaten Musi Rawas Utara,D
+D541,Pemerintah Daerah Kabupaten Morowali Utara,D
+D542,Pemerintah Daerah Kabupaten Pulau Morotai,D
+D549,Pemerintah Daerah Kabupaten Buton Selatan,D
+D55,Pemerintah Daerah Kota Bengkulu,D
+D552,Pemerintah Daerah Kabupaten Mempawah,D
+D56,Pemerintah Daerah Kabupaten Bengkulu Selatan,D
+D57,Pemerintah Daerah Kabupaten Muko-Muko,D
+D58,Pemerintah Daerah Kabupaten Kepahiang,D
+D59,Pemerintah Daerah Kabupaten Rejang Lebong,D
+D6,Pemerintah Daerah Kabupaten Aceh Tengah,D
+D60,Pemerintah Daerah Kabupaten Bengkulu Tengah,D
+D61,Pemerintah Daerah Kabupaten Kaur,D
+D62,Pemerintah Daerah Kabupaten Seluma,D
+D63,Pemerintah Daerah Provinsi D. I. Yogyakarta,D
+D64,Pemerintah Daerah Kota Yogyakarta,D
+D65,Pemerintah Daerah Kabupaten Gunung Kidul,D
+D66,Pemerintah Daerah Kabupaten Kulon Progo,D
+D67,Pemerintah Daerah Kabupaten Sleman,D
+D68,Pemerintah Daerah Kabupaten Bantul,D
+D69,Pemerintah Daerah Provinsi DKI Jakarta,D
+D7,Pemerintah Daerah Kota Sabang,D
+D76,Pemerintah Daerah Provinsi Gorontalo,D
+D78,Pemerintah Daerah Kabupaten Pohuwato,D
+D79,Pemerintah Daerah Kabupaten Boalemo,D
+D8,Pemerintah Daerah Kabupaten Aceh Besar,D
+D80,Pemerintah Daerah Kabupaten Gorontalo Utara,D
+D81,Pemerintah Daerah Kabupaten Gorontalo,D
+D82,Pemerintah Daerah Kota Gorontalo,D
+D83,Pemerintah Daerah Provinsi Jambi,D
+D84,Pemerintah Daerah Kabupaten Sarolangun,D
+D85,Pemerintah Daerah Kabupaten Batanghari,D
+D86,Pemerintah Daerah Kabupaten Kerinci,D
+D87,Pemerintah Daerah Kabupaten Muaro Jambi,D
+D88,Pemerintah Daerah Kabupaten Tanjung Jabung Barat,D
+D89,Pemerintah Daerah Kota Jambi,D
+D9,Pemerintah Daerah Kabupaten Aceh Jaya,D
+D90,Pemerintah Daerah Kabupaten Merangin,D
+D91,Pemerintah Daerah Kota Sungai Penuh,D
+D911,Pemerintah Daerah Kabupaten Penukal Abab Lematang Ilir,D
+D92,Pemerintah Daerah Kabupaten Tebo,D
+D93,Pemerintah Daerah Kabupaten Tanjung Jabung Timur,D
+D94,Pemerintah Daerah Kabupaten Bungo,D
+D95,Pemerintah Daerah Provinsi Jawa Barat,D
+D96,Pemerintah Daerah Kabupaten Indramayu,D
+D97,Pemerintah Daerah Kota Depok,D
+D99,Pemerintah Daerah Kota Bandung,D
+I100,Badan Pengusahaan Kawasan Perdagangan Bebas Dan Pelabuhan Bebas Batam (984423),I
+I105,Institut Teknologi Sepuluh Nopember,I
+I106,Universitas Sumatera Utara,I
+I108,Universitas Hasanuddin,I
+I81,Badan Pengusahaan Kawasan Perdagangan Bebas Dan Pelabuhan Bebas Batam,I
+I82,Badan Pengusahaan Kawasan Perdagangan Bebas Dan Pelabuhan Bebas Sabang,I
+I95,PDAM Kabupaten Bulungan,I
+I99,Satuan Kerja Khusus Pelaksana Kegiatan Hulu Minyak dan Gas Bumi,I
+K1,Kementerian Agama,K
+K10,Kementerian Keuangan,K
+K11,Kementerian Komunikasi Dan Informatika,K
+K13,Kementerian Koordinator Bidang Perekonomian,K
+K15,Kementerian Koperasi dan Usaha Kecil dan Menengah,K
+K17,Kementerian Luar Negeri,K
+K18,Kementerian Pekerjaan Umum dan Perumahan Rakyat,K
+K19,Kementerian Desa Pembangunan Daerah Tertinggal dan Transmigrasi RI,K
+K2,Kementerian Badan Usaha Milik Negara,K
+K20,Kementerian Pemberdayaan Perempuan Dan Perlindungan Anak,K
+K21,Kementerian Pemuda Dan Olah Raga,K
+K22,Kementerian Pendayagunaan Aparatur Negara Dan Reformasi Birokrasi,K
+K23,Kementerian Pendidikan dan Kebudayaan,K
+K24,Kementerian Perdagangan,K
+K25,Kementerian Perencanaan Pembangunan Nasional,K
+K26,Kementerian Perhubungan,K
+K27,Kementerian Perindustrian,K
+K28,Kementerian Pertahanan,K
+K29,Kementerian Pertanian,K
+K3,Kementerian Dalam Negeri,K
+K32,Kementerian Sekretariat Negara,K
+K34,Kementerian Ketenagakerjaan,K
+K37,Kementerian Lingkungan Hidup dan Kehutanan,K
+K38,Kementerian Agraria dan Tata Ruang/BPN,K
+K39,Kementerian Koordinator Bidang Kemaritiman,K
+K4,Kementerian Energi Dan Sumber Daya Mineral,K
+K5,Kementerian Hukum Dan Hak Asasi Manusia RI,K
+K8,Kementerian Kelautan Dan Perikanan,K
+K9,Kementerian Kesehatan,K
+L1,Arsip Nasional Republik Indonesia,L
+L10,Badan Nasional Penanggulangan Terorisme,L
+L100,Badan Nasional Pencarian dan Pertolongan,L
+L101,Badan Pembinaan Ideologi Pancasila,L
+L11,Badan Perlindungan Pekerja Migran Indonesia,L
+L13,Badan Pemeriksa Keuangan,L
+L15,Badan Pengawas Obat Dan Makanan,L
+L2,Badan Intelijen Negara,L
+L21,Badan Pusat Statistik,L
+L25,Bendahara Umum Negara (Kementerian Keuangan),L
+L27,Dewan Perwakilan Daerah,L
+L28,Dewan Perwakilan Rakyat,L
+L29,Komisi Nasional Hak Asasi Manusia,L
+L30,Komisi Pemberantasan Korupsi,L
+L31,Komisi Pemilihan Umum,L
+L32,Komisi Pengawas Persaingan Usaha,L
+L33,Komisi Yudisial Ri,L
+L34,Lembaga Administrasi Negara,L
+L36,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,L
+L37,Lembaga Ketahanan Nasional,L
+L39,Badan Siber dan Sandi Negara,L
+L40,Mahkamah Agung,L
+L41,Mahkamah Konstitusi Ri,L
+L42,Majelis Permusyawaratan Rakyat,L
+L43,Ombudsman Republik Indonesia,L
+L44,Perpustakaan Nasional Republik Indonesia,L
+L45,Pusat Pelaporan Dan Analisis Transaksi Keuangan,L
+L46,Kejaksaan Republik Indonesia,L
+L47,Kepolisian Negara Republik Indonesia,L
+L5,Kementerian Investasi / Badan Koordinasi Penanaman Modal,L
+L51,Lembaga Penyiaran Publik Televisi Republik Indonesia,L
+L52,Lembaga Penyiaran Radio Republik Indonesia,L
+L56,Sekretariat Kabinet,L
+L57,Badan Pengawas Pemilihan Umum,L
+L58,Badan Keamanan Laut,L
+L6,Badan Informasi Geospasial,L
+L7,"Badan Meteorologi, Klimatologi Dan Geofisika",L
+L8,Badan Narkotika Nasional,L
+L9,Badan Nasional Penanggulangan Bencana,L
+N1,Pemerintah Daerah Kabupaten Dompu,N
+PT4,Universitas Diponegoro,P
+PT5,Universitas Indonesia,P
+PT6,Universitas Andalas,P

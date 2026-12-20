@@ -1,0 +1,5 @@
+response_id,response_name,is_monetary_relief,is_any_relief
+1,Closed with explanation,False,False
+2,Closed with monetary relief,True,True
+3,Closed with non-monetary relief,False,True
+4,Untimely response,False,False

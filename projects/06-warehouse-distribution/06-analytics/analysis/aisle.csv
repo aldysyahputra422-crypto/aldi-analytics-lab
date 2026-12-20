@@ -1,0 +1,15 @@
+aisle_code,location_mapped,units,unit_share_pct,unique_locations,wave_location_pairs,intensity,unmatched_units
+I,Mapped,6965,19.10,129,4005,1.74,0
+J,Mapped,4842,13.28,117,1856,2.61,0
+K,Mapped,3690,10.12,117,2384,1.55,1
+L,Mapped,3589,9.84,126,1950,1.84,0
+H,Mapped,3494,9.58,31,1896,1.84,0
+M,Mapped,2897,7.94,123,1768,1.64,0
+N,Mapped,2720,7.46,115,1241,2.19,0
+O,Mapped,2632,7.22,132,1486,1.77,0
+P,Mapped,2567,7.04,126,1302,1.97,0
+RC,Unmapped,1814,4.97,3,293,6.19,1814
+Q,Mapped,645,1.77,28,385,1.68,0
+R,Mapped,607,1.66,32,296,2.05,0
+ZN,Unmapped,2,0.01,1,2,1.00,2
+C,Unmapped,1,0.00,1,1,1.00,1

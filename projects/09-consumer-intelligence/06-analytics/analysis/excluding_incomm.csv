@@ -1,0 +1,33 @@
+dimension,value,complaints,late,late_pct,monetary_relief_pct,ex_complaints,ex_late,ex_late_pct,ex_monetary_relief_pct
+issue,Fraud or scam,6173,93,1.51,6.88,6173,93,1.51,6.88
+issue,Trouble using the card,3319,273,8.23,37.69,2713,44,1.62,46.11
+issue,Other transaction problem,3007,93,3.09,10.04,3006,93,3.09,10.05
+issue,Unauthorized transactions or other transaction problem,1660,13,0.78,11.57,1659,13,0.78,11.57
+issue,Money was not available when promised,1604,86,5.36,14.15,1604,86,5.36,14.15
+issue,Problem with a purchase or transfer,1560,77,4.94,14.74,1360,30,2.21,16.91
+issue,Trouble accessing funds in your mobile or digital wallet,1366,31,2.27,4.69,1366,31,2.27,4.69
+issue,Unexpected or other fees,947,39,4.12,14.26,877,27,3.08,15.39
+issue,"Managing, opening, or closing your mobile wallet account",758,11,1.45,1.58,758,11,1.45,1.58
+issue,Problem getting a card or closing an account,735,49,6.67,11.97,649,15,2.31,13.56
+issue,Other service problem,545,15,2.75,6.79,544,15,2.76,6.80
+issue,Problem with customer service,372,6,1.61,11.02,372,6,1.61,11.02
+issue,Confusing or missing disclosures,360,10,2.78,9.17,360,10,2.78,9.17
+issue,Wrong amount charged or received,182,7,3.85,11.54,182,7,3.85,11.54
+issue,Lost or stolen money order,177,9,5.08,11.30,176,9,5.11,11.36
+issue,Confusing or misleading advertising or marketing,93,3,3.23,6.45,93,3,3.23,6.45
+issue,Problem adding money,80,1,1.25,2.50,80,1,1.25,2.50
+issue,Advertising,70,4,5.71,14.29,66,2,3.03,15.15
+issue,Incorrect exchange rate,28,0,0.00,17.86,28,0,0.00,17.86
+issue,"Overdraft, savings, or rewards features",19,0,0.00,10.53,19,0,0.00,10.53
+issue,Problem with overdraft,19,3,15.79,0.00,19,3,15.79,0.00
+prepaid_quarter,Q1,1831,68,3.71,36.97,1574,28,1.78,43.01
+prepaid_quarter,Q4,1625,239,14.71,20.55,1377,11,0.80,24.26
+prepaid_quarter,Q2,1582,68,4.30,24.65,1308,32,2.45,29.82
+prepaid_quarter,Q3,1285,62,4.82,22.26,1098,42,3.83,26.05
+prepaid_sub_product,General-purpose prepaid card,3646,322,8.83,29.84,2915,60,2.06,37.32
+prepaid_sub_product,Government benefit card,1492,33,2.21,20.31,1491,33,2.21,20.32
+prepaid_sub_product,Gift card,905,76,8.40,31.49,671,14,2.09,42.47
+prepaid_sub_product,Payroll card,276,6,2.17,3.99,276,6,2.17,3.99
+prepaid_sub_product,Student prepaid card,4,0,0.00,0.00,4,0,0.00,0.00
+product,"Money transfer, virtual currency, or money service",16751,386,2.30,8.45,16747,386,2.30,8.46
+product,Prepaid card,6323,437,6.91,26.68,5357,113,2.11,31.49

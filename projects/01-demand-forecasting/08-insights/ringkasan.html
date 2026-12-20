@@ -1,0 +1,43 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:14mm 15mm}
+body{font-family:Arial,Helvetica,sans-serif;color:#1d2733;font-size:9.6pt;line-height:1.38;margin:0}
+.k{color:#096C69;font-weight:700;font-size:8pt;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:19pt;color:#172F46;margin:4px 0 2px}
+.sub{color:#5B6573;font-size:9pt;margin-bottom:10px}
+.kp{display:flex;gap:6px;margin:8px 0 10px}.kp div{flex:1;border:1px solid #C9CED6;border-radius:4px;padding:6px 8px}
+.kp b{display:block;font-size:15pt;color:#172F46}.kp span{font-size:7.6pt;color:#5B6573}
+h2{font-size:10.5pt;color:#172F46;margin:10px 0 4px;border-bottom:1px solid #C9CED6;padding-bottom:2px}
+table{border-collapse:collapse;width:100%;font-size:8.6pt}td,th{border:1px solid #C9CED6;padding:3px 6px;text-align:right}th{background:#172F46;color:#fff}td:first-child,th:first-child{text-align:left}
+.hl{color:#945307;font-weight:700}
+ol{margin:4px 0 0 16px;padding:0}li{margin-bottom:3px}
+.cols{display:flex;gap:14px}.cols>div{flex:1}
+.ft{font-size:7.6pt;color:#5B6573;margin-top:8px;border-top:1px solid #C9CED6;padding-top:5px}
+a{color:#096C69}
+</style></head><body>
+<div class="k">Aldy Analytics Lab · 01 · FreshRetailNet-50K · Kota 3 (Observasi) · 26 Jun–2 Jul 2024</div>
+<h1>Bias tipis menutupi galat besar akibat kekosongan stok di MG 6</h1>
+<div class="sub">18.536 observasi evaluasi (101 toko × 173 SKU × 7 hari), baseline dari data train tanpa melihat eval. Bukan data Indonesia; sale_amount adalah indeks penjualan, bukan unit/rupiah.</div>
+<div class="kp"><div><b>18.536</b><span>baris evaluasi</span></div><div><b>54,56%</b><span>WAPE MA4 (vs Lag-7 60,77%)</span></div><div><b>-1,66%</b><span>bias MA4 agregat</span></div><div><b>40,39%</b><span>hari kosong (≥1 jam)</span></div><div><b>62,24%</b><span>porsi galat dari MG 6</span></div></div>
+<div class="cols"><div>
+<h2>Temuan</h2>
+<p>Baseline MA4 (4 hari sepekan sama di train) menurunkan WAPE dari 60,77% ke <b>54,56%</b>. Namun bias agregat -1,66% menyembunyikan dua galat berlawanan: pada hari tanpa stockout (11.050 baris) bias <span class="hl">-10,67%</span>, sedangkan pada hari ada stockout (7.486 baris) WAPE melonjak ke <span class="hl">70,93%</span> dengan bias <b>+16,66%</b>.</p>
+<svg width="330" height="150" viewBox="0 0 330 150" xmlns="http://www.w3.org/2000/svg" font-family="Arial"><line x1="30" y1="118" x2="320" y2="118" stroke="#C9CED6"/><rect x="44" y="59.4" width="26" height="58.6" fill="#172F46"/><text x="57" y="55.4" font-size="8" text-anchor="middle" fill="#1d2733">51,69%</text><rect x="74" y="65.2" width="26" height="52.8" fill="#096C69"/><text x="87" y="61.2" font-size="8" text-anchor="middle" fill="#1d2733">46,50%</text><text x="72" y="130" font-size="8.2" text-anchor="middle" fill="#5B6573">Tanpa stockout (0 jam)</text><rect x="196" y="28.1" width="26" height="89.9" fill="#172F46"/><text x="209" y="24.1" font-size="8" text-anchor="middle" fill="#1d2733">79,22%</text><rect x="226" y="37.5" width="26" height="80.5" fill="#B94E46"/><text x="239" y="33.5" font-size="8" text-anchor="middle" fill="#1d2733">70,93%</text><text x="224" y="130" font-size="8.2" text-anchor="middle" fill="#5B6573">Ada stockout (≥1 jam)</text><rect x="34" y="137" width="9" height="9" fill="#172F46"/><text x="47" y="145" font-size="8.2">WAPE Lag-7</text><rect x="122" y="137" width="9" height="9" fill="#096C69"/><text x="135" y="145" font-size="8.2">WAPE MA4 (tersedia)</text><rect x="236" y="137" width="9" height="9" fill="#B94E46"/><text x="249" y="145" font-size="8.2">WAPE MA4 (OOS)</text></svg>
+<table><tr><th>SKU prioritas (Kota 3)</th><th>Galat MA4</th><th>WAPE</th><th>Bias</th><th>OOS</th></tr>
+<tr><td>SKU 92 (MG 6 · Cat 20)</td><td>495,76</td><td class="hl">96,81%</td><td>-13,86%</td><td>64,3%</td></tr>
+<tr><td>SKU 316 (MG 6 · Cat 20)</td><td>382,21</td><td>62,46%</td><td class="hl">-30,16%</td><td>46,6%</td></tr>
+<tr><td>SKU 834 (MG 0 · Cat 28)</td><td>358,58</td><td>47,36%</td><td>+29,07%</td><td>0,6%</td></tr>
+<tr><td>SKU 280 (MG 6 · Cat 4)</td><td>255,78</td><td>63,98%</td><td>-16,48%</td><td class="hl">68,0%</td></tr></table>
+<p><b>MG 6</b> (87 SKU) menyumbang 62,24% galat absolut MA4. Pada 2.774 baris stockout parah (12–16 jam), WAPE mencapai 359,01% dan 1.715 baris berpenjualan nol. Toko dengan galat terbesar: <b>Store 113</b> (191,29) dan <b>Store 429</b> (186,52).</p>
+</div><div>
+<h2>Rekomendasi</h2>
+<ol><li><b>Planner kategori MG 6:</b> pisahkan telaah pesanan hari tersedia vs hari kosong sebelum siklus pesan berikutnya; mulai dari <b>SKU 92, SKU 316, dan SKU 280</b> (Cat 20 &amp; Cat 4). <i>Target: WAPE MA4 MG 6 turun dari 61,21% ke ≤50% dalam 4 minggu.</i></li>
+<li><b>Tim replenishment Store 113 &amp; Store 429:</b> tambah pengisian pra-akhir pekan untuk pasangan galat teratas (Store 113 × SKU 280, Store 429 × SKU 92) sebelum lonjakan Sabtu–Minggu (hari kosong 43,5%–43,8%). <i>Target: hari kosong akhir pekan ≤30% dalam 2 siklus pesan.</i></li>
+<li><b>Tim data peramalan:</b> tandai seri dengan ≥3 hari kosong pada 4 minggu histori train (3.841 baris; 52,85% kosong ulang, bias -16,71%) agar baseline tidak memproyeksikan permintaan tersensor tanpa koreksi. <i>Target: aktif di pipa pra-pesan dalam 30 hari.</i></li></ol>
+<h2>Batas</h2>
+<p>Data tidak memuat stok awal, waktu kirim pemasok, harga jual, atau nilai rupiah; <code>sale_amount</code> adalah indeks terstandardisasi. Lingkup workbook dibatasi ke Kota 3 agar tetap per baris. Temuan menunjukkan lokasi konsentrasi galat dan stockout, bukan penyebab kausal.</p>
+<h2>Bukti</h2>
+<p>Spesifikasi Looker 1 halaman (1600×1000, 3 skenario rekonsiliasi), workbook 10 tab (RAW bertanda, 1NF→2NF→3NF, QA OK), 11 tabel 3NF PostgreSQL 14 (444.864 baris 1NF per jam), star schema, 8 uji negatif constraint, ERD 4 halaman.</p>
+</div></div>
+<div class="ft">Sumber: FreshRetailNet-50K (Dingdong-Inc, Hugging Face, CC BY 4.0, rev <code>c374e859</code>), diambil 14 Desember 2026. Pembaca: demand planner &amp; tim replenishment.<br>
+<a href="https://lookerstudio.google.com/reporting/6e056846-8ac0-488c-9535-84d38d3585f1">Looker Studio</a> · <a href="https://docs.google.com/spreadsheets/d/106NzBDqFcyZbxPLvIii29wt0MbK_p4PLfaQshaf5NNo/edit">Google Sheet</a> · <a href="https://github.com/aldysyahputra422-crypto/aldi-analytics-lab">Repositori</a></div>
+</body></html>

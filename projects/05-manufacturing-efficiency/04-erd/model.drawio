@@ -1,0 +1,557 @@
+<mxfile host="build.py">
+  <diagram name="1 Logical ERD" id="1_Logical_ERD">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Logical ERD · UCI SECOM test results (3NF)" parent="1" vertex="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=top;">
+          <mxGeometry x="40" y="10" width="920" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week" value="production_week" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="70" width="190" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_0" value="PK  week_start" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_1" value="iso_year" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_2" value="iso_week" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_3" value="UK  week_label" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_4" value="is_partial_week" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date" value="production_date" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="350" y="70" width="190" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_0" value="PK  test_date" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_1" value="FK  week_start" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_2" value="month_start" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_3" value="iso_weekday" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_4" value="day_name" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_5" value="is_weekend" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="150" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift" value="hour_shift" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="350" y="298" width="190" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_0" value="PK  hour_of_day" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_1" value="shift_name" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_2" value="shift_order" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome" value="test_outcome" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="1030" y="110" width="190" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_0" value="PK  outcome_id" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_1" value="UK  raw_label" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_2" value="UK  outcome_label" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_3" value="fail_flag" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_4" value="pass_flag" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result" value="test_result" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="690" y="110" width="190" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_0" value="PK  source_row" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_1" value="test_timestamp" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_2" value="FK  test_date" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_3" value="FK  hour_of_day" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_4" value="FK  outcome_id" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Notation (IE / Crow&amp;#x27;s Foot)" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="436" width="256" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_0" value="||   exactly one (FK NOT NULL)" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="30" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_1" value="o&amp;lt;   zero or many" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_2" value="dashed   non-identifying" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_3" value="NN   NOT NULL" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="groups" parent="1" edge="1" source="production_week" target="production_date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.2800;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.3793;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="112" />
+              <mxPoint x="290" y="136" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="assigns shift" parent="1" edge="1" source="hour_shift" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.4118;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.7600;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="340" />
+              <mxPoint x="635" y="224" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="classifies" parent="1" edge="1" source="test_outcome" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=0;exitY=0.2800;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.9200;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="152" />
+              <mxPoint x="955" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="dates" parent="1" edge="1" source="production_date" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.2414;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.6000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="595" y="112" />
+              <mxPoint x="595" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2 Physical ERD" id="2_Physical_ERD">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Physical ERD · PostgreSQL 14 schema p05" parent="1" vertex="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=top;">
+          <mxGeometry x="40" y="10" width="920" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week" value="production_week" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="70" width="234" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_0" value="PK  week_start  date NN" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_1" value="iso_year  smallint NN" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_2" value="iso_week  smallint NN" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_3" value="UK  week_label  text NN" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_4" value="is_partial_week  boolean NN" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_5" value="UK (iso_year, iso_week)" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="156" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_week_6" value="14 rows" parent="production_week" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="180" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date" value="production_date" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="394" y="70" width="212" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_0" value="PK  test_date  date NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_1" value="FK  week_start  date NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_2" value="month_start  date NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_3" value="iso_weekday  smallint NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_4" value="day_name  text NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_5" value="is_weekend  boolean NN" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="150" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_6" value="IX (week_start)" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="180" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date_7" value="91 rows" parent="production_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="204" width="212" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift" value="hour_shift" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="394" y="354" width="241" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_0" value="PK  hour_of_day  smallint NN" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_1" value="shift_name  text NN" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_2" value="shift_order  smallint NN" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hour_shift_3" value="24 rows" parent="hour_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="108" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome" value="test_outcome" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="1176" y="110" width="234" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_0" value="PK  outcome_id  smallint NN" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_1" value="UK  raw_label  smallint NN" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_2" value="UK  outcome_label  text NN" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_3" value="fail_flag  smallint NN" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_4" value="pass_flag  smallint NN" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_outcome_5" value="2 rows" parent="test_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="156" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result" value="test_result" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="785" y="110" width="241" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_0" value="PK  source_row  integer NN" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_1" value="test_timestamp  timestamp NN" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_2" value="FK  test_date  date NN" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_3" value="FK  hour_of_day  smallint NN" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_4" value="FK  outcome_id  smallint NN" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_5" value="IX (test_date)" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="156" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_6" value="IX (outcome_id)" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="180" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_7" value="IX (test_timestamp)" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="204" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="test_result_8" value="1,567 rows" parent="test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="228" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Notation (IE / Crow&amp;#x27;s Foot)" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="524" width="256" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_0" value="||   exactly one (FK NOT NULL)" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="30" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_1" value="o&amp;lt;   zero or many" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_2" value="dashed   non-identifying" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_3" value="NN   NOT NULL" parent="legend" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="week_start" parent="1" edge="1" source="production_week" target="production_date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.2039;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2870;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="334" y="112" />
+              <mxPoint x="334" y="136" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="hour_of_day" parent="1" edge="1" source="hour_shift" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.3134;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.4488;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="396" />
+              <mxPoint x="730" y="224" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="outcome_id" parent="1" edge="1" source="test_outcome" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=0;exitY=0.2308;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5433;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1101" y="152" />
+              <mxPoint x="1101" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="test_date" parent="1" edge="1" source="production_date" target="test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.1826;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.3543;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="-0.3" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="112" />
+              <mxPoint x="690" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3 Star schema" id="3_Star_schema">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Star schema · fact_test_result (1,567 rows, one row per SECOM test)" parent="1" vertex="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=top;">
+          <mxGeometry x="40" y="10" width="920" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date" value="dim_date" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="70" width="234" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_0" value="PK  date_key  integer NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_1" value="UK  full_date  date NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_2" value="month_start  date NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_3" value="month_label  text NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_4" value="week_start  date NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_5" value="iso_week  smallint NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="150" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_6" value="week_label  text NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="174" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_7" value="iso_weekday  smallint NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="198" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_8" value="day_name  text NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="222" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_9" value="is_weekend  boolean NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="246" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_10" value="is_partial_week  boolean NN" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="270" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_11" value="91 rows" parent="dim_date" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="300" width="234" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift" value="dim_shift" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="40" y="450" width="241" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift_0" value="PK  shift_key  smallint NN" parent="dim_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift_1" value="UK  hour_of_day  smallint NN" parent="dim_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift_2" value="shift_name  text NN" parent="dim_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift_3" value="shift_order  smallint NN" parent="dim_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_shift_4" value="24 rows" parent="dim_shift" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="132" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome" value="dim_outcome" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="857" y="110" width="241" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_0" value="PK  outcome_key  smallint NN" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_1" value="UK  raw_label  smallint NN" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_2" value="UK  outcome_label  text NN" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_3" value="fail_flag  smallint NN" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_4" value="pass_flag  smallint NN" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_outcome_5" value="2 rows" parent="dim_outcome" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="156" width="241" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result" value="fact_test_result" parent="1" vertex="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontFamily=Arial;fontSize=12;collapsible=0;html=1;resizeParent=1;">
+          <mxGeometry x="441" y="110" width="256" height="278" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_0" value="PK  source_row  integer NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;fontStyle=4;">
+          <mxGeometry y="30" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_1" value="FK  date_key  integer NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="54" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_2" value="FK  shift_key  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="78" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_3" value="FK  outcome_key  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="102" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_4" value="test_timestamp  timestamp NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="126" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_5" value="test_count  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="150" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_6" value="fail_flag  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="174" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_7" value="pass_flag  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="198" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_8" value="duplicate_ts_flag  smallint NN" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=11;fontColor=#000000;">
+          <mxGeometry y="222" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_test_result_9" value="1,567 rows" parent="fact_test_result" vertex="1" style="text;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Arial;html=1;fontSize=9;fontStyle=2;fontColor=#444444;">
+          <mxGeometry y="252" width="256" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="&lt;b&gt;Grain&lt;/b&gt;: one UCI SECOM in-house test (source_row)&lt;br&gt;&lt;b&gt;Measures&lt;/b&gt;: test_count (=1), fail_flag, pass_flag, duplicate_ts_flag&lt;br&gt;&lt;b&gt;Note&lt;/b&gt;: 590 unnamed sensor signals excluded per CONTRACT.md" parent="1" vertex="1" style="text;html=1;fontFamily=Arial;fontSize=11;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=#000000;dashed=1;spacing=8;">
+          <mxGeometry x="441" y="416" width="286" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" parent="1" edge="1" source="dim_date" target="fact_test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.1288;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2374;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="341" y="112" />
+              <mxPoint x="341" y="176" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" parent="1" edge="1" source="dim_outcome" target="fact_test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=0;exitY=0.2308;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.4101;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="777" y="152" />
+              <mxPoint x="777" y="224" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="" parent="1" edge="1" source="dim_shift" target="fact_test_result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=12;endSize=12;dashed=1;dashPattern=6 4;exitX=1;exitY=0.2658;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.3237;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="381" y="492" />
+              <mxPoint x="381" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="4 Data lineage" id="4_Data_lineage">
+    <mxGraphModel dx="1400" dy="900" grid="0" page="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Data lineage · UCI SECOM to quality control decision" parent="1" vertex="1" style="text;html=1;fontFamily=Arial;fontSize=18;fontStyle=1;align=left;verticalAlign=top;">
+          <mxGeometry x="40" y="10" width="920" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0" value="Source" parent="1" vertex="1" style="swimlane;html=1;startSize=30;fontStyle=1;fontFamily=Arial;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;dashed=1;collapsible=0;">
+          <mxGeometry x="40" y="70" width="374" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="src" value="&lt;b&gt;UCI SECOM (id 179)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;archive.ics.uci.edu · CC BY 4.0&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="94" y="116" width="267" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="raw" value="&lt;b&gt;Raw archive (secom.zip)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;1,567 rows · SHA-256 verified · private&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="65" y="212" width="324" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Python (run.py)" parent="1" vertex="1" style="swimlane;html=1;startSize=30;fontStyle=1;fontFamily=Arial;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;dashed=1;collapsible=0;">
+          <mxGeometry x="499" y="70" width="353" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value="&lt;b&gt;Public raw layer&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;secom_labels_raw_public.csv · 3 cols&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="524" y="116" width="303" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="clean" value="&lt;b&gt;Clean CSV&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;ISO timestamp · Lolos/Gagal · 7 cols&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="524" y="212" width="303" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="PostgreSQL 14 · schema p05" parent="1" vertex="1" style="swimlane;html=1;startSize=30;fontStyle=1;fontFamily=Arial;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;dashed=1;collapsible=0;">
+          <mxGeometry x="937" y="70" width="346" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="stage" value="&lt;b&gt;PostgreSQL staging&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;source_row PK · 1,567 rows&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="994" y="116" width="231" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="nf" value="&lt;b&gt;3NF model (5 tables)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;PK · FK · UK · CHECK · 10 neg tests&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="962" y="212" width="296" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="star" value="&lt;b&gt;Star schema&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;fact_test_result + 3 dimensions&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="976" y="308" width="267" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="mart" value="&lt;b&gt;reporting_mart view&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;1 row per test · 17 columns&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="991" y="404" width="238" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" value="Consumption" parent="1" vertex="1" style="swimlane;html=1;startSize=30;fontStyle=1;fontFamily=Arial;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;dashed=1;collapsible=0;">
+          <mxGeometry x="1368" y="70" width="367" height="344" as="geometry" />
+        </mxCell>
+        <mxCell id="sheet" value="&lt;b&gt;Google Sheets&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;02_CLEAN_DATA = mart · 10 tabs · 12 QA&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="1393" y="116" width="317" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="looker" value="&lt;b&gt;Looker Studio&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;1 page 1600x1000 · p-chart &amp;amp; filters&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="1400" y="212" width="303" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ins" value="&lt;b&gt;QC decision&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;W31-W34 spike &amp;amp; W40 alert rule&lt;/font&gt;" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;">
+          <mxGeometry x="1422" y="308" width="260" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" parent="1" edge="1" source="src" target="raw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" parent="1" edge="1" source="raw" target="pub" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=1;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" parent="1" edge="1" source="pub" target="clean" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" parent="1" edge="1" source="clean" target="stage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=1;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" parent="1" edge="1" source="stage" target="nf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" parent="1" edge="1" source="nf" target="star" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" parent="1" edge="1" source="star" target="mart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" parent="1" edge="1" source="mart" target="sheet" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=1;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" parent="1" edge="1" source="sheet" target="looker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" parent="1" edge="1" source="looker" target="ins" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jumpStyle=arc;jumpSize=10;html=1;strokeColor=#000000;strokeWidth=1.6;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endFill=0;startFill=0;endArrow=block;endFill=1;exitX=0.5;exitY=1.0000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry x="0" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

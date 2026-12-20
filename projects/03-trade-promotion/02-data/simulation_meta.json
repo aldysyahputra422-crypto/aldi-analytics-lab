@@ -1,0 +1,13 @@
+{
+  "data_class": "SIMULASI",
+  "seed": 202603,
+  "skus": 20,
+  "days": 84,
+  "rows": 1680,
+  "start_date": "2026-01-05",
+  "end_date": "2026-03-29",
+  "raw_file": "trade_promo_raw.csv",
+  "raw_bytes": 249158,
+  "raw_sha256": "34fcd907413b0e00f102d70dd07a3637099ae34704978a8c826e49bd08c188ab",
+  "generator": "projects/03-trade-promotion/run.py"
+}

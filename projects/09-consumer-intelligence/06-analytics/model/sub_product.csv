@@ -1,0 +1,13 @@
+sub_product_id,product_id,sub_product_name
+1,1,Check cashing service
+2,1,Domestic (US) money transfer
+3,1,Foreign currency exchange
+4,2,General-purpose prepaid card
+5,2,Gift card
+6,2,Government benefit card
+7,1,International money transfer
+8,1,Mobile or digital wallet
+9,1,"Money order, traveler's check or cashier's check"
+10,2,Payroll card
+11,2,Student prepaid card
+12,1,Virtual currency

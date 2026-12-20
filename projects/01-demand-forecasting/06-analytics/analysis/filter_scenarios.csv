@@ -1,0 +1,4 @@
+scenario,rows,total_actual,wape_ma4,wape_lag7,bias_ma4,stockout_day_rate
+Default (Semua Kota 3),18536,12809.9280,0.545596,0.607692,-0.016561,0.403863
+Filter 1: MG 6 saja,9863,7105.8290,0.612127,0.686173,-0.075053,0.418635
+Filter 2: Akhir pekan (2024-06-29..30) & Ada stockout,2311,1524.1520,0.781608,0.854845,0.236431,1.000000

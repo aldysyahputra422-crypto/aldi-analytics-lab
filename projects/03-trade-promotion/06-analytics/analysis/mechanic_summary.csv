@@ -1,0 +1,4 @@
+mechanic_name,discount_rate,sku_days,units,avg_units_per_day,gross_revenue,discount_value,net_revenue,gross_margin,gross_margin_pct,baseline_margin,margin_gap_vs_baseline,negative_margin_rows,zero_volume_rows,breakeven_met_rows,breakeven_met_rate,margin_erosion_rows,margin_erosion_rate
+Regular (0%),0.00,1176,41312,35.13,1256984000,0,1256984000,378734800,0.3013,378751499,-16699,0,30,0,,0,
+TPR 10%,0.10,252,12370,49.09,356542000,35654200,320887800,81153600,0.2529,86321514,-5167914,0,4,86,0.3413,166,0.6587
+Deep Cut 20%,0.20,252,16393,65.05,476976000,95395200,381580800,26912900,0.0705,68689219,-41776319,105,8,14,0.0556,238,0.9444

@@ -1,0 +1,43 @@
+buyer_id,buyer_name,buyer_type,awards,suppliers,total_value_idr,top1_pct,top5_pct,hhi,top1_awards,top1_single_award_pct
+D181,Pemerintah Daerah Kota Surabaya,Pemerintah Daerah,39,19,511598119921.60,96.68,98.51,9347.8,1,96.68
+D398,Pemerintah Daerah Kota Makassar,Pemerintah Daerah,26,20,218367170811.29,86.10,94.67,7439.1,1,86.10
+D25,Pemerintah Daerah Provinsi Bali,Pemerintah Daerah,59,25,138920648919.59,82.84,89.18,6880.7,1,82.84
+L25,Bendahara Umum Negara (Kementerian Keuangan),Lembaga,23,22,201755529336.00,77.21,97.74,6272.3,2,69.39
+D498,Pemerintah Daerah Provinsi Sumatera Utara,Pemerintah Daerah,92,52,397976198688.60,53.22,86.60,3542.1,1,53.22
+D212,Pemerintah Daerah Provinsi Kalimantan Selatan,Pemerintah Daerah,95,48,236393786933.97,52.85,82.26,3472.4,1,52.85
+K32,Kementerian Sekretariat Negara,Kementerian,102,64,736806629718.44,55.65,73.14,3202.7,1,55.65
+K23,Kementerian Pendidikan dan Kebudayaan,Kementerian,195,168,946674189281.43,44.61,59.41,2090.9,1,44.61
+L100,Badan Nasional Pencarian dan Pertolongan,Lembaga,46,37,410945865961.36,26.14,62.90,1367.4,2,21.89
+L30,Komisi Pemberantasan Korupsi,Lembaga,59,47,168973710807.46,33.07,54.90,1308.0,1,33.07
+L7,"Badan Meteorologi, Klimatologi Dan Geofisika",Lembaga,53,38,113292130737.17,28.53,67.03,1301.2,1,28.53
+I99,Satuan Kerja Khusus Pelaksana Kegiatan Hulu Minyak dan Gas Bumi,Instansi Khusus,54,45,307107255456.72,24.12,71.65,1299.7,1,24.12
+L6,Badan Informasi Geospasial,Lembaga,30,25,140093881676.69,25.27,70.11,1278.2,2,20.41
+K4,Kementerian Energi Dan Sumber Daya Mineral,Kementerian,78,61,162339991144.18,29.85,43.82,1029.8,1,29.85
+D69,Pemerintah Daerah Provinsi DKI Jakarta,Pemerintah Daerah,395,203,932727424571.26,22.36,55.02,1025.3,1,22.36
+K18,Kementerian Pekerjaan Umum dan Perumahan Rakyat,Kementerian,1425,452,17102642036690.43,16.66,66.97,994.2,4,8.50
+D376,Pemerintah Daerah Provinsi Riau,Pemerintah Daerah,155,66,136427500578.93,26.60,45.34,880.8,1,26.60
+D264,Pemerintah Daerah Provinsi Lampung,Pemerintah Daerah,200,90,136171002067.33,23.35,51.31,872.0,1,23.35
+K11,Kementerian Komunikasi Dan Informatika,Kementerian,127,102,1479936249514.98,23.71,48.97,828.0,1,23.71
+L5,Kementerian Investasi / Badan Koordinasi Penanaman Modal,Lembaga,63,45,303314210432.14,16.62,53.47,755.5,4,6.59
+K19,Kementerian Desa Pembangunan Daerah Tertinggal dan Transmigrasi RI,Kementerian,52,50,125842595945.54,21.68,42.39,734.0,1,21.68
+L44,Perpustakaan Nasional Republik Indonesia,Lembaga,54,37,146589741681.64,11.82,47.73,639.5,2,7.81
+L46,Kejaksaan Republik Indonesia,Lembaga,45,41,3813630751716.73,11.75,38.84,588.7,1,11.75
+K27,Kementerian Perindustrian,Kementerian,87,49,425236544097.47,16.75,36.64,513.2,2,14.48
+K3,Kementerian Dalam Negeri,Kementerian,95,72,865885897307.41,12.12,37.44,479.5,2,8.53
+K10,Kementerian Keuangan,Kementerian,282,189,1665920088834.63,14.37,38.50,443.6,2,14.07
+D279,Pemerintah Daerah Provinsi Maluku,Pemerintah Daerah,111,74,101838736044.21,15.74,34.66,435.5,1,15.74
+K25,Kementerian Perencanaan Pembangunan Nasional,Kementerian,130,122,116030204492.14,9.57,37.29,403.7,1,9.57
+D502,Pemerintah Daerah Kota Medan,Pemerintah Daerah,104,57,124312329517.98,8.75,34.67,390.6,2,7.69
+D340,Pemerintah Daerah Kabupaten Mimika,Pemerintah Daerah,157,55,126305352426.46,12.69,31.29,381.5,1,12.69
+D115,Pemerintah Daerah Kabupaten Bekasi,Pemerintah Daerah,190,69,101014200072.66,11.83,32.58,374.5,6,2.45
+K1,Kementerian Agama,Kementerian,209,150,493938809248.95,7.77,31.37,341.8,3,3.24
+L40,Mahkamah Agung,Lembaga,139,89,170801557722.43,9.03,29.55,305.6,3,5.48
+D241,Pemerintah Daerah Provinsi Kalimantan Timur,Pemerintah Daerah,192,78,114978607211.79,8.82,24.48,275.1,5,2.03
+K38,Kementerian Agraria dan Tata Ruang/BPN,Kementerian,262,109,262193282884.96,8.81,27.35,273.1,2,5.06
+K5,Kementerian Hukum Dan Hak Asasi Manusia RI,Kementerian,166,117,208770317571.30,6.44,27.35,259.8,1,6.44
+D246,Pemerintah Daerah Kabupaten Kutai Kartanegara,Pemerintah Daerah,303,94,126997403695.29,5.38,22.57,210.5,18,0.77
+D252,Pemerintah Daerah Kabupaten Kutai Timur,Pemerintah Daerah,148,93,100180709378.49,4.89,18.41,181.2,3,2.05
+K9,Kementerian Kesehatan,Kementerian,493,370,766569902169.86,6.57,20.07,158.6,4,2.48
+L47,Kepolisian Negara Republik Indonesia,Lembaga,2000,1124,24768264243361.32,4.78,17.55,130.6,4,1.38
+K28,Kementerian Pertahanan,Kementerian,1052,587,4233028370340.89,3.54,16.51,125.2,1,3.54
+K26,Kementerian Perhubungan,Kementerian,712,367,1650248020127.46,3.85,15.02,101.2,6,1.23

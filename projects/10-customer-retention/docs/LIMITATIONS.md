@@ -1,0 +1,9 @@
+# Keterbatasan & Batas Interpretasi
+
+1. **Bukan data Indonesia & konteks historis**: UCI Online Retail merekam transaksi ritel hadiah berbasis Inggris tahun 2010–2011 (`United Kingdom` = 89,9% invoice bersih). Angka mutlak (£ dan rasio retensi) merupakan tolok ukur historis ritel Inggris, bukan pasar Indonesia saat ini.
+2. **Sensor kiri pada Desember 2010**: Tidak ada riwayat sebelum `2010-12-01`. Pelanggan lama yang kebetulan bertransaksi di Desember 2010 tercatat sebagai kohort `2010-12` (885 pelanggan, retensi M+1 36,61%, frekuensi 9,40×). Oleh karena itu, angka sensitivitas tanpa `2010-12` (19,94%) selalu dilaporkan berdampingan.
+3. **Sensor kanan pada November–Desember 2011**: Dataset berakhir pada `2011-12-09 12:50` (hanya 9 hari Desember). Kohort `2011-11` hanya memiliki jendela 9 hari untuk M+1 (retensi tampak 11,15%) dan `2011-12` belum memiliki M+1. Keduanya ditandai `Tersensor` dan dikeluarkan dari penyebut retensi M+1 matang.
+4. **Campuran pembeli grosir/B2B dan ritel**: Banyak pembeli memiliki AOV tinggi (£480,87 secara keseluruhan; £849,96 untuk International). Dataset tidak menyediakan atribut resmi B2B vs B2C sehingga pemisahan didekati melalui `first_order_tier`.
+5. **Tidak ada variabel churn permanen atau data penyebab**: Dataset tidak memuat kanal akuisisi, kampanye/diskon, margin, atau alasan pelanggan berhenti. Analisis menunjukkan *di mana* retensi M+1 rendah terkonsentrasi, bukan penyebab kausalnya.
+6. **Transaksi tanpa `CustomerID` (135.080 baris)**: Dikeluarkan karena tidak dapat ditautkan ke kohort pelanggan. Retensi pelanggan anonim tidak teramati.
+7. **Item non-produk (1,69% pendapatan)**: 1.547 baris biaya pengiriman/manual (`POST`, `M`, `C2`, `DOT`, `BANK CHARGES`, `PADS`) tetap dihitung dalam nilai invoice sesuai pembukuan, namun ditandai `product.is_non_product = true` agar dapat disaring terpisah bila dibutuhkan analisis margin produk murni.

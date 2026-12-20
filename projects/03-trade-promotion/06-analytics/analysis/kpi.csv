@@ -1,0 +1,2 @@
+total_rows,total_skus,total_days,promo_rows,regular_rows,total_units,gross_revenue,discount_value,net_revenue,cogs,gross_margin,gross_margin_pct,effective_discount_pct,negative_margin_rows,negative_margin_loss,zero_volume_rows,breakeven_met_rows,breakeven_met_rate,margin_erosion_rows,margin_erosion_rate,promo_margin_gap
+1680,20,84,504,1176,70075,2090502000,131049400,1959452600,1472651300,486801300,0.2484,0.0627,105,-5272600,42,100,0.1984,404,0.8016,-46944233

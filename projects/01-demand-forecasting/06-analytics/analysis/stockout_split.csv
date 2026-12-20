@@ -1,0 +1,3 @@
+status_stok,stockout_day_flag,rows,row_share,total_actual,total_pred_ma4,wape_lag7,wape_ma4,mae_lag7,mae_ma4,bias_lag7,bias_ma4,zero_sale_rows
+Tanpa stockout (0 jam),0,11050,0.596137,8584.7360,7668.8820,0.516889,0.465035,0.401571,0.361285,-0.082030,-0.106684,354
+Ada stockout (>=1 jam),1,7486,0.403863,4225.1920,4928.8993,0.792186,0.709280,0.447120,0.400327,0.165721,0.166550,1742

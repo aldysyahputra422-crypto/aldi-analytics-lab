@@ -1,0 +1,8 @@
+rule,column,rows_affected,action
+C1,sub_issue,17371,Literal 'None' converted to NULL; not imputed
+C1,company_public_response,17780,Literal 'None' converted to NULL; not imputed
+C1,state,965,Literal 'None' converted to NULL; not imputed
+C1,tags,19201,Literal 'None' converted to NULL; not imputed
+C2,state,5,Full name replaced by USPS code UM
+C3,"date_received, date_sent_to_company",23074,ISO timestamp (UTC) reduced to calendar date
+C4,all text,0,Checked for edge whitespace; none found

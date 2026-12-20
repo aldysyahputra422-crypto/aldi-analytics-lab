@@ -1,0 +1,92 @@
+[
+  [
+    "problem",
+    "In two months of warehouse picking, 36,465 units were collected across 1,568 waves.",
+    "Dalam dua bulan aktivitas gudang, 36.465 unit diambil dalam 1.568 gelombang."
+  ],
+  [
+    "problem",
+    "When one wave spreads across too many storage bins, pickers walk more for every unit.",
+    "Saat satu gelombang menyebar ke terlalu banyak lokasi rak, operator berjalan lebih jauh untuk tiap unit."
+  ],
+  [
+    "problem",
+    "Nearly a quarter of waves hit 18 or more unique locations, absorbing over 40 percent of all location visits.",
+    "Hampir seperempat gelombang mengunjungi 18 lokasi atau lebih, menyerap lebih dari 40 persen kunjungan lokasi."
+  ],
+  [
+    "solution",
+    "We built an end-to-end pipeline from raw Mendeley picking logs into PostgreSQL, Google Sheets, and Looker Studio.",
+    "Kami membangun pipeline menyeluruh dari log picking Mendeley ke PostgreSQL, Google Sheets, dan Looker Studio."
+  ],
+  [
+    "solution",
+    "Every number stays at the individual pick-unit grain, with zero shallow pre-aggregation.",
+    "Setiap angka tetap di level satu baris per unit diambil, tanpa agregasi dangkal."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, the raw tab flags real issues automatically: trailing spaces in location codes, unmapped bins, and nonstandard shoe sizes.",
+    "Di Google Sheets, tab raw menandai masalah nyata otomatis: spasi berlebih pada kode lokasi, lokasi tanpa koordinat, dan ukuran tidak standar."
+  ],
+  [
+    "sheets",
+    "The cleaning log records exact before-and-after examples, including 1,818 units picked from six unmapped locations.",
+    "Cleaning log mencatat contoh sebelum-sesudah asli, termasuk 1.818 unit yang diambil dari enam lokasi tanpa koordinat."
+  ],
+  [
+    "sheets",
+    "We normalize step by step from 1NF through 2NF to 3NF, separating waves, operators, products, aisles, and storage locations.",
+    "Normalisasi dilakukan bertahap dari 1NF ke 2NF hingga 3NF, memisahkan gelombang, operator, produk, lorong, dan lokasi rak."
+  ],
+  [
+    "sheets",
+    "Fifteen automated QA checks confirm zero variance between the spreadsheet and PostgreSQL.",
+    "Lima belas kontrol QA otomatis memastikan selisih nol antara spreadsheet dan PostgreSQL."
+  ],
+  [
+    "drawio",
+    "In draw.io, the physical ERD documents all eight 3NF tables with strict foreign keys and eight negative constraint tests.",
+    "Di draw.io, physical ERD memetakan delapan tabel 3NF dengan foreign key ketat dan delapan uji constraint negatif."
+  ],
+  [
+    "drawio",
+    "The star schema centers on fact_pick with five dimensions so reporting queries stay fast and consistent.",
+    "Star schema berpusat pada fact_pick dengan lima dimensi agar kueri pelaporan cepat dan konsisten."
+  ],
+  [
+    "looker",
+    "In Looker Studio, five KPI cards track total units, waves, average locations per wave, heavy waves, and unmapped picks.",
+    "Di Looker Studio, lima kartu KPI memantau total unit, gelombang, rata-rata lokasi per gelombang, gelombang berat, dan unit tanpa koordinat."
+  ],
+  [
+    "looker",
+    "The weekly trend shows heavy waves climbing from 14.5 percent in early September to 35 percent in mid-October.",
+    "Tren mingguan menunjukkan gelombang berat naik dari 14,5 persen di awal September menjadi 35 persen di pertengahan Oktober."
+  ],
+  [
+    "looker",
+    "Sorting the exception table by unique locations surfaces nine waves visiting 24 bins for just 24 units.",
+    "Mengurutkan tabel pengecualian menurut lokasi unik menonjolkan sembilan gelombang yang mengunjungi 24 rak hanya untuk 24 unit."
+  ],
+  [
+    "looker",
+    "In October alone, 206 of 699 waves were heavy, raising average locations per wave to 13.65.",
+    "Pada Oktober saja, 206 dari 699 gelombang tergolong berat, menaikkan rata-rata lokasi per gelombang ke 13,65."
+  ],
+  [
+    "action",
+    "Three actions follow: cap waves at 17 locations by grouping nearby aisles, map RC-01 which holds 93 percent of unmapped units, and balance heavy waves across operators.",
+    "Tiga aksi langsung: batasi gelombang maksimal 17 lokasi dengan mengelompokkan lorong berdekatan, petakan RC-01 yang menyumbang 93 persen unit tak terpetakan, dan seimbangkan gelombang berat antar operator."
+  ],
+  [
+    "caveat",
+    "One boundary: the dataset has no pick timestamps, travel distances, or dispatch accuracy, so we measure location load rather than walking minutes.",
+    "Satu batas: dataset tidak memuat stempel waktu, jarak tempuh, atau akurasi kirim, sehingga kita mengukur beban lokasi bukan menit berjalan."
+  ],
+  [
+    "end",
+    "Every metric is reproducible from raw CSV to dashboard in one command.",
+    "Setiap metrik dapat direproduksi dari CSV mentah hingga dashboard dalam satu perintah."
+  ]
+]

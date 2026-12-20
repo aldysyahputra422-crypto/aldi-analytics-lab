@@ -1,0 +1,87 @@
+[
+  [
+    "problem",
+    "Across 4,338 identified online retail customers, fewer than one in four return the next month.",
+    "Dari 4.338 pelanggan ritel online teridentifikasi, kurang dari satu dari empat kembali bulan berikutnya."
+  ],
+  [
+    "problem",
+    "Without knowing which cohorts drop fastest, CRM teams spread retention budgets evenly instead of targeting weak groups.",
+    "Tanpa tahu kohort mana yang turun paling cepat, tim CRM menyebar anggaran retensi merata alih-alih fokus pada kelompok rentan."
+  ],
+  [
+    "solution",
+    "We built a reproducible pipeline from 541,909 UCI Online Retail rows down to 397,884 valid items and 18,532 clean invoices.",
+    "Kami membangun pipeline yang dapat diulang dari 541.909 baris UCI Online Retail menjadi 397.884 item valid dan 18.532 invoice bersih."
+  ],
+  [
+    "solution",
+    "Every metric reconciles from PostgreSQL 14 to a 10-tab spreadsheet and a one-page Looker Studio dashboard.",
+    "Setiap metrik direkonsiliasi dari PostgreSQL 14 ke spreadsheet 10 tab dan dashboard Looker Studio satu halaman."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, raw invoices are flagged by rule: yellow for missing customer IDs, orange for cancellations, blue for mixed item structures.",
+    "Di Google Sheets, invoice mentah ditandai per aturan: kuning untuk ID kosong, oranye untuk pembatalan, biru untuk struktur item campuran."
+  ],
+  [
+    "sheets",
+    "The cleaning log cites real invoice IDs, removing 135,080 anonymous rows, 9,288 cancellations, and 40 zero-price lines.",
+    "Log pembersihan mencatat ID invoice asli, menyaring 135.080 baris anonim, 9.288 pembatalan, dan 40 baris harga nol."
+  ],
+  [
+    "sheets",
+    "Normalization steps from 1NF to 2NF to five 3NF tables, keeping invoice country and transaction unit price intact.",
+    "Normalisasi berjalan dari 1NF ke 2NF hingga lima tabel 3NF, menjaga negara per invoice dan harga transaksi tetap utuh."
+  ],
+  [
+    "sheets",
+    "On the QA tab, named-range formulas reconcile workbook totals against PostgreSQL with zero discrepancies across 15 checks.",
+    "Di tab QA, rumus named range merekonsiliasi total workbook terhadap PostgreSQL dengan nol selisih pada 15 pemeriksaan."
+  ],
+  [
+    "drawio",
+    "The draw.io model documents logical and physical 3NF schemas in Crow's Foot notation alongside the invoice-grain star schema.",
+    "Model draw.io mendokumentasikan skema 3NF logis dan fisik dengan notasi Crow's Foot beserta star schema grain invoice."
+  ],
+  [
+    "drawio",
+    "Four dimensions—date, cohort, customer, and country—join fact_invoice so retention flags sum cleanly without double-counting.",
+    "Empat dimensi—tanggal, kohort, pelanggan, dan negara—terhubung ke fact_invoice agar flag retensi dijumlahkan tanpa hitung ganda."
+  ],
+  [
+    "looker",
+    "In Looker Studio, scorecards show 23.65 percent mature M+1 retention, 65.58 percent repeat rate, and 8.91 million pounds in revenue.",
+    "Di Looker Studio, scorecard menampilkan retensi M+1 matang 23,65 persen, tingkat repeat 65,58 persen, dan pendapatan 8,91 juta pound."
+  ],
+  [
+    "looker",
+    "Sort the exception table by M+1 retention, and March 2011 drops to 15.04 percent—just 68 of 452 customers returned.",
+    "Urutkan tabel pengecualian menurut retensi M+1, dan Maret 2011 turun ke 15,04 persen—hanya 68 dari 452 pelanggan kembali."
+  ],
+  [
+    "looker",
+    "By first-order size, buyers under 300 pounds retain at 19.68 percent versus 27.43 percent for orders of 300 pounds or more.",
+    "Menurut order pertama, pembeli di bawah 300 pound bertahan 19,68 persen dibanding 27,43 persen untuk 300 pound ke atas."
+  ],
+  [
+    "action",
+    "First, target 30-day CRM onboarding reminders at new buyers under 300 pounds, aiming for at least 23 percent M+1 retention.",
+    "Pertama, arahkan pengingat onboarding CRM 30 hari ke pembeli baru di bawah 300 pound, target retensi M+1 minimal 23 persen."
+  ],
+  [
+    "action",
+    "Second, run win-back outreach for 285 At Risk repeat customers worth 463 thousand pounds historically who have been inactive 157 days.",
+    "Kedua, jalankan win-back bagi 285 pelanggan At Risk bernilai historis 463 ribu pound yang pasif rata-rata 157 hari."
+  ],
+  [
+    "caveat",
+    "December 2010 is left-censored with existing repeaters and December 2011 has only nine days, so both are flagged explicitly.",
+    "Desember 2010 tersensor kiri karena memuat pelanggan lama dan Desember 2011 hanya sembilan hari, sehingga keduanya ditandai jelas."
+  ],
+  [
+    "end",
+    "All SQL, workbook formulas, ERD diagrams, and this summary reproduce from one command in Aldy Analytics Lab.",
+    "Seluruh SQL, rumus workbook, diagram ERD, dan ringkasan ini dapat direproduksi dari satu perintah di Aldy Analytics Lab."
+  ]
+]

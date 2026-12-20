@@ -1,0 +1,8 @@
+field,non_null,null,distinct
+source_row,1567,0,1567
+test_timestamp,1567,0,1534
+test_date,1567,0,86
+test_time,1567,0,929
+hour_of_day,1567,0,24
+raw_label,1567,0,2
+outcome_label,1567,0,2

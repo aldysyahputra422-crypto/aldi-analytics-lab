@@ -1,0 +1,6 @@
+rfm_segment,customers,customer_share,invoices,revenue_gbp,revenue_share,avg_recency_days,avg_invoices,mature_customers,m1_retained,m1_rate_mature
+Champion,802,0.1849,10001,5400582.67,0.6060,11.0,12.47,800,431,0.5388
+Loyal,923,0.2128,4161,1691493.61,0.1898,37.5,4.51,904,279,0.3086
+One-Time / Hibernating,1656,0.3817,2143,851576.98,0.0956,179.1,1.29,1656,88,0.0531
+Recent / New,672,0.1549,1020,504648.48,0.0566,22.0,1.52,329,38,0.1155
+At Risk,285,0.0657,1207,463106.16,0.0520,156.6,4.24,285,104,0.3649

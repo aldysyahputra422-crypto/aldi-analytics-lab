@@ -1,0 +1,63 @@
+1
+00:00:00,800 --> 00:00:05,100
+Potongan harga cepat menaikkan volume, namun dapat diam-diam mengikis margin kotor.
+
+2
+00:00:05,500 --> 00:00:13,933
+Dalam simulasi 84 hari atas 20 SKU ini, promo kehilangan Rp46,9 juta dibanding hari reguler setara.
+
+3
+00:00:14,833 --> 00:00:23,200
+Untuk mengukur tambahan unit agar tiap diskon impas, kami membangun pipeline berulang di PostgreSQL, Sheets, dan Looker.
+
+4
+00:00:23,600 --> 00:00:32,467
+Setiap angka berasal dari simulasi deterministik seed 202603, berlabel jelas di setiap tab dan laporan.
+
+5
+00:00:36,267 --> 00:00:46,600
+Di Google Sheets, tab mentah menandai tiga masalah ekspor: kuning untuk teks None, oranye untuk persen campuran dan SKU tidak rapi, serta biru untuk tag multi-nilai.
+
+6
+00:00:47,000 --> 00:00:54,100
+Log pembersihan memverifikasi tiap aturan dengan rumus COUNTIF langsung: nol baris dihapus dan nol nilai diimputasi.
+
+7
+00:00:54,500 --> 00:01:02,733
+Tag multi-nilai dipecah di 1NF, atribut produk dipisah di 2NF, dan delapan tabel mencapai 3NF.
+
+8
+00:01:03,133 --> 00:01:08,833
+Di tab QA, seluruh 20 cek rekonsiliasi cocok dengan PostgreSQL tanpa selisih.
+
+9
+00:01:11,433 --> 00:01:19,133
+Di draw.io, ERD logis dan fisik memetakan delapan tabel 3NF beserta constraint basis datanya.
+
+10
+00:01:19,533 --> 00:01:28,233
+Star schema menghubungkan fact_daily_sale ke dimensi tanggal, SKU, dan promo untuk menghitung baseline dan unit impas.
+
+11
+00:01:30,833 --> 00:01:41,933
+Di Looker Studio, margin kotor Rp486,8 juta atau 24,84 persen, tetapi hanya 19,84 persen hari promo yang impas.
+
+12
+00:01:42,333 --> 00:01:50,667
+Saring ke Deep Cut 20 persen: mekanik ini memicu Rp41,8 juta erosi margin—89 persen dari total kehilangan.
+
+13
+00:01:51,067 --> 00:02:01,167
+Urutkan tabel SKU menurut selisih margin: lima SKU bermargin di bawah 20 persen rugi di setiap unit, menghasilkan 105 hari margin negatif.
+
+14
+00:02:02,567 --> 00:02:18,500
+Tiga aksi: blokir diskon 20 persen pada SKU margin di bawah 20 persen, wajibkan batas impas 2 kali, dan alihkan anggaran ke TPR 10 persen di SKU margin tinggi—satu-satunya segmen positif plus Rp433 ribu.
+
+15
+00:02:19,200 --> 00:02:27,100
+Dua batas: ini simulasi terkendali bukan data ritel nyata, dan pembanding hari setara bersifat deskriptif bukan uplift kausal.
+
+16
+00:02:28,000 --> 00:02:33,567
+Workbook, skrip SQL, model draw.io, dan ringkasan satu halaman ditautkan di bawah.

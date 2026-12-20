@@ -1,0 +1,6 @@
+rule,column,rows_affected,action
+C1,handling_flags,671,Literal 'None' converted to NULL; not imputed
+C2,storage_zone,15,Non-standard code 'CHILLER-01' standardized to 'Zona Chiller'
+C2,storage_zone,7,Non-standard code 'kering_a' standardized to 'Zona Kering A'
+C3,"as_of, received_on, expires_on",1409,ISO UTC timestamp reduced to calendar date YYYY-MM-DD
+C4,sku_name,11,Trailing whitespace trimmed; other text columns verified clean

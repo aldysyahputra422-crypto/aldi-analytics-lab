@@ -1,0 +1,6 @@
+supplier,total_lots,active_lots,stock_value_idr,at_risk_value_idr,at_risk_share_pct,expired_value_idr
+Pemasok Alpha (Sim),35,29,50852500,5825000,11.45,6200000
+Pemasok Beta (Sim),51,44,62710000,3045000,4.86,17722000
+Pemasok Gamma (Sim),27,20,27534500,657000,2.39,4769000
+Pemasok Delta (Sim),17,12,15243000,0,0.00,157500
+Pemasok Epsilon (Sim),30,21,16917000,0,0.00,96000

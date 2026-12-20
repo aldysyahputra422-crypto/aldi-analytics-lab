@@ -1,0 +1,4 @@
+shift_order,shift_name,tests,fails,passes,fail_rate,pass_rate
+1,Malam (00-07),511,32,479,0.062622,0.937378
+2,Pagi (08-15),533,37,496,0.069418,0.930582
+3,Sore (16-23),523,35,488,0.066922,0.933078
