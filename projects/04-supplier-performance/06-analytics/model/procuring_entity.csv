@@ -1,0 +1,559 @@
+procuring_entity_id,procuring_entity_name
+10,LPSE Kota Surabaya
+11,LPSE Kementerian Keuangan
+12,LPSE Provinsi Kalimantan Tengah
+13,LPSE Provinsi Daerah Istimewa Yogyakarta
+14,LPSE Provinsi Jawa Barat
+15,LPSE Provinsi Jawa Timur
+16,LPSE Provinsi Sumatera Barat
+17,LPSE Kota Denpasar
+18,LPSE Provinsi Gorontalo
+19,LPSE Kota Pekanbaru
+20,LPSE Kota Banda Aceh
+21,LPSE kota Yogyakarta
+22,LPSE Provinsi Kepulauan Riau
+23,LPSE Kota Banjarbaru
+24,LPSE Kota Banjarmasin
+25,LPSE Kementerian Pendidikan dan Kebudayaan
+26,LPSE Kota Batam
+27,LPSE Provinsi Sumatera Utara
+29,LPSE Universitas Diponegoro
+30,LPSE Universitas Negeri Makassar
+31,LPSE Kabupaten Bangka
+32,LPSE Kabupaten Semarang
+33,LPSE Provinsi Bali
+34,LPSE Kota Depok
+35,LPSE Provinsi Kalimantan Timur
+36,LPSE Provinsi Sulawesi Selatan
+37,LPSE Provinsi Nusa Tenggara Barat
+39,LPSE Provinsi Riau
+41,LPSE Provinsi Papua
+42,LPSE Provinsi Jawa Tengah
+43,LPSE Kabupaten Berau
+44,LPSE POLRI
+45,LPSE Kabupaten Luwu Utara
+47,LPSE Kementrian Kesehatan
+48,LPSE Kota Tegal
+50,LPSE Kota Payakumbuh
+51,LPSE Kabupaten Klaten
+52,LPSE Kabupaten Paser
+53,LPSE Kabupaten Kebumen
+54,LPSE Kabupaten Sleman
+56,LPSE Kabupaten Balangan
+57,LPSE Kabupaten Lamongan
+59,LPSE Kabupaten Tabalong
+60,LPSE Kabupaten Banyumas
+62,LPSE Kota Pontianak
+64,LPSE Kementerian Pekerjaan Umum & Perumahan Rakyat
+65,LPSE Badan Pertanahan Nasional
+66,LPSE Kota Tangerang
+68,LPSE ITS
+70,LPSE Provinsi Jambi
+72,LPSE Kabupaten Banyuwangi
+78,LPSE Kabupaten Ngawi
+81,LPSE Provinsi Sulawesi Tenggara
+85,LPSE Kabupaten Hulu Sungai Utara
+86,LPSE Provinsi Kepulauan Bangka Belitung
+87,LPSE DPR RI
+88,LPSE Kota Salatiga
+90,LPSE Kabupaten Pemalang
+93,LPSE Kabupaten Bandung
+94,LPSE Kabupaten Kudus
+95,LPSE Mahkamah Konstitusi
+96,LPSE Kota Pangkal Pinang
+97,LPSE Provinsi Kalimantan Barat
+98,LPSE Kabupaten Lebak
+99,LPSE Provinsi Banten
+102,LPSE Kota Prabumulih
+103,LPSE Provinsi Sumatera Selatan
+104,LPSE Kota Surakarta
+105,LPSE Kementerian Dalam Negeri
+106,LPSE Provinsi Aceh
+107,LPSE Kabupaten Muara Enim
+108,LPSE Kota Semarang
+109,LPSE ESDM
+110,LPSE Kabupaten Ketapang
+111,LPSE Kabupaten Sidoarjo
+113,LPSE Kabupaten Badung
+114,LPSE Kementrian Perhubungan
+115,LPSE Kabupaten Magelang
+116,LPSE Kabupaten Jombang
+118,LPSE Kabupaten Mempawah (Eks Pontianak)
+119,LPSE LKPP
+120,LPSE Kabupaten Lombok Tengah
+121,LPSE Provinsi Lampung
+122,LPSE Kabupaten Gresik
+126,LPSE Kementerian Perindustrian
+127,LPSE Provinsi DKI Jakarta
+128,LPSE Universitas Brawijaya
+129,LPSE Kabupaten Banjarnegara
+131,LPSE Provinsi Nusa Tenggara Timur
+132,LPSE Kota Singkawang
+133,LPSE Kabupaten Sumbawa Barat
+136,LPSE Kementerian Luar Negeri
+138,LPSE Kabupaten Temanggung
+139,LPSE Kabupaten Bangka Tengah
+140,LPSE Kabupaten Purbalingga
+141,LPSE Kabupaten Karanganyar
+142,LPSE Kota Pagar Alam
+146,LPSE Kabupaten Purworejo
+147,LPSE Kabupaten Karimun
+149,LPSE Kabupaten Parigi Moutong
+151,LPSE Kota Sabang
+152,LPSE Kabupaten Nganjuk
+153,LPSE Kabupaten Banyuasin
+154,LPSE Provinsi Sulawesi Tengah
+155,LPSE Kabupaten Kerinci
+156,LPSE Ogan Komering Ilir
+157,LPSE Kabupaten Tanah Datar
+158,LPSE Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia
+160,LPSE Kabupaten Sukoharjo
+161,LPSE Kabupaten Bengkalis
+163,LPSE Kota Bogor
+164,LPSE Kota Madiun
+165,LPSE Kabupaten Indragiri Hilir
+167,LPSE Kabupaten Jembrana
+168,LPSE Kabupaten Musi Banyuasin
+170,LPSE Kementerian Agama
+172,LPSE Kabupaten Tanah Laut
+173,LPSE Provinsi Sulawesi Utara
+174,LPSE Universitas Hasanudin
+175,LPSE Kabupaten Sekadau
+176,LPSE Kabupaten Kotawaringin Barat
+177,LPSE Kabupaten Tapin
+179,LPSE Kabupaten Belitung Timur
+180,LPSE Kota Kotamobagu
+181,LPSE Kalimantan Selatan
+182,LPSE Kabupaten Jepara
+183,LPSE Kabupaten Kotawaringin Timur
+184,LPSE Kota Tarakan
+186,LPSE Kabupaten Kuantan Singingi
+187,LPSE Kabupaten Tojo una-una
+188,LPSE Kabupaten Kuburaya
+189,LPSE Kabupaten Aceh Utara
+190,LPSE Universitas Indonesia
+191,LPSE POM
+192,LPSE Kota Malang
+193,LPSE Bandar Lampung
+194,LPSE Kementerian Ketenagakerjaan
+195,LPSE Kota Lubuklinggau
+197,LPSE Kabupaten Banjar
+198,LPSE Kabupaten Kutai Kartanegara
+200,LPSE Kabupaten Jember
+201,LPSE Kota Batu
+202,LPSE Kabupaten Pekalongan
+203,LPSE Kabupaten Blitar
+204,LPSE Kabupaten Madiun
+205,LPSE Kota Blitar
+207,LPSE Kabupaten Kediri
+210,LPSE MPR RI
+211,LPSE Kabupaten Grobogan
+212,LPSE Kementerian Pertanian
+213,LPSE Universitas Tadulako
+214,LPSE Kota Palu
+218,LPSE Kementerian Kelautan dan Perikanan
+219,LPSE Kabupaten Minahasa Utara
+220,LPSE Kabupaten Wonosobo
+222,LPSE Kabupaten Sumbawa
+225,LPSE Kota Tangerang Selatan
+226,LPSE Kabupaten Batanghari
+228,LPSE Kabupaten Sragen
+230,LPSE Kabupaten Sarolangun
+231,LPSE Kabupaten Enrekang
+232,LPSE Kabupaten Kampar
+233,LPSE Kabupaten Halmahera Utara
+234,LPSE Kota Makassar
+235,LPSE Kota Pare-pare
+236,LPSE TVRI
+237,LPSE Kabupaten Lampung Tengah
+238,LPSE Kabupaten Bengkulu Utara
+239,LPSE Kabupaten Lebong
+242,LPSE Kabupaten Donggala
+243,LPSE Kementerian Pembangunan Daerah Tertinggal
+244,LPSE Kabupaten Bojonegoro
+245,LPSE Kabupaten Serang
+246,LPSE Kabupaten Situbondo
+247,LPSE Kabupaten Malang
+248,LPSE Kabupaten Sumenep
+249,LPSE Kabupaten Kutai Barat
+250,LPSE Kabupaten Maros
+251,LPSE Kota Palembang
+252,SPSE - Kementerian Hukum dan HAM RI
+253,LPSE Kabupaten Majalengka
+254,LPSE Kabupaten Pelalawan
+255,LPSE Kabupaten Magetan
+256,LPSE Kabupaten Lumajang
+257,LPSE Kabupaten Blora
+258,LPSE Kabupaten Belitung
+259,LPSE Kota Jambi
+260,LPSE Kota Bandung
+261,LPSE Kota Lhokseumawe
+263,LPSE Provinsi Sulawesi Barat
+264,LPSE Kabupaten Penajam Paser Utara
+265,LPSE Pemkab Sinjai
+267,LPSE Provinsi Bengkulu
+268,LPSE Kabupaten Bulungan
+269,LPSE Kabupaten Muaro Jambi
+270,LPSE Kabupaten Barito Kuala
+271,LPSE Kabupaten Merauke
+272,LPSE Universitas Sumatera Utara
+274,LPSE Kabupaten Pesawaran
+275,LPSE Badan Pusat Statistik
+276,LPSE Kementerian Perdagangan RI
+277,LPSE Kabupaten Tapanuli Utara
+278,LPSE Kota Bengkulu
+279,LPSE Kota Magelang
+280,LPSE Kabupaten Boyolali
+281,LPSE Kabupaten Polewali Mandar
+282,LPSE Kabupaten Hulu Sungai Selatan
+283,LPSE Kabupaten Rokan Hulu
+284,LPSE Kabupaten Minahasa Tenggara
+285,LPSE Kabupaten Bantul
+286,LPSE Kabupaten Cilacap
+287,LPSE Kabupaten Tegal
+288,LPSE Provinsi Maluku
+289,LPSE Kabupaten Mamuju
+290,LPSE Kabupaten Tanjung Jabung Barat
+291,LPSE Kementerian Kehutanan
+292,LPSE Kabupaten Bulukumba
+294,LPSE Kabupaten Sitaro
+295,LPSE Kabupaten Morowali
+296,LPSE Kabupaten Aceh Tengah
+298,LPSE Kabupaten Sanggau
+299,LPSE Kota Cimahi
+300,LPSE Kabupaten Mojokerto
+301,LPSE Kabupaten Pasaman Barat
+302,LPSE Universitas Andalas
+304,LPSE Kabupaten Langkat
+305,LPSE Kabupaten Lampung Barat
+306,LPSE Kabupaten Lamandau
+308,LPSE Kota Medan
+309,LPSE Kabupaten Siak
+310,LPSE Kabupaten Ngada
+311,LPSE Kabupaten Musi Rawas
+312,LPSE Kota Bontang
+313,LPSE Kota Dumai
+314,LPSE Kabupaten Wonogiri
+315,LPSE Hulu Sungai Tengah
+316,LPSE Kota Balik Papan
+317,LPSE Kabupaten Tanah Bumbu
+318,LPSE Kota Cilegon
+319,LPSE Kabupaten Probolinggo
+320,LPSE Kabupaten Bengkulu Selatan
+321,LPSE Kabupaten Malinau
+322,LPSE Kabupaten Kapuas
+324,LPSE Kota Mojokerto
+325,LPSE Kabupaten Pohuwato
+326,LPSE Kabupaten Tebo
+328,LPSE Kabupaten Lampung Utara
+329,LPSE Kota Bitung
+330,LPSE Kabupaten Aceh Tenggara
+331,LPSE Kabupaten Tanjung Jabung Timur
+332,LPSE Kabupaten Tasikmalaya
+333,LPSE Kabupaten Tangerang
+334,LPSE Kabupaten Pati
+335,LPSE Kabupaten Wajo
+336,LPSE Kabupaten Seruyan
+337,LPSE Kabupaten Pringsewu
+338,LPSE Kabupaten Nunukan
+340,LPSE Kabupaten Bangka Barat
+341,LPSE Kota Ternate
+342,LPSE Kabupaten Samosir
+343,LPSE Kabupaten Komering Ulu Selatan
+344,LPSE Kabupaten Bolmong Utara
+345,LPSE Kabupaten Sintang
+346,LPSE Badan Narkotika Nasional
+347,LPSE Kota Palopo
+348,LPSE Kabupaten Muko Muko
+349,LPSE Kota Manado
+350,LPSE Kabupaten Gianyar
+352,LPSE Kabupaten Bekasi
+353,LPSE Kabupaten Barito Selatan
+355,LPSE Kabupaten Natuna
+357,LPSE Kabupaten Ogan Ilir
+358,LPSE Kabupaten Buleleng
+359,LPSE Kota Bekasi
+361,LPSE Provinsi Maluku Utara
+362,LPSE LIPI
+364,LPSE Kabupaten Kutai Timur
+365,LPSE Anambas
+366,LPSE Kementrian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi
+367,LPSE Kabupaten Kulon Progo
+369,LPSE Kabupaten Bangka Selatan
+370,LPSE Kota Langsa
+371,LPSE Kementrian Koperasi UKM
+372,LPSE Kota Palangkaraya
+373,LPSE Kabupaten Mandailing Natal
+374,LPSE Kabupaten Belu
+376,LPSE Kabupaten Indragiri Hulu
+377,LPSE Kabupaten Kepahiang
+378,LPSE Kabupaten Serdang Bedagai
+379,LPSE Kabupaten Gunung Mas
+380,LPSE Kabupaten Pasuruan
+381,LPSE Kabupaten Lombok Barat
+382,LPSE Badan Nasional Penanggulangan Bencana
+383,LPSE Kabupaten Simeulue
+384,LPSE Badan Koordinasi Penanaman Modal
+385,LPSE Kota Solok
+388,LPSE Kota Tanjung Balai
+390,LPSE Kabupaten Rejang Lebong
+392,LPSE Kabupaten Barito Timur
+393,LPSE Kabupaten Kayong Utara
+395,LPSE Kabupaten Lombok Timur
+396,LPSE Kota Mataram
+398,LPSE Kabupaten Cirebon
+399,LPSE Badan Informasi Geospasial
+400,LPSE Kabupaten Majene
+401,LPSE Kabupaten Ogan Komering Ulu
+404,LPSE Kabupaten Sidenreng Rappang
+405,LPSE Kota Baubau
+407,LPSE Kabupaten Asahan
+409,LPSE Kabupaten Manggarai Barat
+410,LPSE Kota Probolinggo
+412,LPSE Kabupaten Labuan Batu Selatan
+413,LPSE Kabupaten Sampang
+414,LPSE Kabupaten Sukamara
+415,LPSE Kabupaten Tuban
+418,LPSE Kabupaten Cianjur
+419,LPSE Kota Pasuruan
+420,LPSE Kabupaten Humbang Hasundutan
+421,LPSE Kabupaten Halmahera Selatan
+422,LPSE Kabupaten Luwu Timur
+423,LPSE Kabupaten Demak
+424,LPSE Badan Intelijen Negara
+425,LPSE Kabupaten Bungo
+426,LPSE Kabupaten Aceh Besar
+427,LPSE Kabupaten Kotabaru
+428,LPSE Kota Banjar
+430,LPSE Kabupaten Konawe Selatan
+431,LPSE Kabupaten Kaur
+432,LPSE Kabupaten Sumedang
+433,LPSE Kabupaten Klungkung
+434,LPSE Kabupaten Lahat
+435,LPSE Kabupaten Manokwari
+436,LPSE Kabupaten Minahasa Selatan
+437,LPSE Kabupaten Sigi
+438,LPSE Kabupaten Katingan
+439,LPSE Kota Kupang
+440,LPSE Kota Tasikmalaya
+441,LPSE Kabupaten Muna
+443,LPSE Kabupaten Dharmasraya
+444,LPSE Kabupaten Bengkayang
+445,LPSE Kota Tebing Tinggi
+447,LPSE Kabupaten Ogan Komering Ulu Timur
+448,LPSE Kabupaten Wakatobi
+449,LPSE Kabupaten Tulungagung
+450,LPSE Kota Sungai Penuh
+451,LPSE Kabupaten Buton
+452,LPSE Kabupaten Gorontalo Utara
+453,LPSE Kabupaten Pamekasan
+456,LPSE Kabupaten Banggai
+457,LPSE Kabupaten Sumba Barat
+458,LPSE Kabupaten Barito Utara
+459,LPSE Kabupaten Meranti
+460,LPSE Kabupaten Aceh Selatan
+461,LPSE Kabupaten Manggarai Timur
+462,LPSE Kabupaten Dairi
+463,LPSE Kabupaten Boalemo
+464,LPSE Kota Bima
+466,LPSE Kabupaten Jeneponto
+468,LPSE Universitas Syiah Kuala Banda Aceh
+469,LPSE Badan SAR Nasional
+470,LPSE Kabupaten Pandeglang
+471,LPSE Kabupaten Padang Lawas Utara
+472,LPSE Kabupaten Bondowoso
+473,LPSE Kabupaten Rote Ndao
+474,LPSE Kabupaten Kolaka
+475,LPSE Kabupaten Bolaang Mongondow
+476,LPSE Kabupaten Tanggamus
+477,LPSE Kabupaten Pulau Morotai
+478,LPSE Kota Gunungsitoli
+479,LPSE Kabupaten Dompu
+481,LPSE Kabupaten Labuhan Batu
+482,LPSE Kemanterian Pertahanan Republik Indonesia
+483,LPSE Kabupaten Pulang Pisau
+484,LPSE Kabupaten Rokan Hilir
+486,LPSE Kabupaten Tulang Bawang Barat
+487,LPSE Kabupaten Lombok Utara
+488,LPSE Kabupaten Kapuas Hulu
+489,LPSE Kab. Mentawai
+490,LPSE Universitas Lampung
+491,LPSE Lembaga Sandi Negara
+492,LPSE Kabupaten Bombana
+493,LPSE Kota Serang
+494,LPSE Kabupaten Simalungun
+495,LPSE Kabupaten Bintan
+496,LPSE Kabupaten Landak
+497,LPSE Kabupaten Gayo Lues
+498,LPSE Kabupaten Aceh Barat
+500,LPSE Kabupaten Bangkalan
+501,LPSE Kabupaten Kendal
+502,LPSE Kabupaten Luwu
+504,LPSE Kabupaten Tabanan
+505,LPSE Kabupaten Aceh Tamiang
+506,LPSE Kabupaten Kepulauan Sangihe
+507,LPSE Kabupaten Timor Tengah Selatan
+508,LPSE Kabupaten Aceh Singkil
+510,LPSE Kabupaten Murung Raya
+511,LPSE Kabupaten Tolitoli
+513,LPSE Kabupaten Karangasem
+514,LPSE Kabupaten Bireuen
+515,LPSE Kabupaten Bengkulu Tengah
+516,LPSE Kabupaten Karo
+517,LPSE Kabupaten Aceh Timur
+518,LPSE Kota Tidore Kepulauan
+519,LPSE Kementerian Pemuda dan Olahraga
+521,LPSE Kabupaten Soppeng
+523,LPSE Kota Padangsidimpuan
+524,LPSE BMKG
+525,LPSE Kabupaten Konawe
+526,LPSE Kota Pematangsiantar
+527,LPSE Polda Banten
+528,LPSE Setjen Watannas
+531,LPSE POLDA GORONTALO
+532,LPSE Polda Kalimantan Timur
+533,LPSE Polda Kalimantan Barat
+534,LPSE Polda Kalimantan Tengah
+536,LPSE POLDA Kepulauan Riau
+538,LPSE Badan Pengusaha Batam
+539,LPSE Kabupaten Bima
+540,LPSE Kabupaten Melawi
+541,LPSE Polda Sulawesi Utara
+542,LPSE POLDA SULAWESI TENGAH
+544,LPSE POLDA SULSEL
+546,LPSE Polda Sumatera Utara
+547,LPSE Badan Nasional Penanggulangan Terorisme
+548,LPSE Kabupaten Nagan Raya
+549,LPSE Kabupaten Deli Serdang
+550,LPSE Kabupaten Subulussalam
+551,LPSE Kabupaten Kupang
+552,LPSE Kabupaten Bolaang Mongondow Selatan
+553,LPSE Kabupaten Bangli
+554,LPSE Kota Tomohon
+555,LPSE Mahkamah Agung
+556,LPSE DPD RI
+558,LPSE Kabupaten Toba Samosir
+559,LPSE Kabupaten Fakfak
+561,LPSE Polda Maluku Utara
+562,LPSE Kabupaten Sumba Tengah
+564,LPSE Kabupaten Seluma
+565,LPSE Kabupaten Pidie
+566,LPSE Kabupaten Bone
+567,LPSE Kabupaten Nias Selatan
+568,LPSE Polda Aceh
+569,LPSE Polda Jawa Tengah
+570,LPSE Kabupaten Kepulauan Selayar
+571,LPSE Kota Kendari
+572,LPSE Polda Kalimantan Selatan
+573,LPSE Polda NTT
+576,LPSE Polda Metro Jaya
+578,LPSE Polda Jawa Barat
+579,LPSE Polda Bali
+581,LPSE Polda Jawa Timur
+584,LPSE Universitas Sam Ratulangi
+585,LPSE Kabupaten Empat Lawang
+586,LPSE Kabupaten Poso
+588,LPSE TNI ANGKATAN LAUT
+589,LPSE Kabupaten Indramayu
+590,LPSE Kota Kediri
+591,LPSE Polda Lampung Selatan
+592,LPSE Kabupaten Bener Meriah
+593,LPSE Kabupaten Nias
+594,LPSE Kabupaten Tana Tidung
+596,LPSE Kota Samarinda
+597,LPSE Kabupaten Tapanuli Selatan
+598,LPSE Kota Binjai
+599,LPSE Kabupaten Pesisir Selatan
+601,LPSE Kabupaten Bogor
+603,LPSE Tentara Nasional Indonesia
+604,LPSE Labuahan Batu Utara
+605,LPSE TNI ANGKATAN UDARA
+606,LPSE Kabupaten Gorontalo
+607,LPSE Kabupaten Raja Ampat
+609,LPSE Kabupaten Sukabumi
+611,LPSE Kabupaten Sikka
+612,LPSE Kabupaten Sumba Timur
+614,LPSE Kabupaten Merangin
+615,LPSE Kabupanten Sijunjung
+616,LPSE PT Angkasa Pura II (Persero)
+617,LPSE Kabupaten Sabu Raijua
+618,LPSE Kabupaten Maluku Tenggara
+619,LPSE Kabupaten Barru
+620,LPSE Kabupaten Kolaka Utara
+621,LPSE Kabupaten Gunung Kidul
+622,LPSE Kabupaten Tana Toraja
+623,LPSE Kabupaten Buton Utara
+624,LPSE Kota Padang
+625,LPSE Kabupaten Aceh Barat Daya
+626,LPSE Kabupaten Banggai Kepulauan
+628,LPSE Kabupaten Aceh Jaya
+629,LPSE Kabupaten Kay Kanan
+631,LPSE Kabupaten Flores Timur
+633,LPSE Kabupaten Manggarai
+634,LPSE Kabupaten Pakpak Bharat
+636,LPSE Polda Papua
+638,LPSE TNI Angkatan Darat
+639,LPSE Kabupaten Mimika
+640,LPSE Kabupaten Toraja Utara
+641,LPSE Provinsi Papua Barat
+642,LPSE Kabupaten Nias Utara
+643,LPSE Kabupaten Takalar
+644,LPSE Kabupaten Gowa
+645,LPSE Kabupaten Agam
+647,LPSE Kabupaten Jayapura
+648,LPSE Kabupaten Keerom
+649,LPSE Lembaga Ketahanan Nasional
+650,LPSE Kabupaten Bolaang Mongondow Timur
+652,LPSE Kabupaten Tapanuli Tengah
+654,LPSE Kota Ambon
+655,LPSE POLDA MALUKU
+656,LPSE Kota Sawahlunto
+658,LPSE Kabupaten Konawe Kepulauan
+660,LPSE Kabupaten Mamuju Utara
+661,LPSE Kabupaten Penukal Abab Lematang Ilir
+662,LPSE Polda Sumatera Barat
+663,LPSE Kota Pariaman
+664,LPSE KABUPATEN MAMASA
+665,LPSE Kabupaten Talaud
+666,LPSE Kabupaten Nagekeo
+667,LPSE Kabupaten Purwakarta
+668,LPSE Kabupaten Padang Lawas
+669,LPSE Kabupaten Nias Barat
+670,LPSE Kejaksaan Agung
+672,LPSE Kabupaten Ciamis
+673,Kota Tanjung Pinang
+674,LPSE Kabupaten Kepulauan Aru
+675,LPSE Kabupaten Musi Rawas Utara
+676,LPSE Kabupaten Batu Bara
+677,LPSE Kabupaten Buol
+678,LPSE Morowali Utara
+679,LPSE Kabupaten Asmat
+680,LPSE Kabupaten Lembata
+681,LPSE Kabupaten Timor Tengah Utara
+682,LPSE Kabupaten Mesuji
+683,LPSE Kementerian Komunikasi dan Informatika
+684,LPSE Kabupaten Malaka
+685,LPSE Kota Gorontalo
+686,LPSE PDAM Kota Malang
+688,LPSE Kabupaten Maluku Tenggara Barat
+694,LPSE Kabupaten Seram Bagian Timur
+695,LPSE Kabupaten Puncak Jaya
+697,LPSE Kabupaten Buru
+698,LPSE Kabupaten Halmahera Barat
+699,LPSE Kota Tual
+702,LPSE Kabupaten Alor
+703,LPSE Kabupaten Bandung Barat
+707,LPSE Kabupaten Biak Numfor
+713,Badan Keamanan Laut Republik Indonesia
+715,LPSE Kabupaten Kepulauan Sula
+716,LPSE PROVINSI KALIMANTAN UTARA
+717,LPSE Kabupaten Padang Pariaman
+718,LPSE Kabupaten Solok Selatan
+719,LPSE Kabupaten Buton Selatan
+720,LPSE Kabupaten Buru Selatan
+721,LPSE Kabupaten Maluku Tengah
+722,LPSE Kabupaten Halmahera Timur
+723,LPSE Kabupaten Pesisir Barat
+724,LPSE Komisi Pemilihan Umum
+725,LPSE KABUPATEN NABIRE
+729,LPSE Kabupaten Halmahera Tengah

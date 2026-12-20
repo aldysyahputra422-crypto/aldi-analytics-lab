@@ -1,0 +1,87 @@
+[
+  [
+    "problem",
+    "In 2023, Indonesia published 19,594 completed goods and services procurement awards worth 71.60 trillion rupiah.",
+    "Pada 2023, Indonesia menerbitkan 19.594 penetapan pengadaan barang dan jasa senilai Rp71,60 triliun."
+  ],
+  [
+    "problem",
+    "Procurement leaders need to know which buyers rely too heavily on a few suppliers, creating supply disruption exposure.",
+    "Pimpinan pengadaan perlu tahu pembeli mana yang terlalu bergantung pada sedikit pemasok sehingga rentan gangguan pasokan."
+  ],
+  [
+    "solution",
+    "We built a reproducible pipeline from Open Contracting observation data to PostgreSQL, a ten-tab workbook, and a Looker specification.",
+    "Kami membangun alur yang bisa diulang dari data observasi Open Contracting ke PostgreSQL, workbook sepuluh tab, dan spesifikasi Looker."
+  ],
+  [
+    "solution",
+    "Supplier names are deterministically anonymized to respect license rules, merging 7,121 raw IDs into 6,654 canonical suppliers.",
+    "Nama pemasok dianonimkan secara deterministik sesuai lisensi, menggabungkan 7.121 ID mentah menjadi 6.654 pemasok kanonik."
+  ],
+  [
+    "sheets",
+    "In Google Sheets, the raw tab flags real issues automatically: missing buyer IDs in yellow, 1970 placeholder dates in orange, and a multi-supplier cell in blue.",
+    "Di Google Sheets, tab mentah menandai masalah nyata otomatis: ID pembeli kosong kuning, tanggal 1970 oranye, dan sel multi-pemasok biru."
+  ],
+  [
+    "sheets",
+    "The cleaning log pairs real IDs with formula counts, recovering 343 buyer names via functional dependency and excluding four ineligible rows from concentration.",
+    "Log pembersihan memasangkan ID asli dengan rumus hitungan, memulihkan 343 nama pembeli lewat dependensi fungsional dan mengeluarkan empat baris tak layak."
+  ],
+  [
+    "sheets",
+    "Normalization progresses step by step: splitting multi-supplier awards in 1NF, separating partial dependencies in 2NF, and removing transitive buyer-type links in 3NF.",
+    "Normalisasi berjalan bertahap: memecah multi-pemasok di 1NF, memisahkan dependensi parsial di 2NF, dan menghapus tautan transitif jenis pembeli di 3NF."
+  ],
+  [
+    "sheets",
+    "The QA tab reconciles every spreadsheet KPI directly against PostgreSQL with zero discrepancies across 19,590 eligible awards.",
+    "Tab QA mencocokkan setiap KPI spreadsheet langsung terhadap PostgreSQL tanpa selisih di 19.590 penetapan layak."
+  ],
+  [
+    "drawio",
+    "In draw.io, the logical and physical ERDs document ten 3NF tables with strict keys and check constraints.",
+    "Di draw.io, ERD logis dan fisik mendokumentasikan sepuluh tabel 3NF dengan kunci dan constraint ketat."
+  ],
+  [
+    "drawio",
+    "The star schema centers on fact_award at one row per awarded process, connected to five dimensions for fast BI queries.",
+    "Star schema berpusat pada fact_award satu baris per proses penetapan, terhubung ke lima dimensi untuk kueri BI cepat."
+  ],
+  [
+    "looker",
+    "Overall national concentration looks low at an HHI of 91.4, with the top five suppliers holding 16.91 percent of value.",
+    "Secara nasional konsentrasi tampak rendah di HHI 91,4, dengan lima pemasok teratas memegang 16,91 persen nilai."
+  ],
+  [
+    "looker",
+    "Sort material buyers above 100 billion rupiah by concentration, and seven buyers jump past the 2,500 high-HHI threshold.",
+    "Urutkan pembeli material di atas Rp100 miliar menurut konsentrasi, dan tujuh pembeli melewati ambang HHI tinggi 2.500."
+  ],
+  [
+    "looker",
+    "A sensitivity test removing each buyer's single largest award splits them: Surabaya drops from 9,348 to 1,046, driven by one giant package.",
+    "Uji sensitivitas tanpa satu paket terbesar memisahkan mereka: Surabaya turun dari 9.348 ke 1.046 karena satu paket raksasa."
+  ],
+  [
+    "looker",
+    "Three buyers stay above 2,500 even without their largest award: State Treasury BUN at 3,967, North Sumatra at 3,242, and South Kalimantan at 3,054.",
+    "Tiga pembeli tetap di atas 2.500 walau paket terbesarnya dikeluarkan: BUN 3.967, Sumatera Utara 3.242, dan Kalimantan Selatan 3.054."
+  ],
+  [
+    "action",
+    "Procurement units at BUN, North Sumatra, and South Kalimantan should broaden qualified supplier lists across packages, while single-package outliers need lotting and backup plans.",
+    "UKPBJ BUN, Sumatera Utara, dan Kalimantan Selatan perlu memperluas daftar pemasok lintas paket, sementara pembeli paket tunggal butuh pemecahan paket dan rencana cadangan."
+  ],
+  [
+    "caveat",
+    "One boundary: OCDS stops at contract awards, with no delivery or defect data, so high HHI signals disruption exposure, not proven supplier failure.",
+    "Satu batas: OCDS berhenti di penetapan pemenang tanpa data pengiriman atau cacat, jadi HHI tinggi menandai paparan gangguan, bukan bukti kegagalan pemasok."
+  ],
+  [
+    "end",
+    "Every number comes from rerunnable SQL and verified public data. Full workbook, ERD, and one-page summary are linked in the repository.",
+    "Setiap angka berasal dari SQL yang bisa dijalankan ulang dan data publik terverifikasi. Workbook, ERD, dan ringkasan satu halaman tertaut di repositori."
+  ]
+]

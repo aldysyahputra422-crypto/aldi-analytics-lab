@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:11,100
+Pada 2023, Indonesia menerbitkan 19.594 penetapan pengadaan barang dan jasa senilai Rp71,60 triliun.
+
+2
+00:00:11,500 --> 00:00:18,533
+Pimpinan pengadaan perlu tahu pembeli mana yang terlalu bergantung pada sedikit pemasok sehingga rentan gangguan pasokan.
+
+3
+00:00:19,433 --> 00:00:27,833
+Kami membangun alur yang bisa diulang dari data observasi Open Contracting ke PostgreSQL, workbook sepuluh tab, dan spesifikasi Looker.
+
+4
+00:00:28,233 --> 00:00:39,367
+Nama pemasok dianonimkan secara deterministik sesuai lisensi, menggabungkan 7.121 ID mentah menjadi 6.654 pemasok kanonik.
+
+5
+00:00:43,167 --> 00:00:53,900
+Di Google Sheets, tab mentah menandai masalah nyata otomatis: ID pembeli kosong kuning, tanggal 1970 oranye, dan sel multi-pemasok biru.
+
+6
+00:00:54,300 --> 00:01:05,100
+Log pembersihan memasangkan ID asli dengan rumus hitungan, memulihkan 343 nama pembeli lewat dependensi fungsional dan mengeluarkan empat baris tak layak.
+
+7
+00:01:05,500 --> 00:01:17,667
+Normalisasi berjalan bertahap: memecah multi-pemasok di 1NF, memisahkan dependensi parsial di 2NF, dan menghapus tautan transitif jenis pembeli di 3NF.
+
+8
+00:01:18,067 --> 00:01:27,967
+Tab QA mencocokkan setiap KPI spreadsheet langsung terhadap PostgreSQL tanpa selisih di 19.590 penetapan layak.
+
+9
+00:01:30,567 --> 00:01:38,500
+Di draw.io, ERD logis dan fisik mendokumentasikan sepuluh tabel 3NF dengan kunci dan constraint ketat.
+
+10
+00:01:38,900 --> 00:01:47,167
+Star schema berpusat pada fact_award satu baris per proses penetapan, terhubung ke lima dimensi untuk kueri BI cepat.
+
+11
+00:01:49,767 --> 00:01:59,233
+Secara nasional konsentrasi tampak rendah di HHI 91,4, dengan lima pemasok teratas memegang 16,91 persen nilai.
+
+12
+00:01:59,633 --> 00:02:08,567
+Urutkan pembeli material di atas Rp100 miliar menurut konsentrasi, dan tujuh pembeli melewati ambang HHI tinggi 2.500.
+
+13
+00:02:08,967 --> 00:02:20,367
+Uji sensitivitas tanpa satu paket terbesar memisahkan mereka: Surabaya turun dari 9.348 ke 1.046 karena satu paket raksasa.
+
+14
+00:02:20,767 --> 00:02:35,567
+Tiga pembeli tetap di atas 2.500 walau paket terbesarnya dikeluarkan: BUN 3.967, Sumatera Utara 3.242, dan Kalimantan Selatan 3.054.
+
+15
+00:02:36,967 --> 00:02:48,667
+UKPBJ BUN, Sumatera Utara, dan Kalimantan Selatan perlu memperluas daftar pemasok lintas paket, sementara pembeli paket tunggal butuh pemecahan paket dan rencana cadangan.
+
+16
+00:02:49,367 --> 00:03:00,167
+Satu batas: OCDS berhenti di penetapan pemenang tanpa data pengiriman atau cacat, jadi HHI tinggi menandai paparan gangguan, bukan bukti kegagalan pemasok.
+
+17
+00:03:01,067 --> 00:03:09,900
+Setiap angka berasal dari SQL yang bisa dijalankan ulang dan data publik terverifikasi. Workbook, ERD, dan ringkasan satu halaman tertaut di repositori.
