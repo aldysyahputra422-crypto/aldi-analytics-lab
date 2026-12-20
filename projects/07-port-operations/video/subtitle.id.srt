@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:09,167
+Dari 2018 hingga 2023, Indonesia mencatat 1,07 juta kunjungan kapal, naik 38,5 persen.
+
+2
+00:00:09,567 --> 00:00:19,167
+Pada akhir 2023, kapal tinggal 1,27 hari di Indonesia, terlama kelima dari 22 negara dan 1,75 kali Singapura.
+
+3
+00:00:20,067 --> 00:00:26,833
+Untuk melacak tekanan kapasitas tambatan, kami membangun pipeline reproduktif dari observasi resmi UNCTADstat.
+
+4
+00:00:27,233 --> 00:00:37,533
+Satu skrip Python memverifikasi hash SHA-256, menggabungkan 2.388 baris semesteran, memuat PostgreSQL, dan menjalankan validasi.
+
+5
+00:00:41,333 --> 00:00:49,000
+Di Google Sheets, tab mentah menandai masalah dengan warna: kuning untuk sel kosong, oranye untuk spasi, biru untuk agregat.
+
+6
+00:00:49,400 --> 00:00:58,433
+Log pembersihan mencatat perubahan nyata, membakukan 266 label Ro-Ro sambil menjaga 596 median kosong tetap NULL.
+
+7
+00:00:58,833 --> 00:01:07,267
+Berikutnya, tab melangkah dari periode atomik 1NF ke entitas 2NF dan tujuh tabel 3NF tanpa pengulangan transitif.
+
+8
+00:01:07,667 --> 00:01:14,467
+Lima belas cek QA merekonsiliasi Sheets dengan PostgreSQL tanpa selisih dan mencegah hitung ganda All ships.
+
+9
+00:01:17,067 --> 00:01:25,300
+Di draw.io, empat halaman dibangkitkan langsung dari metadata PostgreSQL, menampilkan ERD logis dan fisik Crow's Foot.
+
+10
+00:01:25,700 --> 00:01:32,833
+Star schema berpusat pada fact_port_call, memisahkan kunjungan aditif dari median hari yang non-aditif.
+
+11
+00:01:35,433 --> 00:01:44,333
+Looker Studio membaca tab bersih pada satu halaman, menampilkan 101.886 kunjungan dan median 1,27 hari Indonesia.
+
+12
+00:01:44,733 --> 00:01:52,367
+Bandingkan per jenis kapal: kapal curah kering di Indonesia tinggal 2,58 hari, 2,58 kali Singapura.
+
+13
+00:01:52,767 --> 00:02:05,333
+Filter ke Indonesia selama dua belas semester: curah cair melonjak 88,7 persen ke 13.444 pada 1,34 hari, terlama kedua dari 22 negara.
+
+14
+00:02:06,733 --> 00:02:14,200
+Pertama, audit utilisasi tambatan dan laju pemompaan curah cair, menargetkan 1,10 hari dalam dua semester.
+
+15
+00:02:14,600 --> 00:02:23,467
+Kedua, tinjau jadwal curah kering menuju median dunia 2,08 hari dan tandai segmen di atas 1,25 kali dunia.
+
+16
+00:02:24,167 --> 00:02:32,767
+Catatan: UNCTADstat melaporkan median nasional per semester, bukan per terminal, jadi ini memandu lokasi audit, bukan penyebab.
+
+17
+00:02:33,667 --> 00:02:40,867
+Seluruh skrip, cek SQL, workbook, diagram, dan ringkasan dapat direproduksi di Aldy Analytics Lab.
