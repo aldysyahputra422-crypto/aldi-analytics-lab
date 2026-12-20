@@ -1,0 +1,7 @@
+margin_tier,mechanic_name,discount_rate,sku_days,units,baseline_units,gross_margin,baseline_margin,margin_gap_vs_baseline,negative_margin_rows,breakeven_met_rows,breakeven_met_rate,margin_erosion_rows
+Margin rendah (<20%),TPR 10%,0.10,42,2482,1751.4,4329800,7396156,-3066356,0,0,0.0000,42
+Margin rendah (<20%),Deep Cut 20%,0.20,105,7839,4361.0,-5272600,19419579,-24692179,105,0,0.0000,105
+Margin sedang (20-32%),TPR 10%,0.10,70,3200,2354.9,15139500,17674271,-2534771,0,15,0.2143,55
+Margin sedang (20-32%),Deep Cut 20%,0.20,91,5177,2909.5,9511700,24066937,-14555237,0,0,0.0000,91
+Margin tinggi (>=32%),TPR 10%,0.10,140,6688,4949.2,61684300,61251087,433213,0,71,0.5071,69
+Margin tinggi (>=32%),Deep Cut 20%,0.20,56,3377,1910.4,22673800,25202703,-2528903,0,14,0.2500,42

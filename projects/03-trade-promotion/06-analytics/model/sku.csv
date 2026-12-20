@@ -1,0 +1,21 @@
+sku_code,brand_id,sku_name,list_price,cost
+SKU-01,7,SegerTea Melati 500ml,12000,7000
+SKU-02,7,SegerTea Lemon 1L,18000,14900
+SKU-03,7,SegerTea Oolong 500ml,15000,10800
+SKU-04,4,KopiNusa Latte 250ml,22000,13600
+SKU-05,4,KopiNusa Black 250ml,20000,15000
+SKU-06,5,KriukJaya Kentang 120g,24000,14400
+SKU-07,5,KriukJaya Singkong 150g,16000,13400
+SKU-08,5,KriukJaya Jagung 120g,19000,14100
+SKU-09,1,BiskuitSari Cokelat 200g,28000,18200
+SKU-10,1,BiskuitSari Keju 200g,30000,22800
+SKU-11,3,KilauClean Deterjen 800g,42000,30700
+SKU-12,3,KilauClean Cuci Piring 750ml,25000,20500
+SKU-13,3,KilauClean Lantai 900ml,36000,23000
+SKU-14,8,WangiFresh Pewangi 800ml,32000,27200
+SKU-15,8,WangiFresh Semprot 250ml,48000,26900
+SKU-16,2,HalusCare Sampo 340ml,58000,34200
+SKU-17,2,HalusCare Kondisioner 340ml,64000,45400
+SKU-18,2,HalusCare Serum 50ml,88000,48400
+SKU-19,6,SegarBody Sabun Cair 450ml,45000,36400
+SKU-20,6,SegarBody Losion 250ml,52000,40000

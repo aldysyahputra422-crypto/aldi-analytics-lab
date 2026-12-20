@@ -1,0 +1,17 @@
+field,non_null,null,distinct
+sale_id,1680,0,1680
+sale_date,1680,0,84
+sku_code,1680,0,20
+sku_name,1680,0,20
+brand_name,1680,0,8
+category_name,1680,0,4
+promo_id,504,1176,6
+promo_name,504,1176,6
+mechanic_name,1680,0,3
+promo_start,504,1176,6
+promo_end,504,1176,6
+promo_tags,468,1212,6
+list_price,1680,0,20
+cost,1680,0,20
+discount_rate,1680,0,3
+units,1680,0,102
