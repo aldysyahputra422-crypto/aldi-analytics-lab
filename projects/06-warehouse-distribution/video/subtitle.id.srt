@@ -1,0 +1,71 @@
+1
+00:00:00,800 --> 00:00:09,167
+Dalam dua bulan aktivitas gudang, 36.465 unit diambil dalam 1.568 gelombang.
+
+2
+00:00:09,567 --> 00:00:14,300
+Saat satu gelombang menyebar ke terlalu banyak lokasi rak, operator berjalan lebih jauh untuk tiap unit.
+
+3
+00:00:14,700 --> 00:00:21,900
+Hampir seperempat gelombang mengunjungi 18 lokasi atau lebih, menyerap lebih dari 40 persen kunjungan lokasi.
+
+4
+00:00:22,800 --> 00:00:29,967
+Kami membangun pipeline menyeluruh dari log picking Mendeley ke PostgreSQL, Google Sheets, dan Looker Studio.
+
+5
+00:00:30,367 --> 00:00:35,600
+Setiap angka tetap di level satu baris per unit diambil, tanpa agregasi dangkal.
+
+6
+00:00:39,400 --> 00:00:48,700
+Di Google Sheets, tab raw menandai masalah nyata otomatis: spasi berlebih pada kode lokasi, lokasi tanpa koordinat, dan ukuran tidak standar.
+
+7
+00:00:49,100 --> 00:00:57,467
+Cleaning log mencatat contoh sebelum-sesudah asli, termasuk 1.818 unit yang diambil dari enam lokasi tanpa koordinat.
+
+8
+00:00:57,867 --> 00:01:08,300
+Normalisasi dilakukan bertahap dari 1NF ke 2NF hingga 3NF, memisahkan gelombang, operator, produk, lorong, dan lokasi rak.
+
+9
+00:01:08,700 --> 00:01:14,467
+Lima belas kontrol QA otomatis memastikan selisih nol antara spreadsheet dan PostgreSQL.
+
+10
+00:01:17,067 --> 00:01:25,633
+Di draw.io, physical ERD memetakan delapan tabel 3NF dengan foreign key ketat dan delapan uji constraint negatif.
+
+11
+00:01:26,033 --> 00:01:32,833
+Star schema berpusat pada fact_pick dengan lima dimensi agar kueri pelaporan cepat dan konsisten.
+
+12
+00:01:35,433 --> 00:01:43,767
+Di Looker Studio, lima kartu KPI memantau total unit, gelombang, rata-rata lokasi per gelombang, gelombang berat, dan unit tanpa koordinat.
+
+13
+00:01:44,167 --> 00:01:51,900
+Tren mingguan menunjukkan gelombang berat naik dari 14,5 persen di awal September menjadi 35 persen di pertengahan Oktober.
+
+14
+00:01:52,300 --> 00:01:59,333
+Mengurutkan tabel pengecualian menurut lokasi unik menonjolkan sembilan gelombang yang mengunjungi 24 rak hanya untuk 24 unit.
+
+15
+00:01:59,733 --> 00:02:08,900
+Memfilter ke Oktober mengonfirmasi 206 gelombang berat dari 699, menaikkan rata-rata lokasi per gelombang ke 13,65.
+
+16
+00:02:10,300 --> 00:02:22,233
+Tiga aksi langsung: batasi gelombang maksimal 17 lokasi dengan mengelompokkan lorong berdekatan, petakan RC-01 yang menyumbang 93 persen unit tak terpetakan, dan seimbangkan gelombang berat antar operator.
+
+17
+00:02:22,933 --> 00:02:32,433
+Satu batas: dataset tidak memuat stempel waktu, jarak tempuh, atau akurasi kirim, sehingga kita mengukur beban lokasi bukan menit berjalan.
+
+18
+00:02:33,333 --> 00:02:37,900
+Setiap metrik dapat direproduksi dari CSV mentah hingga dashboard dalam satu perintah.
