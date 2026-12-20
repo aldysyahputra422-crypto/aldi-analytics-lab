@@ -1,0 +1,5 @@
+scenario,orders,delivered_eval,on_time,late,on_time_pct,late_pct,canceled,cancel_pct,avg_lead_time_days
+Default: Semua 2017,45101,43426,40973,2453,94.35,5.65,265,0.59,12.98
+Filter 1: Nov-Des 2017,13217,12801,11486,1315,89.73,10.27,48,0.36,15.17
+Filter 2: Wilayah Nordeste,4531,4346,3870,476,89.05,10.95,20,0.44,20.45
+Filter 3: Negara Bagian RJ (Nov-Des 2017),1831,1758,1316,442,74.86,25.14,10,0.55,20.24

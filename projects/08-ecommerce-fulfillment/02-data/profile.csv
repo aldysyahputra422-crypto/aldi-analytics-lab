@@ -1,0 +1,13 @@
+field,non_null,null,distinct
+order_id,45101,0,45101
+customer_id,45101,0,45101
+customer_unique_id,45101,0,43713
+order_status,45101,0,8
+purchase_date,45101,0,361
+approved_date,45029,72,365
+carrier_date,43957,1144,328
+delivered_date,43426,1675,412
+estimated_date,45101,0,266
+customer_state,45101,0,27
+carrier_after_delivered,45101,0,2
+approved_after_carrier,45101,0,2

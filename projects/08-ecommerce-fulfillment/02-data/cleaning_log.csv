@@ -1,0 +1,10 @@
+rule,column,rows_affected,action
+C1,order_purchase_timestamp,54340,"Scoped to complete calendar year 2017 (45,101 rows); excluded 329 rows in 2016 and 54,011 rows in 2018"
+C2,order_approved_at,72,Empty string converted to NULL; not imputed
+C2,order_delivered_carrier_date,1144,Empty string converted to NULL; not imputed
+C2,order_delivered_customer_date,1675,Empty string converted to NULL; not imputed
+C3,5 timestamp columns,45101,Timestamp (local time) reduced to ISO calendar date YYYY-MM-DD for date-level SLA comparison
+C4,order_delivered_customer_date,19,Flagged carrier_after_delivered=true (timestamp delivered < carrier); raw dates preserved
+C5,order_delivered_carrier_date,84,Flagged approved_after_carrier=true (timestamp carrier < approved); raw dates preserved
+C6,order_delivered_customer_date,2,Delivered orders without delivery date retained; excluded from SLA denominator (delivered_eval_flag=0)
+C7,all text,0,Checked for edge whitespace; none found
