@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:05,267
+Di Kota 3, empat puluh persen hari toko-produk mengalami kekosongan stok dalam satu minggu.
+
+2
+00:00:05,667 --> 00:00:09,900
+Pesan ulang dari penjualan mentah saja, maka rak kosong terlihat seperti permintaan rendah.
+
+3
+00:00:10,800 --> 00:00:20,267
+Kami membangun pipeline yang dapat diulang pada 18.536 baris Kota 3 di 101 toko dan 173 produk.
+
+4
+00:00:20,667 --> 00:00:28,100
+Dua baseline tanpa kebocoran diuji hanya dari histori train: Lag-7 dan rata-rata empat pekan MA4.
+
+5
+00:00:31,900 --> 00:00:39,500
+Di Google Sheets, data mentah menandai vektor 24 jam biru, kosong seharian kuning, dan diskon nol oranye.
+
+6
+00:00:39,900 --> 00:00:46,833
+Log pembersihan mencatat angka sebelum-dan-sesudah nyata, termasuk 32 baris diskon nol yang ditandai tanpa imputasi.
+
+7
+00:00:47,233 --> 00:00:59,100
+1NF mengurai 444.864 baris per jam, 2NF memisahkan cuaca toko, dan 3NF memecah hierarki produk lima tingkat.
+
+8
+00:00:59,500 --> 00:01:05,233
+Tab QA mencocokkan seluruh total workbook terhadap PostgreSQL dengan nol selisih.
+
+9
+00:01:07,833 --> 00:01:15,300
+Di draw.io, Physical ERD mendokumentasikan 11 tabel 3NF yang dikawal delapan uji negatif constraint.
+
+10
+00:01:15,700 --> 00:01:21,167
+Star schema mengalirkan data ke reporting mart bersih dengan satu baris per toko, produk, dan tanggal.
+
+11
+00:01:23,767 --> 00:01:31,900
+Di Looker, MA4 menurunkan galat ke WAPE 54,56 persen dibanding 60,77 persen pada Lag-7.
+
+12
+00:01:32,300 --> 00:01:39,933
+Bias keseluruhan tampak tipis di minus 1,66 persen, namun hari kosong melonjak ke WAPE 70,93 persen.
+
+13
+00:01:40,333 --> 00:01:48,900
+Filter ke Management Group 6: kelompok ini menyumbang 62,24 persen galat, dipimpin SKU 92 dan Store 113.
+
+14
+00:01:50,300 --> 00:02:01,233
+Telaah SKU 92, 316, dan 280 di MG 6 dulu, lalu tambah stok Store 113 dan Store 429 sebelum akhir pekan.
+
+15
+00:02:01,633 --> 00:02:07,967
+Tandai seri dengan tiga atau empat hari kosong terakhir agar histori tersensor tidak menurunkan pesanan.
+
+16
+00:02:08,667 --> 00:02:16,033
+Satu batas: sale amount adalah indeks tanpa waktu kirim pemasok, jadi ini menunjukkan lokasi prioritas, bukan penyebab.
+
+17
+00:02:16,933 --> 00:02:23,767
+Setiap angka berasal dari SQL yang dapat diulang pada data observasi. Kode dan workbook lengkap ada di repositori.
