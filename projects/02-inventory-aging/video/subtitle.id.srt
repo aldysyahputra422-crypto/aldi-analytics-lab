@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:06,767
+Di gudang berisi 160 lot, mengirim lot yang tepat lebih dulu mencegah penghapusan stok.
+
+2
+00:00:07,167 --> 00:00:17,600
+Pada simulasi FEFO deterministik per 30 Juni 2026, total nilai stok Rp173,3 juta di 40 SKU.
+
+3
+00:00:18,000 --> 00:00:27,567
+Dari saldo itu, Rp9,53 juta tersisa 0–30 hari sebelum kedaluwarsa, dan Rp28,94 juta sudah kedaluwarsa.
+
+4
+00:00:28,467 --> 00:00:37,600
+Karena tidak ada dataset publik bersaldo lot dengan lisensi jelas, kami membangun simulasi Python deterministik dengan seed 202602.
+
+5
+00:00:38,000 --> 00:00:46,833
+Setiap angka mengalir dari PostgreSQL 14 lewat skema 3NF, star schema, workbook 10 tab, dan spesifikasi Looker satu halaman.
+
+6
+00:00:50,633 --> 00:01:02,267
+Di Google Sheets, 01_RAW_DATA menandai cacat ekspor simulasi: teks None kuning, kode zona tak baku oranye, dan flag ganda biru.
+
+7
+00:01:02,667 --> 00:01:12,533
+03_CLEANING_LOG merekonsiliasi setiap aturan sebelum dan sesudah dengan rumus COUNTIF—nol baris dihapus dan nol nilai diimputasi.
+
+8
+00:01:12,933 --> 00:01:24,567
+Tab 04 sampai 06 menormalisasi bertahap: memecah flag di 1NF, memisahkan lot dari saldo di 2NF, lalu memisahkan master di 3NF.
+
+9
+00:01:24,967 --> 00:01:37,200
+09_QA_DICTIONARY menguji 20 kontrol SQL ke Sheets, termasuk lot batas minus satu, nol, 30, dan 31 hari serta saldo nol—semuanya OK.
+
+10
+00:01:39,800 --> 00:01:48,667
+Di draw.io, empat halaman memetakan ERD logis, skema fisik PostgreSQL, star schema semi-aditif, dan alur data.
+
+11
+00:01:51,267 --> 00:01:58,667
+Di Looker Studio, tampilan bawaan terkunci pada 30 Juni 2026 agar saldo stok tidak pernah dijumlah lintas tanggal.
+
+12
+00:01:59,067 --> 00:02:09,167
+Tren 12 minggu menunjukkan stok kedaluwarsa naik dari Rp1,76 juta pada 14 April menjadi Rp28,94 juta pada 30 Juni.
+
+13
+00:02:09,567 --> 00:02:19,267
+Saring ke Zona Chiller dan polanya menonjol: 89,29% nilai berisiko dan 99,12% nilai kedaluwarsa ada di sana.
+
+14
+00:02:19,667 --> 00:02:27,900
+Urutkan tabel pengecualian menurut urgensi, dan empat lot produk susu di Zona Chiller menyumbang 75,22% nilai berisiko.
+
+15
+00:02:29,300 --> 00:02:40,667
+Tiga tindakan menyusul: kunci pengambilan FEFO pada 7 lot berisiko, karantina 19 lot kedaluwarsa dalam 7 hari, dan tinjau ukuran pesanan Chiller ke pemasok Alpha dan Beta.
+
+16
+00:02:41,367 --> 00:02:48,667
+Ini simulasi deterministik, bukan data perusahaan atau rumah sakit nyata, dan belum memuat biaya diskon atau pemusnahan.
+
+17
+00:02:49,567 --> 00:02:57,300
+Setiap kueri, kontrol workbook, diagram, dan tabel rekonsiliasi Looker dapat dijalankan ulang dari nol di repositori.
