@@ -55,17 +55,17 @@ Tren mingguan menunjukkan gelombang berat naik dari 14,5 persen di awal Septembe
 Mengurutkan tabel pengecualian menurut lokasi unik menonjolkan sembilan gelombang yang mengunjungi 24 rak hanya untuk 24 unit.
 
 15
-00:01:59,733 --> 00:02:08,900
-Memfilter ke Oktober mengonfirmasi 206 gelombang berat dari 699, menaikkan rata-rata lokasi per gelombang ke 13,65.
+00:01:59,733 --> 00:02:08,300
+Pada Oktober saja, 206 dari 699 gelombang tergolong berat, menaikkan rata-rata lokasi per gelombang ke 13,65.
 
 16
-00:02:10,300 --> 00:02:22,233
+00:02:09,700 --> 00:02:21,667
 Tiga aksi langsung: batasi gelombang maksimal 17 lokasi dengan mengelompokkan lorong berdekatan, petakan RC-01 yang menyumbang 93 persen unit tak terpetakan, dan seimbangkan gelombang berat antar operator.
 
 17
-00:02:22,933 --> 00:02:32,433
+00:02:22,367 --> 00:02:31,833
 Satu batas: dataset tidak memuat stempel waktu, jarak tempuh, atau akurasi kirim, sehingga kita mengukur beban lokasi bukan menit berjalan.
 
 18
-00:02:33,333 --> 00:02:37,900
+00:02:32,733 --> 00:02:37,333
 Setiap metrik dapat direproduksi dari CSV mentah hingga dashboard dalam satu perintah.
