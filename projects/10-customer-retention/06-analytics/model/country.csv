@@ -1,0 +1,38 @@
+country_id,country_name,region_group
+1,Australia,International
+2,Austria,International
+3,Bahrain,International
+4,Belgium,International
+5,Brazil,International
+6,Canada,International
+7,Channel Islands,International
+8,Cyprus,International
+9,Czech Republic,International
+10,Denmark,International
+11,EIRE,International
+12,European Community,International
+13,Finland,International
+14,France,International
+15,Germany,International
+16,Greece,International
+17,Iceland,International
+18,Israel,International
+19,Italy,International
+20,Japan,International
+21,Lebanon,International
+22,Lithuania,International
+23,Malta,International
+24,Netherlands,International
+25,Norway,International
+26,Poland,International
+27,Portugal,International
+28,RSA,International
+29,Saudi Arabia,International
+30,Singapore,International
+31,Spain,International
+32,Sweden,International
+33,Switzerland,International
+34,USA,International
+35,United Arab Emirates,International
+36,United Kingdom,United Kingdom
+37,Unspecified,International

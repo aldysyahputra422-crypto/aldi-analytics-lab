@@ -1,0 +1,8 @@
+rule,column,rows_affected,invoices_affected,example_invoice,before_sample,after_sample,action
+C1,InvoiceNo,9288,3836,C536379,C536379,EXCLUDED,Remove cancellation invoices (prefix C)
+C2,InvoiceNo,3,3,A563185,A563185,EXCLUDED,Remove bad-debt adjustment records (prefix A)
+C3,CustomerID,134694,3525,536414,NULL,EXCLUDED,Remove guest/anonymous rows without CustomerID
+C4,Quantity,0,0,-,<= 0,EXCLUDED,Check non-positive Quantity (0 remaining after C1 & C3)
+C5,UnitPrice,40,4,537197,0.00,EXCLUDED,Remove zero/negative UnitPrice lines (4 full invoices + 36 mixed lines)
+C6,Description,84509,15060,536367,"""POPPY'S PLAYHOUSE BEDROOM ""","""POPPY'S PLAYHOUSE BEDROOM""",Trim leading/trailing whitespace in Description
+C7,"InvoiceDate, CustomerID, line_id",397884,18532,536365,Excel datetime / float ID,ISO date + int ID + line_id PK,"Format ISO dates, cast CustomerID to integer, retain source sequence line_id"

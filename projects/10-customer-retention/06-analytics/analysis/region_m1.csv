@@ -1,0 +1,3 @@
+region_group,mature_customers,m1_retained,m1_rate,repeat_customers,repeat_rate,invoices,frequency,revenue_gbp
+United Kingdom,3589,841,0.2343,2489,0.6935,16202,4.51,7151152.81
+International,385,99,0.2571,270,0.7013,1848,4.80,1581318.90

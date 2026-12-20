@@ -1,0 +1,38 @@
+country,region_group,mature_customers,m1_retained,m1_rate,repeat_customers,repeat_rate,invoices,revenue_gbp
+United Kingdom,United Kingdom,3589,841,0.2343,2489,0.6935,16202,7151152.81
+Germany,International,87,25,0.2874,67,0.7701,449,225239.87
+France,International,80,25,0.3125,58,0.7250,381,206808.80
+Spain,International,24,6,0.2500,18,0.7500,86,60535.00
+Belgium,International,24,5,0.2083,18,0.7500,98,41196.34
+Switzerland,International,18,4,0.2222,14,0.7778,48,49805.71
+Portugal,International,16,7,0.4375,10,0.6250,52,30536.47
+Finland,International,11,3,0.2727,7,0.6364,40,22402.08
+Italy,International,11,2,0.1818,6,0.5455,35,15351.44
+Norway,International,10,1,0.1000,6,0.6000,36,36165.44
+Netherlands,International,9,2,0.2222,5,0.5556,94,285446.34
+Australia,International,9,5,0.5556,9,1.0000,57,138521.31
+Channel Islands,International,9,1,0.1111,6,0.6667,26,20450.44
+Japan,International,8,1,0.1250,5,0.6250,19,37416.37
+Austria,International,8,0,0.0000,4,0.5000,16,9455.75
+Sweden,International,7,3,0.4286,4,0.5714,35,37706.64
+Denmark,International,7,1,0.1429,6,0.8571,17,18786.44
+Cyprus,International,6,1,0.1667,4,0.6667,15,13129.49
+Poland,International,6,1,0.1667,4,0.6667,19,7334.65
+Canada,International,4,1,0.2500,1,0.2500,6,3666.38
+Unspecified,International,4,2,0.5000,4,1.0000,8,2667.07
+EIRE,International,3,2,0.6667,3,1.0000,260,265545.90
+Israel,International,3,0,0.0000,2,0.6667,5,7221.69
+Greece,International,3,0,0.0000,1,0.3333,4,4079.53
+USA,International,3,0,0.0000,1,0.3333,4,3310.43
+Malta,International,2,0,0.0000,1,0.5000,5,2725.59
+United Arab Emirates,International,2,0,0.0000,1,0.5000,3,1902.28
+Bahrain,International,2,0,0.0000,0,0.0000,2,548.40
+Singapore,International,1,0,0.0000,1,1.0000,7,21279.29
+Iceland,International,1,1,1.0000,1,1.0000,7,4310.00
+Lebanon,International,1,0,0.0000,0,0.0000,1,1693.88
+Lithuania,International,1,0,0.0000,1,1.0000,4,1661.06
+European Community,International,1,0,0.0000,1,1.0000,4,1300.25
+Brazil,International,1,0,0.0000,0,0.0000,1,1143.60
+RSA,International,1,0,0.0000,0,0.0000,1,1002.31
+Czech Republic,International,1,0,0.0000,1,1.0000,2,826.74
+Saudi Arabia,International,1,0,0.0000,0,0.0000,1,145.92
