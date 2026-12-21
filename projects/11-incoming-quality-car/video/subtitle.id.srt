@@ -1,0 +1,75 @@
+1
+00:00:00,800 --> 00:00:07,700
+Dua lot Part X lolos inspeksi sampling incoming. Lalu line produksi menemukan part yang tidak duduk rata.
+
+2
+00:00:08,100 --> 00:00:21,333
+Recheck 100% atas 6.484 pcs menemukan 15,76% NG, dan 22,75% lagi tepat di batas 0,4–0,5.
+
+3
+00:00:21,733 --> 00:00:28,767
+42 hari setelah CAR terbit, belum ada keputusan Return, Scrap, atau Close PO.
+
+4
+00:00:29,667 --> 00:00:40,400
+Seorang Head of Operational Excellence membagikan kasus anonim ini dengan izin. Saya menyusunnya ulang sebagai data: transkripsi, pembersihan, timeline, akar masalah, dan usulan proses.
+
+5
+00:00:40,800 --> 00:00:45,200
+Workbook, diagram proses, dashboard. Mari saya tunjukkan.
+
+6
+00:00:49,000 --> 00:00:59,900
+Pertama, workbook. Lembar recheck disalin persis seperti aslinya, dan sel yang ambigu ditandai: tanda strip, serta kolom 0,4 dan 0,5.
+
+7
+00:01:00,300 --> 00:01:06,700
+Log pembersihan mencatat setiap keputusan tafsiran. Dengan tafsiran ini, setiap kolom cocok dengan baris Total dokumen.
+
+8
+00:01:07,100 --> 00:01:16,833
+Timeline membandingkan setiap kejadian dengan BPM. Hari pertama recheck sudah 30,77% NG, tetapi CAR baru terbit 9 hari kemudian.
+
+9
+00:01:17,233 --> 00:01:23,533
+Tab akar masalah memuat 12 aksi, masing-masing dengan PIC, tenggat, dan ukuran selesai yang jelas.
+
+10
+00:01:26,133 --> 00:01:34,700
+Berikutnya, alur as-is. 4 dari 8 kejadian terjadi lewat telepon, lisan, atau tanpa catatan, dan langkah disposisi tidak punya batas waktu.
+
+11
+00:01:35,100 --> 00:01:50,300
+Usulan to-be mengacu pada ISO 9001, SNI ISO 2859-1, dan 8D: containment dalam 24 jam, Material Review Board dengan QA sebagai pemutus, dan eskalasi di hari ke-3 dan ke-5.
+
+12
+00:01:50,700 --> 00:01:56,800
+Fishbone mengelompokkan enam penyebab, dari celah BPM dan peran yang bercampur sampai sampling yang tidak pernah diperketat.
+
+13
+00:01:59,400 --> 00:02:07,233
+Sekarang dashboard. Halaman 1 hanya memakai data kasus: persentase NG harian, dan porsi di batas, per kondisi permukaan.
+
+14
+00:02:07,633 --> 00:02:16,133
+Satu-satunya kelompok yang sudah di-sandblast, 78 pcs, masih 30,77% NG, tetapi terlalu kecil untuk menilai efek rework.
+
+15
+00:02:16,533 --> 00:02:25,200
+Halaman 2 berlabel simulasi: tracker 2027 dari data buatan untuk menunjukkan cara alur to-be dipantau. Ini bukan kinerja perusahaan.
+
+16
+00:02:26,600 --> 00:02:32,867
+Pertama, hold dan label semua stok kedua lot dalam 1 hari, lalu telusuri produk jadi yang memakainya.
+
+17
+00:02:33,267 --> 00:02:41,867
+Kedua, rapat lintas fungsi memutuskan Return, Scrap, atau Close PO untuk 1.022 pcs NG dalam 3 hari.
+
+18
+00:02:42,567 --> 00:02:48,633
+Semua tenggat masih usulan, dan dua tafsiran data masih perlu dikonfirmasi ke penulis dokumen.
+
+19
+00:02:49,533 --> 00:02:54,567
+Setiap angka dalam kasus ini bisa ditelusuri ke dokumen sumbernya, di Aldi Analytics Lab.
