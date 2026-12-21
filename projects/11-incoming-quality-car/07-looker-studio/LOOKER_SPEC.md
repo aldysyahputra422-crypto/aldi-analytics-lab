@@ -9,7 +9,7 @@ Dua halaman, dua kelas data. Keduanya tidak pernah digabung dalam satu grafik.
 | 1 · Kasus Part X · OBSERVASI | Observasi, dianonimkan, izin publikasi pemilik kasus | Google Sheet tab `02_CLEAN_DATA` = [recheck_clean.csv](../02-data/recheck_clean.csv) | 1 baris = 1 baris Lampiran 1 (tanggal × kondisi permukaan), 13 baris |
 | 2 · Tracker NCR/CAR · SIMULASI | Simulasi, data buatan | Google Sheet tab `11_SIM_TRACKER`, rentang `A1:AJ1260` = [sim_iqc_tracker.csv](../02-data/sim_iqc_tracker.csv) | 1 baris = 1 lot masuk 2027, 1.259 baris |
 
-Label pembeda: judul tiap halaman diawali `11 · OBSERVASI` atau `11 · SIMULASI`, setiap judul grafik diakhiri `· OBSERVASI` atau `· SIMULASI`, dan judul halaman simulasi memuat legenda: data buatan (seed 20270101), bukan kinerja perusahaan, batas waktu = usulan to-be yang belum diterapkan.
+Label pembeda: judul tiap halaman diawali `11 · OBSERVASI` atau `11 · SIMULASI`, setiap judul grafik diakhiri `· OBSERVASI` atau `· SIMULASI`, dan judul halaman simulasi memuat legenda: data buatan (seed 20270101), bukan kinerja perusahaan, SLA = usulan to-be.
 
 ## Halaman 1 · Observasi
 
