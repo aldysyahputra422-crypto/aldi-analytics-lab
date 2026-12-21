@@ -68,6 +68,9 @@ for supplier, (parts, base) in SUPPLIERS.items():
         k = 0
         while d <= END:
             k += 1
+            if improve_on and d >= improve_on:
+                p *= 0.4
+                improve_on = None
             qty = random.choice(range(400, 6001, 50))
             letter, n, ac = plan(qty, level)
             found = binom(n, p)
@@ -83,10 +86,8 @@ for supplier, (parts, base) in SUPPLIERS.items():
                        d8_on_time_flag="", car_status="", car_close_date="", car_age_days="",
                        car_open_flag="", car_closed_flag="", car_new_flag=0, repeat_ncr_flag=0, ncr_flag=0, lot_count=1,
                        data_class="Simulasi")
-            if improve_on and d >= improve_on:
-                p *= 0.4
-                improve_on = None
             line_escape = accepted and random.random() < p * 3
+            tighten_next = False
             if not accepted or line_escape:
                 ncr_no += 1
                 row.update(ncr_flag=1, ncr_id=f"NCR-27-{ncr_no:03d}",
@@ -98,12 +99,13 @@ for supplier, (parts, base) in SUPPLIERS.items():
                 esc = "Direktur Operasional" if dd > 5 else "QA Manager" if dd >= 3 else "Tidak perlu"
                 row.update(containment_hours=ch, containment_on_time_flag=int(ch <= 24), disposition=pick(DISPOSITIONS),
                            disposition_days=dd, disposition_on_time_flag=int(dd <= 3), escalation_level=esc)
-                if open_car is None:
+                if open_car is None and d + timedelta(days=cd) <= END:
                     row.update(car_id=f"CAR-27-{ncr_no:03d}", car_new_flag=1, car_issue_days=cd,
                                car_on_time_flag=int(cd <= 1), d8_days=d8, d8_on_time_flag=int(d8 <= 14),
                                car_status="Terbuka", car_open_flag=1, car_closed_flag=0)
                     open_car, improve_on = row, workdays(d, d8)
-                else:
+                    tighten_next = True
+                elif open_car is not None:
                     row.update(car_id=open_car["car_id"], car_new_flag=0, repeat_ncr_flag=1)
                 if line_escape:
                     accepted = False
@@ -111,7 +113,7 @@ for supplier, (parts, base) in SUPPLIERS.items():
                 accepted_run += 1
             else:
                 accepted_run = 0
-            if open_car is not None and accepted_run >= 5:
+            if open_car is not None and level == "Diperketat" and accepted_run >= 5:
                 open_car.update(car_status="Ditutup", car_close_date=d.isoformat(), car_open_flag=0, car_closed_flag=1)
                 p *= 0.55
                 open_car, improve_on = None, None
@@ -126,6 +128,8 @@ for supplier, (parts, base) in SUPPLIERS.items():
                     level = "Dihentikan"
             elif level == "Dihentikan":
                 level, rej_tight = "Diperketat", 0
+            if tighten_next:
+                level, rej_tight, accepted_run = "Diperketat", 0, 0
             rows.append(row)
             d += timedelta(days=random.choice([5, 7, 7, 9]))
             if level == "Dihentikan":
@@ -133,7 +137,7 @@ for supplier, (parts, base) in SUPPLIERS.items():
 
 for r in rows:
     if r["car_new_flag"]:
-        start = date.fromisoformat(r["receipt_date"])
+        start = date.fromisoformat(r["receipt_date"]) + timedelta(days=r["car_issue_days"])
         stop = date.fromisoformat(r["car_close_date"]) if r["car_close_date"] else END
         r["car_age_days"] = (stop - start).days
 rows.sort(key=lambda r: (r["receipt_date"], r["lot_id"]))
