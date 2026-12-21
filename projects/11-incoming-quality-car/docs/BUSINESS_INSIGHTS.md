@@ -19,4 +19,4 @@ Tabel lengkap 12 aksi dengan PIC, tenggat, dan ukuran selesai ada di tab `10_RCA
 | Telusuri produk terkirim yang memakai Part X kedua lot | QA Manager + PPIC + Marketing | D+2 |
 | Rapat disposisi lintas fungsi untuk 1.022 pcs NG dan 1.475 pcs di batas | Direktur Operasional | D+3 |
 
-Perubahan sistemik: formulir NCR tertulis dari line, batas waktu per langkah dengan eskalasi otomatis hari ke-3 dan ke-7, forum disposisi lintas fungsi, pelacak CAR bersama, dan CAR ditutup hanya setelah 3 lot berikutnya lolos. Semua batas waktu adalah usulan, bukan isi BPM sekarang.
+Perubahan sistemik: formulir NCR tertulis dari line, containment 24 jam, batas waktu per langkah dengan eskalasi otomatis hari ke-3 dan ke-5, Material Review Board dengan QA sebagai pemutus, pelacak NCR/CAR bersama, dan CAR ditutup setelah 5 lot berturut-turut diterima pada inspeksi diperketat (aturan SNI ISO 2859-1). Pemetaan ke standar ada di [STANDARDS_REFERENCE.md](STANDARDS_REFERENCE.md). Semua batas waktu adalah usulan, bukan isi BPM sekarang.

@@ -23,6 +23,7 @@ Studi kasus incoming quality dari seorang Head of Operational Excellence, dibagi
 |Proses|[as-is](04-erd/as-is.png) · [to-be](04-erd/to-be.png) · [fishbone](04-erd/fishbone.png)|
 |KPI|[KPI_CATALOG.md](docs/KPI_CATALOG.md)|
 |Temuan dan aksi|[BUSINESS_INSIGHTS.md](docs/BUSINESS_INSIGHTS.md) · [rca_action.json](06-analytics/rca_action.json)|
+|Acuan standar|[STANDARDS_REFERENCE.md](docs/STANDARDS_REFERENCE.md)|
 |Batas|[LIMITATIONS.md](docs/LIMITATIONS.md)|
 |Publikasi|[publication.md](docs/publication.md)|
 

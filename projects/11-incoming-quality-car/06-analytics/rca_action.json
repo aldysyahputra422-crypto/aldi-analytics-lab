@@ -19,16 +19,16 @@
   ],
   "actions": [
     ["A1", "Containment", "Hold dan beri label semua stok Part X lot 20260902 dan 20260916 di gudang dan line; satukan di Quarantine Area.", "Warehouse + IQC", "D+1", "Daftar lokasi dan qty ditandatangani"],
-    ["A2", "Containment", "Telusuri produk yang memakai Part X kedua lot dan sudah dikirim ke customer; putuskan perlu informasi ke customer atau tidak.", "QA Manager + PPIC + Marketing", "D+2", "Daftar nomor produk dan keputusan tertulis"],
-    ["A3", "Containment", "Minta Supplier A mengirim pengganti atau menyortir di lokasi supaya produksi tetap jalan.", "Buyer", "D+2", "Jadwal kirim pengganti dikonfirmasi supplier"],
-    ["A4", "Disposisi", "Rapat disposisi lintas fungsi memutuskan Return / Scrap / Close PO untuk 1.022 pcs NG dan status 1.475 pcs di batas 0,4–0,5.", "Direktur Operasional (memimpin)", "D+3", "Notulen keputusan dengan pemilik tiap tindakan"],
-    ["A5", "Korektif", "Minta laporan 8D dari Supplier A: akar masalah oleng, tindakan, dan bukti verifikasi.", "IQC / Supplier Quality", "D+10", "8D diterima dan disetujui QA"],
-    ["A6", "Korektif", "Perketat inspeksi Part X: cek oleng 100% sampai 3 lot berturut-turut lolos.", "IQC", "Mulai lot berikutnya", "3 lot berturut-turut 0 NG"],
+    ["A2", "Containment", "Telusuri produk jadi yang memakai Part X kedua lot (gudang, transit, sudah terkirim); QA Manager memutuskan pemberitahuan ke customer otomotif.", "QA Manager + PPIC + Marketing", "D+2", "Daftar nomor produk dan keputusan tertulis"],
+    ["A3", "Containment", "Minta Supplier A menahan dan menyortir stok di lokasinya dalam 24 jam, lalu mengirim pengganti bertanda sortir supaya produksi tetap jalan.", "Buyer", "D+2", "Jadwal kirim pengganti dikonfirmasi supplier"],
+    ["A4", "Disposisi", "Material Review Board memutuskan Return / Scrap / Close PO untuk 1.022 pcs NG dan status 1.475 pcs di batas 0,4–0,5; Scrap dan Close PO tetap dengan approval Top Management sesuai BPM.", "QA Manager (memutus) + Direktur Operasional", "D+3", "Notulen keputusan dengan pemilik tiap tindakan"],
+    ["A5", "Korektif", "Minta laporan 8D dari Supplier A: containment (D3) dalam 24 jam, akar masalah oleng dan tindakan permanen (D4–D7) dalam 14 hari kerja.", "IQC / Supplier Quality", "D+14", "8D diterima dan disetujui QA"],
+    ["A6", "Korektif", "Part X masuk inspeksi diperketat: sortir 100% selama containment supplier, lalu sampling diperketat SNI ISO 2859-1 sampai 5 lot berturut-turut diterima.", "IQC", "Mulai lot berikutnya", "5 lot berturut-turut diterima pada inspeksi diperketat"],
     ["A7", "Korektif", "Catat nilai oleng terukur per part, bukan hanya kategori, untuk melihat sebaran dan kemampuan proses supplier.", "IQC", "D+14", "Format catatan baru dipakai"],
     ["A8", "Sistemik", "Tambah langkah 0 di BPM: temuan line produksi wajib lewat formulir NCR tertulis dalam 1 hari kerja.", "QA Manager", "D+30", "BPM revisi terbit"],
-    ["A9", "Sistemik", "Tetapkan batas waktu per langkah: CAR 1 hari setelah reject, karantina 1 hari, disposisi 5 hari; eskalasi ke QA Manager hari ke-3 dan Direktur hari ke-7.", "QA Manager + Direktur Operasional", "D+30", "BPM revisi terbit"],
-    ["A10", "Sistemik", "Disposisi diputuskan forum lintas fungsi (QA, Produksi, Inventory Controller, Procurement); rework hanya atas instruksi QA.", "Direktur Operasional", "D+30", "Forum berjalan mingguan"],
+    ["A9", "Sistemik", "Tetapkan batas waktu per langkah: containment 24 jam, CAR 1 hari setelah reject, disposisi MRB 3 hari kerja dan sebelum need date PPIC; eskalasi ke QA Manager hari ke-3 dan Direktur hari ke-5.", "QA Manager + Direktur Operasional", "D+30", "BPM revisi terbit"],
+    ["A10", "Sistemik", "Disposisi diputuskan Material Review Board (QA memutus, bersama Produksi, PPIC/Inventory Controller, Procurement). Rework hanya dengan instruksi kerja QA dan inspeksi ulang; pakai-apa-adanya hanya dengan konsesi tertulis.", "Direktur Operasional", "D+30", "Forum berjalan mingguan"],
     ["A11", "Sistemik", "Pelacak CAR bersama (Sheet + dashboard) dengan status, umur kasus, dan lokasi karantina, ditinjau mingguan.", "IQC", "D+14", "Semua CAR aktif tercatat"],
-    ["A12", "Sistemik", "CAR ditutup hanya setelah 3 lot berikutnya lolos; riwayat CAR berulang masuk penilaian supplier.", "IQC + Procurement", "D+30", "Aturan penutupan di BPM"]
+    ["A12", "Sistemik", "CAR ditutup setelah IQC memverifikasi efektivitas (5 lot berturut-turut diterima); CAR berulang masuk penilaian dan program pengembangan supplier.", "IQC + Procurement", "D+30", "Aturan penutupan di BPM"]
   ]
 }

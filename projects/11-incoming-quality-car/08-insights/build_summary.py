@@ -69,8 +69,8 @@ top_actions = [a_ for a_ in plan["actions"] if a_[0] in ("A1", "A2", "A4", "A9",
 actions = "".join(f"<li><b>{a_[3]} ({a_[4]}):</b> {a_[2]}</li>" for a_ in top_actions)
 gaps = "".join(f"<tr><td>{g[0]}</td><td>{g[1]}</td><td>{g[2]}</td></tr>" for g in plan["gaps"] if g[0] in ("G1", "G3", "G5", "G6"))
 html = f"""<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
-@page{{size:A4;margin:13mm 14mm}}
-body{{font-family:Arial,Helvetica,sans-serif;color:#1d2733;font-size:9.3pt;line-height:1.36;margin:0}}
+@page{{size:A4;margin:11mm 13mm}}
+body{{font-family:Arial,Helvetica,sans-serif;color:#1d2733;font-size:9.2pt;line-height:1.33;margin:0}}
 .k{{color:#096C69;font-weight:700;font-size:8pt;letter-spacing:.08em;text-transform:uppercase}}
 h1{{font-size:18pt;color:#172F46;margin:4px 0 2px}}
 .sub{{color:#5B6573;font-size:9pt;margin-bottom:8px}}
