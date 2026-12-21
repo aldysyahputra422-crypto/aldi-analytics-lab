@@ -122,79 +122,69 @@ p.text("Sumber: dokumen studi kasus (BPM dan kronologi) dan Lampiran 1 · lead t
 
 # ------------------------------------------------------------- 2 To-be
 p = Page("to-be", "To-be: satu alur dari temuan sampai CAR ditutup",
-         "Usulan · tiap langkah punya PIC dan batas waktu · A1–A12 merujuk rencana aksi · acuan standar di bawah",
-         w=1700, h=840)
-GREEN, RED = "#E6F2F1", "#F7ECE8"
-cols = ["0 · Deteksi", "1 · Terima & inspeksi", "2 · Containment", "3 · Disposisi (MRB)",
-        "4 · Tindakan korektif", "5 · Verifikasi & tutup"]
-CX = [40 + k * 270 for k in range(6)]
-for k, name in enumerate(cols):
-    p.box(f"<b>{name}</b>", CX[k], 100, 262, 40, fill=NAVY, stroke=NAVY, color="#FFFFFF", size=14)
-    p.cell("", f"rounded=1;arcSize=2;html=1;fillColor={PALE};strokeColor=none;", CX[k], 146, 262, 530)
+         "Usulan · tiap langkah punya PIC dan batas waktu · A1–A12 = rencana aksi · kotak merah = reject/NG · garis putus = temuan dari luar inspeksi incoming",
+         w=1760, h=1050)
+X, W = 40, 1680
+lanes = ["Line / FQA / customer", "Warehouse", "IQC", "QA Manager · MRB", "Direktur Operasional",
+         "Procurement (Buyer)", "Supplier A"]
+for k, name in enumerate(lanes):
+    p.lane(name, X, 110 + 118 * k, W, 110)
+COL = [200, 420, 640, 860, 1080, 1300, 1520]
 
 
-def card(k, y, h, title, who, ref="", fill="#FFFFFF", stroke=NAVY, align="center"):
-    sub = f"<br><font color='{MUTE}' style='font-size:11px'>{who}</font>"
-    tag = f"<br><font color='{TEAL}' style='font-size:11px'>{ref}</font>" if ref else ""
-    key = p.box(f"<b>{title}</b>{sub}{tag}", CX[k] + 12, y, 238, h, fill=fill, stroke=stroke)
-    if align != "center":
-        p.root[-1].set("style", p.root[-1].get("style") + "align=left;")
-    return key
+def ty(k):
+    return 130 + 118 * k
 
 
-def decide(k, y, text, w=170, h=104):
-    return p.cell(f"<b>{text}</b>", f"rhombus;html=1;whiteSpace=wrap;{FONT}fontSize=12;fontColor={INK};"
-                  f"fillColor=#FFFFFF;strokeColor={NAVY};strokeWidth=1.5;", CX[k] + 131 - w / 2, y, w, h)
+def cy(k):
+    return ty(k) + 35
 
 
-n1 = card(0, 170, 92, "Temuan di line, FQA, atau customer", "Leader → IQC lewat formulir NCR · ≤4 jam", "A8")
-n2 = card(0, 290, 92, "Satu nomor NCR", "tanggal, jam, qty, foto, lot · langsung masuk pelacak", "A11")
-r1 = card(1, 170, 70, "Terima + IIR", "Warehouse · hari datang")
-r2 = card(1, 266, 92, "Sampling SNI ISO 2859-1", "IQC · ≤1 hari · normal atau diperketat sesuai riwayat supplier", "A6")
-r3 = decide(1, 384, "Lot diterima?")
-r4 = card(1, 520, 70, "Release ke gudang", "IQC · status OK di sistem", fill=GREEN, stroke=TEAL)
-c1 = card(2, 170, 92, "Label NG + hold di semua lokasi", "Warehouse + IQC · ≤24 jam · gudang, line, WIP, transit", "A1", fill=RED, stroke=RUST)
-c2 = card(2, 290, 92, "Telusuri produk jadi", "QA Manager + PPIC · ≤48 jam · putuskan info ke customer", "A2")
-m1 = card(3, 170, 92, "Material Review Board", "QA memutus · Produksi, PPIC, Procurement · ≤3 hari kerja, sebelum need date", "A4, A10")
-m2 = p.box("<b>Pilihan disposisi</b><br>• Return / pengganti dari supplier<br>• Sortir / rework: instruksi kerja QA + inspeksi ulang"
-           "<br>• Pakai apa adanya: hanya dengan konsesi tertulis dan izin customer<br>• Scrap: approval Top Management",
-           CX[3] + 12, 290, 238, 170, size=12)
-p.root[-1].set("style", p.root[-1].get("style") + "align=left;")
-m3 = card(3, 486, 80, "Procurement eksekusi", "debit note, PO pengganti, Close PO")
-k1 = card(4, 170, 80, "CAR + permintaan 8D", "IQC · ≤1 hari setelah reject, bersamaan dengan containment", "A5, A9")
-k2 = card(4, 272, 80, "Supplier sortir di lokasinya", "Supplier A · ≤24 jam setelah CAR · kiriman bertanda sortir", "A3")
-k3 = card(4, 374, 86, "8D dari supplier", "D3 containment 24 jam · D4–D7 akar masalah dan tindakan ≤14 hari kerja", "A5")
-k4 = card(4, 482, 86, "Inspeksi Part X diperketat", "IQC · sortir 100% selama containment, lalu sampling diperketat", "A6, A7")
-v1 = decide(5, 158, "Lot berikut diterima?", w=200, h=96)
-v1b = decide(5, 280, "Sudah 5 lot berturut-turut?", w=200, h=96)
-v2 = card(5, 402, 104, "CAR ditutup", "IQC · kembali ke inspeksi normal · PPM dan CAR berulang masuk penilaian supplier", "A12", fill=GREEN, stroke=TEAL)
-v3 = card(5, 530, 104, "Lot ditolak", "hitungan mulai dari 0 · 5 lot ditolak selama diperketat → penerimaan dihentikan sampai supplier memperbaiki", fill=RED, stroke=RUST)
-p.edge(n1, n2)
-p.edge(n1, c1, "masuk containment", dashed=True, exit=(0.5, 0), entry=(0.3, 0), points=[(171, 156), (663, 156)])
-p.edge(r1, r2)
-p.edge(r2, r3)
-p.edge(r3, r4, "Ya")
-p.edge(r3, c1, "Tidak", exit=(1, 0.5), entry=(0, 0.5), points=[(576, 436), (576, 216)])
-p.edge(c1, c2)
-p.edge(c1, m1)
-p.edge(m1, m2)
-p.edge(m2, m3)
-p.edge(c1, k1, "bersamaan", exit=(0.8, 0), entry=(0.5, 0), points=[(782, 154), (1251, 154)])
-p.edge(k1, k2)
-p.edge(k2, k3)
-p.edge(k3, k4)
-p.edge(k4, v1, exit=(1, 0.5), entry=(0, 0.5), points=[(1386, 525), (1386, 206)])
-p.edge(v1, v1b, "Ya")
-p.edge(v1b, v2, "Ya")
-p.edge(v1b, v1, "Belum", exit=(0, 0.5), entry=(0.25, 0.75), points=[(1402, 328), (1402, 230), (1471, 230)])
-p.edge(v1, v3, "Tidak", exit=(1, 0.5), entry=(1, 0.5), points=[(1660, 206), (1660, 582)])
-p.box("<b>Pelacak NCR / CAR bersama</b> (A11): umur kasus, lokasi karantina, PIC, tenggat · "
-      "eskalasi otomatis ke QA Manager hari ke-3 dan Direktur Operasional hari ke-5 (A9) · ditinjau mingguan",
-      40, 690, 1612, 50, stroke=TEAL, color=NAVY)
+def tb(c, k, n, text, when, ref="", stroke=NAVY, dashed=False, h=70):
+    tag = f" · <font color='{TEAL}'>{ref}</font>" if ref else ""
+    return p.box(step(n, text, when + tag), COL[c], ty(k) - (h - 70) // 2, 180, h, stroke=stroke, dashed=dashed, size=12)
+
+
+n1 = tb(0, 0, 0, "Temuan NG via formulir NCR", "Leader/FQA → IQC · ≤4 jam · satu nomor NCR", "A8, A11", dashed=True)
+w1 = tb(0, 1, 1, "Terima barang + IIR", "hari datang")
+i1 = tb(1, 2, 2, "Sampling SNI ISO 2859-1", "≤1 hari · normal atau diperketat", "A6")
+wk = tb(1, 1, "", "Release ke gudang", "status OK di sistem")
+w2 = tb(2, 1, 3, "Label NG + hold semua lokasi", "≤24 jam · gudang, line, WIP, transit", "A1", stroke=RUST)
+i2 = tb(2, 2, 4, "CAR + minta 8D", "≤1 hari setelah reject", "A5, A9")
+q1 = tb(3, 3, "", "Telusuri produk jadi", "QA + PPIC · ≤48 jam · info ke customer", "A2")
+q2 = p.box(f"<b>5</b> · Disposisi MRB<br><font color='{MUTE}' style='font-size:11px'>QA memutus · ≤3 hari kerja, sebelum need date"
+           f" · <font color='{TEAL}'>A4, A10</font><br>Return · rework + inspeksi ulang<br>konsesi tertulis · Scrap: Top Mgmt</font>",
+           COL[4], ty(3) - 13, 180, 96, size=12)
+d1 = tb(3, 4, "", "Direktur memutus", "bila MRB belum memutus di hari ke-5", "A9")
+b1 = tb(4, 5, 6, "Eksekusi disposisi", "debit note, PO pengganti, Close PO")
+s1 = tb(2, 6, "", "Sortir di lokasi supplier", "≤24 jam setelah CAR · kiriman bertanda", "A3")
+s2 = tb(5, 6, "", "Laporan 8D", "D3 24 jam · D4–D7 ≤14 hari kerja", "A5")
+i3 = tb(5, 2, 7, "Inspeksi diperketat", "sortir 100%, lalu sampling diperketat", "A6, A7")
+i4 = tb(6, 2, 8, "Cek tiap lot berikut", "diterima atau ditolak")
+q3 = tb(6, 3, 9, "CAR ditutup", "5 lot berturut-turut diterima → normal", "A12")
+b2 = tb(6, 5, "", "Penilaian supplier", "PPM, CAR berulang → pengembangan", "A12")
+s3 = tb(6, 6, "", "Lot ditolak", "hitungan dari 0 · 5 ditolak → stop terima", stroke=RUST)
+p.edge(w1, i1, exit=(0.5, 1), entry=(0, 0.5), points=[(290, cy(2))])
+p.edge(i1, wk, "lolos")
+p.edge(i1, w2, "reject", exit=(1, 0.3), entry=(0, 0.5), points=[(620, ty(2) + 21), (620, cy(1))])
+p.edge(i1, i2, "reject")
+p.edge(n1, w2, "NCR", dashed=True, exit=(1, 0.5), entry=(0.5, 0), points=[(730, cy(0))])
+p.edge(w2, q1, exit=(1, 0.5), entry=(0, 0.5), points=[(840, cy(1)), (840, cy(3))])
+p.edge(q1, q2)
+p.edge(d1, q2, "eskalasi", dashed=True, exit=(1, 0.5), entry=(0, 0.85), points=[(1060, cy(4)), (1060, ty(3) + 69)])
+p.edge(q2, b1, exit=(0.5, 1), entry=(0.5, 0), points=[(1170, cy(4))])
+p.edge(i2, s1)
+p.edge(s1, s2)
+p.edge(s2, i3, exit=(0.5, 0), entry=(0.5, 1))
+p.edge(i3, i4)
+p.edge(i4, i3, "ya, belum 5 lot", exit=(0.5, 0), entry=(0.5, 0), points=[(1610, ty(2) - 10), (1390, ty(2) - 10)])
+p.edge(i4, q3, "ya, 5 lot")
+p.edge(i4, s3, "tidak", exit=(1, 0.5), entry=(1, 0.5), points=[(1712, cy(2)), (1712, cy(6))])
+p.edge(q3, b2)
+p.box("<b>Pelacak NCR / CAR bersama</b> (A11): umur kasus, lokasi karantina, PIC, tenggat · eskalasi otomatis ke QA Manager "
+      "hari ke-3 dan Direktur Operasional hari ke-5 (A9) · ditinjau mingguan", X, 944, W, 44, stroke=TEAL, color=NAVY)
 p.text("Acuan: ISO 9001:2015 klausul 8.4, 8.7, 10.2 · SNI ISO 2859-1 (aturan normal ↔ diperketat ↔ dihentikan) · "
-       "IATF 16949 8.7.1.1 dan 10.2.3 bila diminta customer otomotif · format 8D. "
-       "Hijau = lolos · merah = reject · belah ketupat = keputusan · garis putus = temuan dari luar inspeksi incoming.",
-       40, 752, 1612, 40, 12, MUTE)
+       "IATF 16949 8.7.1.1 dan 10.2.3 bila diminta customer otomotif · format 8D.", X, 996, W, 30, 12, MUTE)
 
 # ------------------------------------------------------------- 3 Fishbone
 p = Page("fishbone", "Akar masalah: kenapa kasus Part X menggantung dan berulang",
