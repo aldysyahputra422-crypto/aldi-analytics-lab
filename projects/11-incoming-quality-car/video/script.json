@@ -1,0 +1,97 @@
+[
+ [
+  "problem",
+  "Two lots of Part X passed incoming sampling inspection. Then the production line found parts that would not sit flat.",
+  "Dua lot Part X lolos inspeksi sampling incoming. Lalu line produksi menemukan part yang tidak duduk rata."
+ ],
+ [
+  "problem",
+  "A one hundred percent recheck of 6,484 pieces found 15.76 percent defective, and another 22.75 percent right at the 0.4 to 0.5 limit.",
+  "Recheck 100% atas 6.484 pcs menemukan 15,76% NG, dan 22,75% lagi tepat di batas 0,4–0,5."
+ ],
+ [
+  "problem",
+  "Forty-two days after the corrective action request, there was still no decision to return, scrap, or close the order.",
+  "42 hari setelah CAR terbit, belum ada keputusan Return, Scrap, atau Close PO."
+ ],
+ [
+  "solution",
+  "A Head of Operational Excellence shared this anonymized case with permission. I rebuilt it as data: transcription, cleaning, timeline, root cause, and a proposed process.",
+  "Seorang Head of Operational Excellence membagikan kasus anonim ini dengan izin. Saya menyusunnya ulang sebagai data: transkripsi, pembersihan, timeline, akar masalah, dan usulan proses."
+ ],
+ [
+  "solution",
+  "Workbook, process diagrams, dashboard. Let me show you.",
+  "Workbook, diagram proses, dashboard. Mari saya tunjukkan."
+ ],
+ [
+  "sheets",
+  "First, the workbook. The recheck sheet is copied exactly as written, and unclear cells are marked: a dash, and the 0.4 and 0.5 columns.",
+  "Pertama, workbook. Lembar recheck disalin persis seperti aslinya, dan sel yang ambigu ditandai: tanda strip, serta kolom 0,4 dan 0,5."
+ ],
+ [
+  "sheets",
+  "The cleaning log records each reading decision. Read this way, every column matches the document's total row.",
+  "Log pembersihan mencatat setiap keputusan tafsiran. Dengan tafsiran ini, setiap kolom cocok dengan baris Total dokumen."
+ ],
+ [
+  "sheets",
+  "The timeline compares each event with the procedure. The first recheck day was already 30.77 percent defective, yet the CAR came nine days later.",
+  "Timeline membandingkan setiap kejadian dengan BPM. Hari pertama recheck sudah 30,77% NG, tetapi CAR baru terbit 9 hari kemudian."
+ ],
+ [
+  "sheets",
+  "The root cause tab lists twelve actions, each with an owner, a deadline, and a clear done criterion.",
+  "Tab akar masalah memuat 12 aksi, masing-masing dengan PIC, tenggat, dan ukuran selesai yang jelas."
+ ],
+ [
+  "drawio",
+  "Next, the as-is flow. Four of eight events happened by phone, verbally, or without any record, and the disposition step has no deadline.",
+  "Berikutnya, alur as-is. 4 dari 8 kejadian terjadi lewat telepon, lisan, atau tanpa catatan, dan langkah disposisi tidak punya batas waktu."
+ ],
+ [
+  "drawio",
+  "The proposed to-be follows ISO 9001, SNI ISO 2859-1, and 8D: containment within 24 hours, a review board where QA decides, and escalation on day three and day five.",
+  "Usulan to-be mengacu pada ISO 9001, SNI ISO 2859-1, dan 8D: containment dalam 24 jam, Material Review Board dengan QA sebagai pemutus, dan eskalasi di hari ke-3 dan ke-5."
+ ],
+ [
+  "drawio",
+  "The fishbone groups six causes, from procedure gaps and mixed roles to sampling that was never tightened.",
+  "Fishbone mengelompokkan enam penyebab, dari celah BPM dan peran yang bercampur sampai sampling yang tidak pernah diperketat."
+ ],
+ [
+  "looker",
+  "Now the dashboard. Page one uses only the case data: daily defect rate, and the share at the limit, by surface condition.",
+  "Sekarang dashboard. Halaman 1 hanya memakai data kasus: persentase NG harian, dan porsi di batas, per kondisi permukaan."
+ ],
+ [
+  "looker",
+  "The only sandblasted group, 78 pieces, was still 30.77 percent defective, but it is too small to judge the rework.",
+  "Satu-satunya kelompok yang sudah di-sandblast, 78 pcs, masih 30,77% NG, tetapi terlalu kecil untuk menilai efek rework."
+ ],
+ [
+  "looker",
+  "Page two is labeled simulation: a synthetic 2027 tracker that shows how the to-be process would be monitored. It is not company performance.",
+  "Halaman 2 berlabel simulasi: tracker 2027 dari data buatan untuk menunjukkan cara alur to-be dipantau. Ini bukan kinerja perusahaan."
+ ],
+ [
+  "action",
+  "First, hold and label all stock from both lots within one day, and trace finished products that used them.",
+  "Pertama, hold dan label semua stok kedua lot dalam 1 hari, lalu telusuri produk jadi yang memakainya."
+ ],
+ [
+  "action",
+  "Second, a cross-functional review decides return, scrap, or close PO for the 1,022 defective pieces within three days.",
+  "Kedua, rapat lintas fungsi memutuskan Return, Scrap, atau Close PO untuk 1.022 pcs NG dalam 3 hari."
+ ],
+ [
+  "caveat",
+  "All deadlines are proposals, and two reading assumptions still need confirmation from the document's author.",
+  "Semua tenggat masih usulan, dan dua tafsiran data masih perlu dikonfirmasi ke penulis dokumen."
+ ],
+ [
+  "end",
+  "Every number in this case traces back to the source document, in Aldi Analytics Lab.",
+  "Setiap angka dalam kasus ini bisa ditelusuri ke dokumen sumbernya, di Aldi Analytics Lab."
+ ]
+]
