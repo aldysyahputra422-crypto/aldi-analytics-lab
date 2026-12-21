@@ -7,3 +7,4 @@
 - Tidak ada data biaya, nilai PO, atau dampak ke customer. Tidak ada angka penghematan yang diklaim.
 - Akar masalah R5 dan R6 adalah dugaan dari kronologi dan perlu dicek ke riwayat CAR dan rencana sampling.
 - Batas waktu di to-be dan rencana aksi adalah usulan yang perlu disepakati pemilik proses.
+- Halaman tracker di dashboard memakai data simulasi (`simulate_tracker.py`, seed 20270101), bukan riwayat NCR/CAR perusahaan. Angkanya hanya menggambarkan cara kerja tracker to-be.
