@@ -7,7 +7,7 @@ Dua halaman, dua kelas data. Keduanya tidak pernah digabung dalam satu grafik.
 | Halaman | Kelas data | Sumber | Grain |
 |---|---|---|---|
 | 1 · Kasus Part X · OBSERVASI | Observasi, dianonimkan, izin publikasi pemilik kasus | Google Sheet tab `02_CLEAN_DATA` = [recheck_clean.csv](../02-data/recheck_clean.csv) | 1 baris = 1 baris Lampiran 1 (tanggal × kondisi permukaan), 13 baris |
-| 2 · Tracker NCR/CAR · SIMULASI | Simulasi, data buatan | Google Sheet tab `11_SIM_TRACKER`, rentang `A1:AJ1260` = [sim_iqc_tracker.csv](../02-data/sim_iqc_tracker.csv) | 1 baris = 1 lot masuk 2027, 1.259 baris |
+| 2 · Tracker NCR/CAR · SIMULASI | Simulasi, data buatan | Google Sheet tab `11_SIM_TRACKER`, rentang `A1:AJ1234` = [sim_iqc_tracker.csv](../02-data/sim_iqc_tracker.csv) | 1 baris = 1 lot masuk 2027, 1.233 baris |
 
 Label pembeda: judul tiap halaman diawali `11 · OBSERVASI` atau `11 · SIMULASI`, setiap judul grafik diakhiri `· OBSERVASI` atau `· SIMULASI`, dan judul halaman simulasi memuat legenda: data buatan (seed 20270101), bukan kinerja perusahaan, SLA = usulan to-be.
 
@@ -28,17 +28,17 @@ Timeline vs BPM tidak dibuat sebagai grafik Looker karena hanya 8 kejadian; teta
 
 ## Halaman 2 · Simulasi
 
-Dibuat oleh [simulate_tracker.py](../06-analytics/simulate_tracker.py) (`random.seed(20270101)`), menggambarkan tracker bersama di alur [to-be](../04-erd/to-be.png). 8 supplier × 3 part, lot masuk tiap 5–9 hari, tingkat cacat dasar per supplier ditetapkan di skrip. Aturan peralihan normal → diperketat → dihentikan mengikuti gagasan SNI ISO 2859-1; nilai rencana sampling hanya pendekatan AQL 1,0 level II, bukan tabel resmi.
+Dibuat oleh [simulate_tracker.py](../06-analytics/simulate_tracker.py) (`random.seed(20270101)`), menggambarkan tracker bersama di alur [to-be](../04-erd/to-be.png). 8 supplier × 3 part, lot masuk tiap 5–9 hari, tingkat cacat dasar per supplier ditetapkan di skrip. Setelah CAR terbit, lot berikutnya diperiksa dengan inspeksi diperketat, dan CAR baru ditutup setelah 5 lot berturut-turut diterima pada inspeksi diperketat (aksi A6, A12). Aturan peralihan normal → diperketat → dihentikan mengikuti gagasan SNI ISO 2859-1; nilai rencana sampling hanya pendekatan AQL 1,0 level II, bukan tabel resmi.
 
 | Metrik | Definisi | Nilai simulasi |
 |---|---|---|
-| Lot masuk | jumlah lot | 1.259 |
-| Lot diterima (%) | lot diterima / lot masuk | 98,97% (13 lot ditolak) |
-| NCR | jumlah NCR | 30 (17 dari Line/FQA, 13 dari inspeksi incoming) |
-| CAR terbit | jumlah CAR baru | 25 (22 ditutup, 3 terbuka) |
-| Containment ≤24 jam (%) | NCR dengan containment ≤24 jam / NCR | 96,67% |
-| Disposisi ≤3 hari (%) | NCR dengan disposisi ≤3 hari / NCR | 73,33% |
+| Lot masuk | jumlah lot | 1.233 |
+| Lot diterima (%) | lot diterima / lot masuk | 98,86% (14 lot ditolak) |
+| NCR | jumlah NCR | 32 (18 dari Line/FQA, 14 dari inspeksi incoming) |
+| CAR terbit | jumlah CAR baru | 25 (24 ditutup, 1 terbuka) |
+| Containment ≤24 jam (%) | NCR dengan containment ≤24 jam / NCR | 78,13% |
+| Disposisi ≤3 hari (%) | NCR dengan disposisi ≤3 hari / NCR | 71,88% |
 
-Grafik: NCR per bulan menurut sumber temuan, lot ditolak dan CAR terbit per bulan, NCR dan lot ditolak per supplier, disposisi MRB, level eskalasi, daftar CAR terurut umur. Kontrol: Supplier.
+Grafik: NCR per bulan menurut sumber temuan, lot ditolak dan CAR terbit per bulan (bulan terima lot; dengan seed ini semua CAR terbit di bulan yang sama dengan lotnya, dan NCR yang CAR-nya baru terbit setelah 31 Des 2027 tidak dihitung sebagai CAR; umur CAR dihitung dari tanggal terbit CAR), NCR dan lot ditolak per supplier, disposisi MRB, level eskalasi, daftar CAR terurut umur. Kontrol: Supplier.
 
 Angka halaman 2 bukan kinerja perusahaan mana pun dan tidak boleh dikutip sebagai hasil penerapan to-be.
