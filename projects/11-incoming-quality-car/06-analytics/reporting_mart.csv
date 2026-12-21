@@ -1,0 +1,14 @@
+source_row,recheck_date,day_name,surface,ok_qty,ng_qty,oleng_04_qty,oleng_05_qty,checked_qty,borderline_qty
+1,2026-10-24,Sabtu,Sudah sandblast,44,24,9,1,78,10
+2,2026-10-26,Senin,Belum sandblast,124,49,44,23,240,67
+3,2026-10-26,Senin,Belum sandblast,29,30,10,11,80,21
+4,2026-10-27,Selasa,Belum sandblast,310,134,136,71,651,207
+5,2026-10-27,Selasa,Belum sandblast,30,13,20,37,100,57
+6,2026-10-28,Rabu,Belum sandblast,470,157,190,95,912,285
+7,2026-10-28,Rabu,Belum sandblast,110,40,20,10,180,30
+8,2026-10-29,Kamis,Belum sandblast,263,42,42,24,371,66
+9,2026-10-29,Kamis,Belum sandblast,729,110,80,60,979,140
+10,2026-10-29,Kamis,Belum sandblast,118,0,0,0,118,0
+11,2026-10-29,Kamis,Belum sandblast,0,68,98,17,183,115
+12,2026-10-30,Jumat,Belum sandblast,1060,180,190,190,1620,380
+13,2026-10-31,Sabtu,Belum sandblast,700,175,73,24,972,97

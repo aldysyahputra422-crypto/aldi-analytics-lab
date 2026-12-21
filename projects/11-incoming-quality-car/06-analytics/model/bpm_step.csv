@@ -1,0 +1,8 @@
+step_no,pic,step,sla_days
+1,Warehouse,"Terima barang dari supplier, buat Incoming Inspection Request (IIR) ke IQC",
+2,IQC,Inspeksi barang dan putuskan status OK / Reject,1.0
+3,IQC,Jika Reject: terbitkan CAR ke Warehouse dan Procurement melalui email/portal,
+4,Warehouse,Pindahkan barang NG ke Quarantine Area,
+5,Procurement (Buyer),"Kirim CAR ke supplier, diskusi jadwal penggantian dengan supplier dan Inventory Controller",
+6,Procurement (Buyer),"Putuskan disposisi Return / Scrap / Close PO, lalu follow-up PO pengganti",
+7,IQC / QA,Jika NG sudah terkirim ke customer: informasikan ke QA Manager untuk dibahas dengan Marketing,

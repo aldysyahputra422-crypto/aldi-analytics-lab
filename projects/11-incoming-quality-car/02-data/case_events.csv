@@ -1,0 +1,9 @@
+event_id,event_date,actor,event,channel,bpm_step,source
+E01,2026-09-02,Supplier A / Warehouse / IQC,Lot 20260902 datang; inspeksi sampling IQC menyatakan OK; dikirim ke line PE,IIR,2,Cerita kasus paragraf 1
+E02,2026-09-16,Supplier A / Warehouse / IQC,Lot 20260916 datang; inspeksi sampling IQC menyatakan OK; dikirim ke line PE,IIR,2,Cerita kasus paragraf 1
+E03,,Operator & Leader PE,Part X ditemukan tidak duduk rata (oleng); Leader PE menelepon IQC,Telepon (tanpa laporan tertulis),,Cerita kasus paragraf 2
+E04,2026-10-24,IQC,Recheck 100% stok Part X dari kedua lot dimulai,Internal,,Cerita kasus paragraf 3
+E05,2026-10-31,IQC,Recheck 100% selesai (termasuk lembur). Selama recheck 24–31 Okt temuan disampaikan ke Buyer secara lisan,Lisan,,Cerita kasus paragraf 3 + Lampiran 1
+E06,,Buyer,Beberapa kali rework di dalam pabrik agar part tetap bisa dipakai (selama recheck 24–31 Okt; tanggal pasti tidak tercatat),Internal,5,Cerita kasus paragraf 3
+E07,2026-11-02,IQC,CAR diterbitkan dan dikirim ke Supplier A,CAR,3,Cerita kasus paragraf 4
+E08,2026-12-14,IQC,Email kronologi dan data recheck ke Direktur Operasional; belum ada disposisi Return/Scrap/Close PO,Email,,Cerita kasus paragraf 5–6 + Lampiran 1

@@ -2,9 +2,9 @@
 
 Studi kasus analitik bisnis independen. Data publik dan simulasi dipisahkan. Perusahaan dalam sumber riset bukan klien proyek.
 
-## Sepuluh studi kasus
+## Sebelas studi kasus
 
-Tiap proyek berisi catatan pembersihan dan normalisasi, SQL PostgreSQL, ERD draw.io, workbook Google Sheets, dashboard Looker Studio, ringkasan satu halaman, dan video demo. Proyek 02 dan 03 memakai data simulasi berseed dan diberi label di setiap artefak.
+Proyek 01–10 berisi catatan pembersihan dan normalisasi, SQL PostgreSQL, ERD draw.io, workbook Google Sheets, dashboard Looker Studio, ringkasan satu halaman, dan video demo. Proyek 02 dan 03 memakai data simulasi berseed dan diberi label di setiap artefak. Proyek 11 memakai dokumen kasus nyata yang dianonimkan dari praktisi OpEx (izin publikasi ada), dengan SQL, workbook, diagram proses, dan ringkasan; belum ada dashboard dan video.
 
 |#|Studi kasus|Data|Kelas|Lisensi|Artefak|
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Tiap proyek berisi catatan pembersihan dan normalisasi, SQL PostgreSQL, ERD draw
 |08|[Ketepatan Kiriman](projects/08-ecommerce-fulfillment/)|Olist|Observasi|CC BY-NC-SA 4.0|[Looker](https://lookerstudio.google.com/reporting/9193c7dc-27c7-44b2-a674-aa32dbbd4f30) · [Sheet](https://docs.google.com/spreadsheets/d/1lv3_Lia8CdOHbwoCmTg6EL3kkRXs1odpGxNXR_PaxMM/edit) · [PDF](https://drive.google.com/file/d/1EoFNbNrPzl8kAGvCzRFaMfA8WKNvMcpW/view) · [Video](https://youtu.be/f38aBgW6iMw) · [Drive](https://drive.google.com/drive/folders/18kEagrGctGGGk-fPXMqXMO0F8zvg6im0)|
 |09|[Respons Aduan](projects/09-consumer-intelligence/)|CFPB Consumer Complaint Database|Observasi|CC0|[Looker](https://lookerstudio.google.com/reporting/32cfe97b-1c37-4873-a54a-7952d6554b81) · [Sheet](https://docs.google.com/spreadsheets/d/1KByIHCFh9oWrYOn750Us-OESjcRGbDhw7MJqr0-xzjc/edit) · [PDF](https://drive.google.com/file/d/1Afi8BHDSK-onaDZpENOr4cJvXjVZaNij/view) · [Video](https://youtu.be/QuE67Ye7pTo) · [Drive](https://drive.google.com/drive/folders/19yVC-YR_vprjLM45443-3LZ1ZitARGTW)|
 |10|[Retensi Pelanggan](projects/10-customer-retention/)|UCI Online Retail|Observasi|CC BY 4.0|[Looker](https://lookerstudio.google.com/reporting/5e68e9f3-54a4-4560-9dee-3cc757989789) · [Sheet](https://docs.google.com/spreadsheets/d/1VwkFjaXEf5F-Jsy9kRBMY4oLl-Tc4W7zGPM9xzSuIWk/edit) · [PDF](https://drive.google.com/file/d/1ePEXr8R7JSO91eCGDlZAdUd9ezn3Oa-7/view) · [Video](https://drive.google.com/file/d/1wq9Yzn0CBQItrQnWweTmf0p2pQoLc7oY/view) · [Drive](https://drive.google.com/drive/folders/1Jnk7OcTYaBxKXKmyRZyIkxW9v8mOiS96)|
+|11|[Incoming Quality dan CAR](projects/11-incoming-quality-car/)|Dokumen kasus IQC dari praktisi OpEx|Kasus nyata dianonimkan|Dibagikan dengan izin publikasi|[Sheet](https://docs.google.com/spreadsheets/d/1_TJ6VDxQLvLbSV0njTazCQN7HGpWNeZw5mmtnfcECY4/edit) · [PDF](https://drive.google.com/file/d/1Qbkiwg8LTreM-vPIyzyuzThwxwWEpKB-/view) · [Drive](https://drive.google.com/drive/folders/1KuzLgo8Lutd3Ch7To5dH6tFm9Mgc4r_H)|
 
 Semua folder Drive: [Aldy Analytics Lab](https://drive.google.com/drive/folders/1-hNJACxaTfHv7nwmo6llSKZT-as6AzHc).
 

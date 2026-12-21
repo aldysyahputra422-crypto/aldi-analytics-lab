@@ -1,0 +1,9 @@
+field,non_null,null,distinct
+source_row,13,0,13
+recheck_date,13,0,7
+day_name,13,0,6
+surface,13,0,2
+ok_qty,13,0,13
+ng_qty,13,0,13
+oleng_04_qty,13,0,11
+oleng_05_qty,13,0,12
