@@ -1,0 +1,8 @@
+interval_name,days
+Lot 20260902 datang -> recheck dimulai,52
+Lot 20260916 datang -> recheck dimulai,38
+Recheck dimulai -> recheck selesai,7
+Recheck dimulai -> CAR terbit,9
+Recheck selesai -> CAR terbit,2
+CAR terbit -> eskalasi ke Direktur (disposisi belum ada),42
+Recheck dimulai -> eskalasi ke Direktur,51

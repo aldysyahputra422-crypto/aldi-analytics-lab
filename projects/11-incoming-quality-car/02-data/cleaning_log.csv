@@ -1,0 +1,11 @@
+rule,column,rows_affected,source_rows,before,after,action
+C1,tanggal_raw,1,14,Total,(dihapus),Baris Total dipisah dari data; dipakai sebagai kontrol rekonsiliasi
+C2,tanggal_raw,6,3 5 7 9 10 11,(kosong),tanggal baris di atasnya,Sel tanggal gabungan (merged) diisi ke bawah: baris lanjutan milik hari yang sama
+C3,tanggal_raw,13,1 2 3 4 5 6 7 8 9 10 11 12 13,"Sabtu, 24 Okt",2026-10-24,Teks hari + tanggal dipecah jadi tanggal ISO dan nama hari; tahun 2026 dari nomor lot
+C4,ok_raw,1,12,1.060,1060,Titik pemisah ribuan format Indonesia dihapus
+C5,ok_raw,1,11,–,0,Tanda strip dibaca 0; terbukti karena jumlah kolom hanya cocok dengan baris Total bila strip = 0
+C5,ng_raw,1,10,–,0,Tanda strip dibaca 0; terbukti karena jumlah kolom hanya cocok dengan baris Total bila strip = 0
+C5,oleng_04_raw,1,10,–,0,Tanda strip dibaca 0; terbukti karena jumlah kolom hanya cocok dengan baris Total bila strip = 0
+C5,oleng_05_raw,1,10,–,0,Tanda strip dibaca 0; terbukti karena jumlah kolom hanya cocok dengan baris Total bila strip = 0
+C6,keterangan_raw,13,1 2 3 4 5 6 7 8 9 10 11 12 13,Sudah/Belum sandblast,surface,Keterangan dipakai sebagai kondisi permukaan part; nilai hanya 2 jenis
+C7,"ok/ng/0,4/0,5",1,11,"OK – ; 0,4 = 98 ; 0,5 = 17",kolom saling lepas,"Kolom 0,4 dan 0,5 bukan bagian dari OK (baris 11 punya OK 0 tetapi 115 part 0,4/0,5); total dicek = OK + NG + 0,4 + 0,5"

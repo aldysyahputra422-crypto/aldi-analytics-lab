@@ -1,0 +1,15 @@
+source_row,tanggal_raw,keterangan_raw,ok_raw,ng_raw,oleng_04_raw,oleng_05_raw
+1,"Sabtu, 24 Okt",Sudah sandblast,44,24,9,1
+2,"Senin, 26 Okt",Belum sandblast,124,49,44,23
+3,,Belum sandblast,29,30,10,11
+4,"Selasa, 27 Okt",Belum sandblast,310,134,136,71
+5,,Belum sandblast,30,13,20,37
+6,"Rabu, 28 Okt",Belum sandblast,470,157,190,95
+7,,Belum sandblast,110,40,20,10
+8,"Kamis, 29 Okt",Belum sandblast,263,42,42,24
+9,,Belum sandblast,729,110,80,60
+10,,Belum sandblast,118,–,–,–
+11,,Belum sandblast,–,68,98,17
+12,"Jumat, 30 Okt",Belum sandblast,1.060,180,190,190
+13,"Sabtu, 31 Okt",Belum sandblast,700,175,73,24
+14,Total,,3.987,1.022,912,563

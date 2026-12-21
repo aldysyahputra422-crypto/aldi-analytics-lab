@@ -1,0 +1,34 @@
+{
+  "gaps": [
+    ["G1", "2 · Inspeksi IQC", "Inspeksi sampling 2 dan 16 Sep menyatakan kedua lot OK, tetapi recheck 100% menemukan 15,76% NG.", "E01, E02; 08_ANALYSIS total"],
+    ["G2", "Di luar BPM", "Keluhan line PE disampaikan lewat telepon tanpa laporan tertulis; tanggal keluhan pertama tidak diketahui.", "E03 (tanggal NULL)"],
+    ["G3", "3 · CAR", "CAR terbit 2 Nov, 9 hari setelah recheck dimulai. Hari pertama recheck sudah menunjukkan 24 NG dari 78 pcs (30,77%).", "E04, E07; 07_TIMELINE_BPM"],
+    ["G4", "4 · Karantina", "Status barang NG di gudang dan line tidak jelas, apakah sudah dikarantina atau belum.", "Cerita kasus paragraf 5"],
+    ["G5", "5 · Procurement", "Buyer mencoba rework di dalam pabrik; temuan diterima lisan. Hasil rework tidak tercatat.", "E05, E06"],
+    ["G6", "6 · Disposisi", "Sampai 14 Des (42 hari setelah CAR) belum ada keputusan Return / Scrap / Close PO, sementara stok OK menipis.", "E07, E08"],
+    ["G7", "7 · Customer", "Tidak ada catatan apakah part NG sudah terpasang di produk yang dikirim ke customer otomotif.", "Tidak ada kejadian langkah 7"],
+    ["G8", "Eskalasi", "Eskalasi ke Direktur Operasional menghasilkan arahan tanpa pemilik dan tenggat; kasus Part X sudah berulang.", "E08; cerita kasus paragraf 6"]
+  ],
+  "causes": [
+    ["R1", "Metode (BPM)", "BPM tidak punya batas waktu dan pemilik keputusan untuk langkah 3–6, juga tidak punya jalur eskalasi.", "Terlihat di kasus (G3, G6, G8)"],
+    ["R2", "Metode (BPM)", "BPM mulai dari penerimaan barang; temuan dari line produksi tidak punya formulir dan pemilik.", "Terlihat di kasus (G2)"],
+    ["R3", "Organisasi", "Peran bercampur: Buyer mengambil langkah teknis mutu (rework), tidak ada forum disposisi lintas fungsi.", "Terlihat di kasus (G5, G6)"],
+    ["R4", "Informasi", "Komunikasi lisan dan telepon, tanpa pelacak CAR, sehingga umur kasus dan status karantina tidak terlihat.", "Terlihat di kasus (G2, G4, G5)"],
+    ["R5", "Supplier", "Penutupan CAR tidak menuntut akar masalah dari supplier dan verifikasi efektivitas, sehingga masalah berulang.", "Dugaan dari 'bolak-balik', perlu cek riwayat CAR Part X"],
+    ["R6", "Pengukuran", "Rencana sampling incoming tidak diperketat untuk part bermasalah; nilai oleng dicatat sebagai kategori, bukan angka.", "Dugaan dari G1 dan format Lampiran 1, perlu cek rencana sampling"]
+  ],
+  "actions": [
+    ["A1", "Containment", "Hold dan beri label semua stok Part X lot 20260902 dan 20260916 di gudang dan line; satukan di Quarantine Area.", "Warehouse + IQC", "D+1", "Daftar lokasi dan qty ditandatangani"],
+    ["A2", "Containment", "Telusuri produk yang memakai Part X kedua lot dan sudah dikirim ke customer; putuskan perlu informasi ke customer atau tidak.", "QA Manager + PPIC + Marketing", "D+2", "Daftar nomor produk dan keputusan tertulis"],
+    ["A3", "Containment", "Minta Supplier A mengirim pengganti atau menyortir di lokasi supaya produksi tetap jalan.", "Buyer", "D+2", "Jadwal kirim pengganti dikonfirmasi supplier"],
+    ["A4", "Disposisi", "Rapat disposisi lintas fungsi memutuskan Return / Scrap / Close PO untuk 1.022 pcs NG dan status 1.475 pcs di batas 0,4–0,5.", "Direktur Operasional (memimpin)", "D+3", "Notulen keputusan dengan pemilik tiap tindakan"],
+    ["A5", "Korektif", "Minta laporan 8D dari Supplier A: akar masalah oleng, tindakan, dan bukti verifikasi.", "IQC / Supplier Quality", "D+10", "8D diterima dan disetujui QA"],
+    ["A6", "Korektif", "Perketat inspeksi Part X: cek oleng 100% sampai 3 lot berturut-turut lolos.", "IQC", "Mulai lot berikutnya", "3 lot berturut-turut 0 NG"],
+    ["A7", "Korektif", "Catat nilai oleng terukur per part, bukan hanya kategori, untuk melihat sebaran dan kemampuan proses supplier.", "IQC", "D+14", "Format catatan baru dipakai"],
+    ["A8", "Sistemik", "Tambah langkah 0 di BPM: temuan line produksi wajib lewat formulir NCR tertulis dalam 1 hari kerja.", "QA Manager", "D+30", "BPM revisi terbit"],
+    ["A9", "Sistemik", "Tetapkan batas waktu per langkah: CAR 1 hari setelah reject, karantina 1 hari, disposisi 5 hari; eskalasi ke QA Manager hari ke-3 dan Direktur hari ke-7.", "QA Manager + Direktur Operasional", "D+30", "BPM revisi terbit"],
+    ["A10", "Sistemik", "Disposisi diputuskan forum lintas fungsi (QA, Produksi, Inventory Controller, Procurement); rework hanya atas instruksi QA.", "Direktur Operasional", "D+30", "Forum berjalan mingguan"],
+    ["A11", "Sistemik", "Pelacak CAR bersama (Sheet + dashboard) dengan status, umur kasus, dan lokasi karantina, ditinjau mingguan.", "IQC", "D+14", "Semua CAR aktif tercatat"],
+    ["A12", "Sistemik", "CAR ditutup hanya setelah 3 lot berikutnya lolos; riwayat CAR berulang masuk penilaian supplier.", "IQC + Procurement", "D+30", "Aturan penutupan di BPM"]
+  ]
+}
