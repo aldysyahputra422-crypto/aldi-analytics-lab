@@ -4,7 +4,7 @@ Studi kasus incoming quality dari seorang Head of Operational Excellence, dibagi
 
 **Temuan utama:** recheck 100% atas 6.484 pcs menemukan 15,76% NG (oleng >0,5) dan 22,75% lagi tepat di batas 0,4–0,5, padahal kedua lot lolos inspeksi sampling. Hari pertama recheck sudah 30,77% NG, tetapi CAR baru terbit 9 hari kemudian, dan 42 hari setelah CAR belum ada keputusan Return / Scrap / Close PO. [Temuan dan rekomendasi](docs/BUSINESS_INSIGHTS.md)
 
-[Ringkasan PDF](08-insights/11-Ringkasan.pdf) · [Workbook](03-spreadsheet/IQC-PartX-2026.xlsx) · [Diagram draw.io](04-erd/model.drawio)
+[Google Sheet](https://docs.google.com/spreadsheets/d/1_TJ6VDxQLvLbSV0njTazCQN7HGpWNeZw5mmtnfcECY4/edit) · [Folder Drive](https://drive.google.com/drive/folders/1KuzLgo8Lutd3Ch7To5dH6tFm9Mgc4r_H) · [Ringkasan PDF](08-insights/11-Ringkasan.pdf) · [Workbook](03-spreadsheet/IQC-PartX-2026.xlsx) · [Diagram draw.io](04-erd/model.drawio)
 
 ![As-is: BPM vs kasus](04-erd/as-is.png)
 
